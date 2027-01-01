@@ -56,7 +56,13 @@ const parameters = [
         }
       </div>
       <figcaption class="muted">
-        <span id="sky-caption">{lens.image && `${lens.image.survey}, ${lens.image.fov}″ wide. North is up, east is left.`}</span>
+        <span id="sky-caption">
+          {lens.image && `${lens.image.survey}, ${lens.image.fov}″ wide. North is up, east is left.`}
+          {/* The survey requires this exact wording next to the image. */}
+          {lens.image?.survey.startsWith("DESI") && (
+            <>Image: <a href="https://www.legacysurvey.org/acknowledgment/">Legacy Surveys / D. Lang (Perimeter Institute)</a>.</>
+          )}
+        </span>
         <button type="button" id="aladin">Open interactive sky view</button>
         <span id="aladin-status" role="status"></span>
       </figcaption>
