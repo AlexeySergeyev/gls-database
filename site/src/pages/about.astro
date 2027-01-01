@@ -1,0 +1,98 @@
+---
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { SITE } from "../config";
+import Base from "../layouts/Base.astro";
+import { lenses, systems } from "../lib/data";
+import { adsPaper } from "../lib/links";
+
+// The comment is the last column, so commas inside it are safe.
+const corrections = readFileSync(resolve(process.cwd(), "../data/corrections.csv"), "utf8")
+  .trim().split("\n").slice(1)
+  .map((line) => {
+    const [name, component, field, old, value, bibcode, ...comment] = line.split(",");
+    return { name, component, field, old, value, bibcode, comment: comment.join(",") };
+  });
+const FILES = [
+  ["gls_systems.csv", "One row per lens: position, type, separation, redshifts, WISE magnitudes, discovery papers"],
+  ["gls_components.csv", "One row per image or galaxy: position, Gaia DR3 identifier and magnitudes"],
+  ["gls_time_delays.csv", "One row per pair of images: delay, error, paper"],
+];
+const COLUMNS = [
+  ["ra_deg, dec_deg", "J2000 position in degrees: system centre or component"],
+  ["type", "Double, Triple or Quad: number of quasar images"],
+  ["max_separation_arcsec", "Largest separation between components. Empty if only one position is published"],
+  ["z_source, z_lens", "Redshift of the quasar and of the lensing galaxies. Several values are separated by “;”"],
+  ["*_origin", "Where the value comes from: gral-x, cambridge, or correction:<bibcode>"],
+  ["astrometry", "Origin of the component position: Gaia DR3, Gaia FPR, HST or the publication"],
+  ["g_mag, bp_mag, rp_mag", "Gaia DR3 mean magnitudes"],
+  ["w1_mag, w2_mag", "AllWISE magnitudes of the blended system"],
+  ["delay_days, error_days", "Time delay between two images and its error. Signs follow GraL X"],
+];
+const delays = lenses.reduce((total, lens) => total + lens.delays.length, 0);
+---
+
+<Base title="Data & About">
+  <h1>Data &amp; About</h1>
+  <p>
+    The database lists {systems.length} spectroscopically confirmed gravitationally lensed quasars with
+    {delays} published time delays. Version {SITE.version}, data from {SITE.dataDate}.
+  </p>
+
+  <h2>Download</h2>
+  <ul>{FILES.map(([file, text]) => <li><a href={`/data/${file}`} download>{file}</a>: {text}</li>)}</ul>
+
+  <h2>Columns</h2>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+      <tbody>{COLUMNS.map(([name, text]) => <tr><td>{name}</td><td class="wrap">{text}</td></tr>)}</tbody>
+    </table>
+  </div>
+
+  <h2>Sources</h2>
+  <ol>
+    <li>
+      The main source is <a href={adsPaper("2026A&A...707A.345D")}>GraL X (Ducourant et al. 2026)</a>, tables A1 and B1,
+      obtained from a VizieR mirror on {SITE.dataDate}.
+    </li>
+    <li>
+      Missing redshifts and WISE magnitudes are taken from the
+      <a href="https://research.ast.cam.ac.uk/lensedquasars">Cambridge list of lensed quasars</a>. They are marked “Cambridge list”.
+    </li>
+    <li>A GraL X value is changed only when a published paper shows an error. All changes are listed below.</li>
+    <li>J122018+011253 and J1220+0112 are two entries for one system in GraL X. They share one page here.</li>
+    <li>A galaxy with a redshift equal to or above that of the quasar is not counted as a lens.</li>
+  </ol>
+
+  <h2>Corrections</h2>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>System</th><th>Component</th><th>Column</th><th class="num">GraL X</th><th class="num">Here</th><th>Paper</th><th>Comment</th></tr></thead>
+      <tbody>
+        {
+          corrections.map((c) => (
+            <tr>
+              <td>{c.name}</td><td>{c.component}</td><td>{c.field}</td><td class="num">{c.old}</td><td class="num">{c.value}</td>
+              <td><a href={adsPaper(c.bibcode)}>{c.bibcode}</a></td><td class="wrap">{c.comment}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <h2>How to cite</h2>
+  <p>
+    Please cite <a href={adsPaper("2026A&A...707A.345D")}>Ducourant et al. 2026, A&amp;A, 707, A345</a>, the catalogue
+    <a href="https://doi.org/10.26093/cds/vizier/bc-p3/ldef">doi:10.26093/cds/vizier/bc-p3/ldef</a>, and the original
+    papers listed on each lens page.
+  </p>
+
+  <h2>Acknowledgements</h2>
+  <p>
+    This site uses the VizieR catalogue service, Aladin Lite and the hips2fits service of CDS, Strasbourg, the NASA
+    Astrophysics Data System, and data from the ESA mission Gaia. Images come from the DESI Legacy Imaging Surveys,
+    the Pan-STARRS1 Surveys and the Digitized Sky Survey.
+  </p>
+</Base>
