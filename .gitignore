@@ -20,3 +20,6 @@ site/.astro/
 site/test-results/
 site/playwright-report/
 site/.wrangler/
+
+# Working documents, kept locally
+/docs/
