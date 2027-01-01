@@ -19,3 +19,4 @@ site/.astro/
 *.egg-info/
 site/test-results/
 site/playwright-report/
+site/.wrangler/
