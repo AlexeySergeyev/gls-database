@@ -1,98 +1,102 @@
 ---
-import SkyMap from "../components/SkyMap.astro";
+import Explorer from "../components/Explorer.astro";
 import Base from "../layouts/Base.astro";
-import { systems } from "../lib/data";
-import { EMPTY, fixed, redshift } from "../lib/format";
-import { adsPaper } from "../lib/links";
+import { lenses, systems } from "../lib/data";
+import { fixed, redshift } from "../lib/format";
+import { SHAPES } from "../lib/plots";
 import { TYPES } from "../lib/query";
+import type { Item } from "../scripts/catalogue";
 
-const COLUMNS = [
-  ["name", "Name", ""],
-  ["ra", "RA (J2000)", "wide"],
-  ["dec", "Dec (J2000)", "wide"],
-  ["type", "Type", ""],
-  ["separation", "Sep. (″)", "num"],
-  ["z_source", "z source", "num"],
-  ["z_lens", "z lens", "num wide"],
-  ["delays", "Delays", "num wide"],
-  ["discovery", "Discovery", "wide"],
-] as const;
-const RANGES = [
-  ["zs", "z source"],
-  ["zl", "z lens"],
-  ["sep", "Separation (″)"],
-] as const;
+const records = new Map(lenses.map((lens) => [lens.slug, lens]));
+const items: Item[] = systems.map((lens) => {
+  const { image, components } = records.get(lens.slug)!;
+  return { ...lens, image, components: components.map(({ label, kind, dx, dy }) => ({ label, kind, dx, dy })) };
+});
+const SORTS = [
+  ["ra", "Right ascension"],
+  ["name", "Name"],
+  ["-z_source", "Highest source redshift"],
+  ["-z_lens", "Highest lens redshift"],
+  ["-separation", "Widest first"],
+  ["separation", "Closest pairs first"],
+  ["-delays", "Most time delays"],
+];
 ---
 
-<Base>
-  <h1>Gravitationally lensed quasars</h1>
-  <div class="top">
-    <form id="filters">
-      <label class="full">
-        Name or position
-        <input name="q" type="search" placeholder="Q0957+561 or 150.337 55.897" autocomplete="off" />
-      </label>
-      <label>Search radius (arcmin) <input name="r" type="number" min="0.01" step="any" value="1" /></label>
-      <fieldset>
-        <legend>Type</legend>
-        {TYPES.map((type) => <label><input type="checkbox" name="type" value={type} /> {type}</label>)}
-      </fieldset>
-      {
-        RANGES.map(([key, title]) => (
-          <fieldset>
-            <legend>{title}</legend>
-            <input name={`${key}_min`} type="number" min="0" step="any" placeholder="min" aria-label={`${title}, minimum`} />
-            <input name={`${key}_max`} type="number" min="0" step="any" placeholder="max" aria-label={`${title}, maximum`} />
-          </fieldset>
-        ))
-      }
-      <fieldset>
-        <legend>Available data</legend>
-        <label><input type="checkbox" name="delays" value="1" /> Time delays</label>
-        <label><input type="checkbox" name="gaia" value="1" /> Gaia DR3</label>
-      </fieldset>
-      <button type="reset">Reset</button>
-    </form>
-    <SkyMap systems={systems} />
-  </div>
+<Base full>
+  <form id="filters">
+    <h1>Gravitationally lensed quasars</h1>
+    <input name="q" type="search" placeholder="Name or position" aria-label="Name or position, for example Q0957+561 or 150.337 55.897" autocomplete="off" />
+    <label id="radius" hidden>within <input name="r" type="number" min="0.01" step="any" value="1" /> arcmin</label>
+    {
+      TYPES.map((type) => (
+        <label class="chip">
+          <input type="checkbox" name="type" value={type} />
+          <svg class="glyph" viewBox="-7 -7 14 14" aria-hidden="true"><path class={type} d={SHAPES[type]} /></svg>
+          {type}
+        </label>
+      ))
+    }
+    <label class="chip"><input type="checkbox" name="delays" value="1" />Time delays</label>
+    <label class="chip"><input type="checkbox" name="gaia" value="1" />Gaia DR3</label>
+    <button type="reset" id="reset" disabled>Reset</button>
+  </form>
 
-  <p class="bar">
-    <output id="count" aria-live="polite">{systems.length} of {systems.length} systems</output>
-    <button type="button" id="download">Download selection (CSV)</button>
-  </p>
-  <div class="scroll">
-    <table id="catalogue">
-      <thead>
-        <tr>
+  <div class="explorer">
+    <Explorer />
+    <section class="side" aria-label="Lenses">
+      <div id="gallery">
+        <div class="head">
+          <h2><output id="count" aria-live="polite">{systems.length} lenses</output></h2>
+          <button type="button" id="clear" hidden>Clear selection</button>
+          <select id="sort" aria-label="Sort by">{SORTS.map(([key, title]) => <option value={key}>{title}</option>)}</select>
+          <button type="button" id="download">Download CSV</button>
+          {/* The survey requires this credit next to its images. */}
+          <p class="muted">
+            Images: <a href="https://www.legacysurvey.org/acknowledgment/">Legacy Surveys / D. Lang (Perimeter Institute)</a>,
+            <span class="whole">Pan-STARRS1</span>, DSS2
+          </p>
+        </div>
+        <div class="tiles" id="tiles">
           {
-            COLUMNS.map(([key, title, style]) => (
-              <th class={style} aria-sort={key === "ra" ? "ascending" : "none"}>
-                <button type="button" data-sort={key}>{title}</button>
-              </th>
+            items.map((lens) => (
+              <a class="picture" href={`/lens/${lens.slug}/`} data-tile={lens.slug}>
+                {lens.image && <img src={`/images/${lens.image.file}`} width="480" height="480" alt="" loading="lazy" />}
+                <svg class="glyph" viewBox="-7 -7 14 14" role="img" aria-label={lens.type}><path class={lens.type} d={SHAPES[lens.type]} /></svg>
+                <span>
+                  {lens.name}
+                  <small>z {redshift(lens.z_source)}{lens.separation !== null && `, ${fixed(lens.separation, 1)}″`}</small>
+                </span>
+              </a>
             ))
           }
-        </tr>
-      </thead>
-      <tbody>
-        {
-          systems.map((lens) => (
-            <tr data-row={lens.slug}>
-              <td><a href={`/lens/${lens.slug}/`}>{lens.name}</a></td>
-              <td class="wide">{lens.ra_str}</td>
-              <td class="wide">{lens.dec_str}</td>
-              <td>{lens.type}</td>
-              <td class="num">{fixed(lens.separation, 2)}</td>
-              <td class="num">{redshift(lens.z_source)}</td>
-              <td class="num wide">{lens.z_lens.map(redshift).join(", ") || EMPTY}</td>
-              <td class="num wide">{lens.delays || EMPTY}</td>
-              <td class="wide"><a href={adsPaper(lens.bibcode)}>{lens.discovery}</a></td>
-            </tr>
-          ))
-        }
-      </tbody>
-    </table>
+        </div>
+        <p id="empty" hidden>No lens fits these filters. Widen a range or press Reset.</p>
+        <button type="button" id="more" hidden></button>
+      </div>
+      <article id="detail" hidden>
+        <div class="steps">
+          <button type="button" data-step="-1" aria-label="Previous lens">‹</button>
+          <button type="button" data-step="1" aria-label="Next lens">›</button>
+          <button type="button" id="close">Close</button>
+        </div>
+        <div class="picture" data-field="picture"></div>
+        <p class="credit muted" data-field="credit"></p>
+        <h2 data-field="name" tabindex="-1"></h2>
+        <p class="muted" data-field="position"></p>
+        <dl class="facts">
+          {
+            [["type", "Type"], ["separation", "Separation"], ["zs", "Source redshift"], ["zl", "Lens redshift"], ["delays", "Time delays"]].map(
+              ([field, title]) => <div><dt>{title}</dt><dd data-field={field} /></div>,
+            )
+          }
+        </dl>
+        <p><a class="button" data-field="page">Open full record</a></p>
+        <p>Discovery paper: <a data-field="paper"></a></p>
+      </article>
+    </section>
   </div>
-  <script type="application/json" id="systems" set:html={JSON.stringify(systems).replace(/</g, "\\u003c")} />
+  <script type="application/json" id="systems" set:html={JSON.stringify(items).replace(/</g, "\\u003c")} />
 </Base>
 
 <script>
@@ -100,19 +104,41 @@ const RANGES = [
 </script>
 
 <style>
-  .top { display: grid; grid-template-columns: 22rem 1fr; gap: 1.5rem; align-items: start; }
-  form { display: grid; gap: 0.6rem; }
-  fieldset { display: flex; gap: 0.75rem; margin: 0; padding: 0; border: 0; }
-  legend, .full { font-size: 0.875rem; color: var(--muted); }
-  input[type="search"] { width: 100%; }
-  input[type="number"] { width: 6.5rem; }
-  form > button { justify-self: start; }
-  .bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
-  th button { padding: 0; border: 0; background: none; font-weight: 600; }
-  th[aria-sort="ascending"] button::after { content: " ▲"; }
-  th[aria-sort="descending"] button::after { content: " ▼"; }
-  @media (max-width: 52rem) {
-    .top { grid-template-columns: 1fr; }
-    .wide { display: none; }
+  form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 1.125rem; margin: 0 0.75rem 0 0; letter-spacing: 0; }
+  input[type="search"] { flex: 1 1 13rem; max-width: 24rem; min-width: 0; height: 2.5rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 1.25rem; background: var(--panel); }
+  input[type="number"] { width: 4.5rem; height: 2.5rem; padding: 0 0.5rem; border: 1px solid var(--line); border-radius: 0.5rem; background: var(--panel); }
+
+  .side { background: var(--panel); border-left: 1px solid var(--line); }
+  .head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding: 0.9rem 1rem 0.6rem; }
+  .head h2 { flex: 1 1 50%; margin: 0; white-space: nowrap; }
+  .head select { flex: 1 1 10rem; min-width: 0; }
+  .head p { flex-basis: 100%; margin: 0; font-size: 0.8125rem; }
+  .whole { white-space: nowrap; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr)); gap: 2px; }
+  .tiles a { color: white; text-decoration: none; }
+  .tiles a:focus-visible { outline-offset: -3px; }
+  .tiles a:hover::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 3px white; }
+  .tiles .glyph { position: absolute; top: 0.5rem; left: 0.5rem; }
+  .tiles .glyph path { stroke: white; stroke-width: 1; }
+  .tiles span { position: absolute; inset: auto 0 0; padding: 1.5rem 0.5rem 0.35rem; overflow: hidden; background: linear-gradient(transparent, rgb(0 0 0 / 0.85)); font-size: 0.8125rem; line-height: 1.25; white-space: nowrap; text-overflow: ellipsis; }
+  .tiles small { display: block; font-size: inherit; color: lightgray; }
+  #empty { padding: 1rem; margin: 0; }
+  #more { display: block; margin: 1rem auto; }
+
+  #detail { padding: 0.9rem 1rem 1.5rem; }
+  #detail h2 { margin: 0.75rem 0 0; font-size: 1.75rem; line-height: 1.15; letter-spacing: -0.02em; overflow-wrap: anywhere; outline: none; }
+  #detail p { margin: 0.25rem 0 0.75rem; }
+  #detail .credit { font-size: 0.8125rem; margin: 0.35rem 0 0; }
+  .steps { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
+  #close { margin-left: auto; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 1rem; margin: 1rem 0; }
+  .facts dt { color: var(--muted); font-size: 0.875rem; }
+  .facts dd { margin: 0; font-size: 1.25rem; font-weight: 600; line-height: 1.25; }
+
+  @media (min-width: 60rem) {
+    .explorer { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 25.5rem; }
+    .side { overflow-y: auto; }
   }
+  @media (max-width: 59.99rem) { .side { border: 0; border-top: 1px solid var(--line); } }
 </style>

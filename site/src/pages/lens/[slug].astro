@@ -4,6 +4,7 @@ import References from "../../components/References.astro";
 import Base from "../../layouts/Base.astro";
 import { lenses } from "../../lib/data";
 import { EMPTY, fixed, originLabel, redshift } from "../../lib/format";
+import { marks } from "../../lib/marks";
 import { ned, simbad, vizier } from "../../lib/links";
 import type { Lens, Sourced } from "../../lib/types";
 
@@ -27,12 +28,13 @@ const parameters = [
 ---
 
 <Base title={lens.name} description={`${lens.name}: gravitationally lensed quasar, ${lens.type.toLowerCase()}. Positions, redshifts, time delays and references.`}>
+  <a id="back" href="/">Back to the map</a>
   <h1>{lens.name}</h1>
   {lens.aliases.length > 0 && <p class="muted">Also known as {lens.aliases.join(", ")}</p>}
-  <p>
-    {lens.ra_str} {lens.dec_str}
+  <p class="position">
+    <span>{lens.ra_str} {lens.dec_str}</span>
     <button type="button" data-copy={`${lens.ra_str} ${lens.dec_str}`}>Copy</button>
-    <span class="degrees">{degrees}</span>
+    <span>{degrees}</span>
     <button type="button" data-copy={degrees}>Copy</button>
     <span class="muted">J2000</span>
   </p>
@@ -49,7 +51,10 @@ const parameters = [
       >
         {
           lens.image ? (
-            <img src={`/images/${lens.image.file}`} width="480" height="480" alt={`${lens.image.survey} image of ${lens.name}`} />
+            <div class="picture">
+              <img src={`/images/${lens.image.file}`} width="480" height="480" alt={`${lens.image.survey} image of ${lens.name}`} />
+              <Fragment set:html={marks(lens.components, lens.image.fov)} />
+            </div>
           ) : (
             <p class="muted">No survey image available.</p>
           )
@@ -68,14 +73,16 @@ const parameters = [
       </figcaption>
     </figure>
     <ComponentMap components={lens.components} />
-  </div>
-
-  <h2>Parameters</h2>
-  <div class="scroll">
-    <table>
-      <thead><tr><th>Parameter</th><th>Value</th><th>Source</th></tr></thead>
-      <tbody>{parameters.map(([name, text, source]) => <tr><td>{name}</td><td>{text}</td><td>{source}</td></tr>)}</tbody>
-    </table>
+    <dl class="facts">
+      {
+        parameters.map(([name, text, source]) => (
+          <div>
+            <dt>{name}</dt>
+            <dd>{text}{text !== EMPTY && <small>{source}</small>}</dd>
+          </div>
+        ))
+      }
+    </dl>
   </div>
 
   <h2>Components</h2>
@@ -129,11 +136,11 @@ const parameters = [
   <References lens={lens} />
 
   <h2>External databases</h2>
-  <p>
-    <a href={simbad(lens.ra, lens.dec)}>SIMBAD</a> ·
-    <a href={ned(lens.ra, lens.dec)}>NED</a> ·
-    <a href={vizier(lens.ra, lens.dec)}>GraL X in VizieR</a>
-  </p>
+  <ul class="links">
+    <li><a href={simbad(lens.ra, lens.dec)}>SIMBAD</a></li>
+    <li><a href={ned(lens.ra, lens.dec)}>NED</a></li>
+    <li><a href={vizier(lens.ra, lens.dec)}>GraL X in VizieR</a></li>
+  </ul>
 </Base>
 
 <script>
@@ -141,11 +148,16 @@ const parameters = [
 </script>
 
 <style>
-  .degrees { margin-left: 1rem; font-variant-numeric: tabular-nums; }
-  .figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.5rem; max-width: 62rem; }
+  .position { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+  .figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1.5rem; margin-top: 1rem; }
   figure { margin: 0; }
-  figcaption { font-size: 0.875rem; margin-top: 0.25rem; }
+  figcaption { font-size: 0.875rem; margin-top: 0.5rem; }
   #sky { aspect-ratio: 1; background: var(--panel); }
   #sky p { padding: 1rem; margin: 0; }
-  img { display: block; width: 100%; height: auto; }
+  #aladin { display: block; margin-top: 0.5rem; }
+  .facts { display: grid; align-content: start; gap: 0.9rem; margin: 0; }
+  .facts dt { color: var(--muted); font-size: 0.875rem; }
+  .facts dd { margin: 0; font-size: 1.375rem; font-weight: 600; line-height: 1.25; }
+  .facts small { display: block; color: var(--muted); font-size: 0.8125rem; font-weight: 400; }
+  .links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 0; padding: 0; list-style: none; }
 </style>

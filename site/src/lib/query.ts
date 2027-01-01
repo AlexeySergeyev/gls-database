@@ -1,3 +1,4 @@
+import { boxFromText, boxToText, inBox, VIEWS, type Box, type View } from "./plots";
 import type { LensType, Summary } from "./types";
 
 export type Range = [number | null, number | null];
@@ -14,6 +15,8 @@ export interface Query {
   gaia: boolean;
   sort: SortKey;
   descending: boolean;
+  view: View;
+  box: Box | null;
 }
 
 export const TYPES: LensType[] = ["Double", "Triple", "Quad"];
@@ -30,6 +33,8 @@ export const defaultQuery = (): Query => ({
   gaia: false,
   sort: "ra",
   descending: false,
+  view: "sky",
+  box: null,
 });
 
 /** Read "150.33 55.89" or "10:01:20.7 +55:53:56" as degrees. */
@@ -78,7 +83,8 @@ export function matches(lens: Summary, query: Query): boolean {
   if (isSet(query.zl) && !lens.z_lens.some((z) => inside(z, query.zl))) return false;
   if (isSet(query.sep) && (lens.separation === null || !inside(lens.separation, query.sep))) return false;
   if (query.delays && lens.delays === 0) return false;
-  return !query.gaia || lens.gaia;
+  if (query.gaia && !lens.gaia) return false;
+  return !query.box || inBox(lens, query.box);
 }
 
 const sortValue = (lens: Summary, key: SortKey): string | number | null =>
@@ -117,6 +123,8 @@ export function toParams(query: Query): URLSearchParams {
   if (query.sort !== initial.sort || query.descending) {
     params.set("sort", (query.descending ? "-" : "") + query.sort);
   }
+  if (query.view !== initial.view) params.set("view", query.view);
+  if (query.box) params.set("box", boxToText(query.box));
   return params;
 }
 
@@ -141,6 +149,8 @@ export function fromParams(params: URLSearchParams): Query {
     query.sort = key;
     query.descending = sort.startsWith("-");
   }
+  query.view = VIEWS.find((view) => view === params.get("view")) ?? query.view;
+  query.box = boxFromText(params.get("box"));
   return query;
 }
 

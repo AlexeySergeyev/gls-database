@@ -1,5 +1,13 @@
 export {}; // makes this file a module
 
+// Return to the map with the filters that led here.
+if (document.referrer) {
+  const from = new URL(document.referrer);
+  if (from.origin === location.origin && from.pathname === "/") {
+    document.querySelector<HTMLAnchorElement>("#back")!.href = from.href;
+  }
+}
+
 for (const button of document.querySelectorAll<HTMLButtonElement>("[data-copy]")) {
   button.addEventListener("click", async () => {
     const label = button.textContent;

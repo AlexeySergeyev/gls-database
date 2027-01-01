@@ -5,8 +5,10 @@ import "../styles/global.css";
 interface Props {
   title?: string;
   description?: string;
+  /** Fill the window on wide screens. */
+  full?: boolean;
 }
-const { title, description = SITE.description } = Astro.props;
+const { title, description = SITE.description, full = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -18,16 +20,52 @@ const { title, description = SITE.description } = Astro.props;
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {/* Runs before the first paint, so the night theme does not flash. */}
+    <script is:inline>
+      try {
+        if (localStorage.getItem("theme") === "night") document.documentElement.dataset.theme = "night";
+      } catch {}
+    </script>
   </head>
   <body>
-    <header>
-      <a class="brand" href="/">{SITE.title}</a>
-      <nav><a href="/about/">Data &amp; About</a></nav>
-    </header>
-    <main><slot /></main>
+    <div class:list={{ full }}>
+      <header>
+        <a class="brand" href="/">{SITE.title}</a>
+        <nav><a href="/about/">Data &amp; About</a></nav>
+        <button type="button" class="theme" id="theme" aria-pressed="false">Night light</button>
+      </header>
+      <main><slot /></main>
+    </div>
     <footer>
       Data: <a href="/about/">GraL X (Ducourant et al. 2026) and additions</a>. Version {SITE.version},
       {SITE.dataDate}.
     </footer>
   </body>
 </html>
+
+<script>
+  const root = document.documentElement;
+  const button = document.querySelector("#theme")!;
+  const show = () => button.setAttribute("aria-pressed", String(root.dataset.theme === "night"));
+  button.addEventListener("click", () => {
+    if (root.dataset.theme === "night") delete root.dataset.theme;
+    else root.dataset.theme = "night";
+    show();
+    try {
+      localStorage.setItem("theme", root.dataset.theme ?? "day");
+    } catch {
+      // Storage may be blocked. The theme then lasts until the next page.
+    }
+  });
+  show();
+</script>
+
+<style>
+  /* Line the header up with the centred page. */
+  div:not(.full) > header { padding-inline: max(1.25rem, calc((100% - 84rem) / 2 + 1.25rem)); }
+  @media (min-width: 60rem) {
+    .full { display: flex; flex-direction: column; height: 100dvh; min-height: 42rem; }
+    .full main { flex: 1; min-height: 0; width: 100%; max-width: none; padding: 0; display: flex; flex-direction: column; }
+  }
+  .full main { padding: 0; }
+</style>

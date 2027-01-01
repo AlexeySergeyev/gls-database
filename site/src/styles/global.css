@@ -1,43 +1,90 @@
+@import "@fontsource-variable/instrument-sans";
+
+/* Data colours are from matplotlib tab10. */
 :root {
-  color-scheme: light dark;
-  --bg: light-dark(rgb(252 252 253), rgb(17 20 26));
-  --panel: light-dark(rgb(243 245 248), rgb(26 31 40));
-  --text: light-dark(rgb(24 29 38), rgb(226 230 237));
-  --muted: light-dark(rgb(88 98 114), rgb(154 164 180));
-  --line: light-dark(rgb(214 219 227), rgb(51 59 73));
-  --link: light-dark(rgb(20 92 158), rgb(122 184 240));
-  /* matplotlib tab10: blue, orange, red, green */
+  color-scheme: light;
+  --bg: rgb(230 239 247);
+  --panel: white;
+  --text: rgb(18 38 60);
+  --muted: rgb(72 94 118);
+  --line: rgb(186 203 219);
+  --link: rgb(20 88 148);
+  --accent: rgb(31 119 180);
+  --on-accent: white;
+  --faded: rgb(168 184 200);
   --double: rgb(31 119 180);
   --triple: rgb(255 127 14);
   --quad: rgb(214 39 40);
   --galaxy: rgb(44 160 44);
-  font-family: system-ui, sans-serif;
+  font-family: "Instrument Sans Variable", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
   line-height: 1.5;
+}
+:root[data-theme="night"] {
+  color-scheme: dark;
+  --bg: rgb(16 24 52);
+  --panel: rgb(10 16 38);
+  --text: rgb(232 238 252);
+  --muted: rgb(160 174 210);
+  --line: rgb(52 66 112);
+  --link: rgb(168 200 255);
+  --accent: rgb(198 214 255);
+  --on-accent: rgb(16 24 52);
+  --faded: rgb(70 84 130);
+  --double: rgb(23 190 207);
+  --quad: rgb(227 119 194);
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; } /* also needed for SVG elements */
 body { margin: 0; background: var(--bg); color: var(--text); }
-a { color: var(--link); }
-:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-header, main, footer { max-width: 80rem; margin: 0 auto; padding: 0.75rem 1rem; }
-header { display: flex; gap: 1.5rem; align-items: baseline; border-bottom: 1px solid var(--line); }
-header a { text-decoration: none; }
-header .brand { font-weight: 700; color: var(--text); }
-footer { margin-top: 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.875rem; }
-h1 { font-size: 1.5rem; margin: 0.5rem 0; }
-h2 { font-size: 1.125rem; margin: 1.75rem 0 0.5rem; }
+a { color: var(--link); text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+header, main, footer { padding: 0.75rem 1.25rem; }
+main, footer { max-width: 84rem; margin: 0 auto; }
+header { display: flex; gap: 1.5rem; align-items: center; background: var(--panel); border-bottom: 1px solid var(--line); }
+header a { color: inherit; text-decoration: none; white-space: nowrap; }
+header a:hover { text-decoration: underline; }
+header .brand { font-weight: 700; font-size: 1.25rem; letter-spacing: -0.01em; }
+header .theme { margin-left: auto; }
+@media (max-width: 40rem) { header { gap: 0.9rem; } header .brand { font-size: 1.0625rem; } header .theme { padding: 0 0.75rem; } }
+footer { color: var(--muted); font-size: 0.875rem; }
+h1 { font-size: 2.25rem; line-height: 1.15; letter-spacing: -0.02em; margin: 0.75rem 0 0.25rem; overflow-wrap: anywhere; }
+h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; }
 .muted { color: var(--muted); }
-.note { padding: 0.5rem 0.75rem; border-left: 3px solid var(--triple); background: var(--panel); }
-button, input { font: inherit; color: inherit; }
-button, .button {
-  padding: 0.3rem 0.7rem; border: 1px solid var(--line); border-radius: 0.3rem;
-  background: var(--panel); cursor: pointer; text-decoration: none;
+.note { padding: 0.75rem 1rem; border-radius: 0.5rem; background: var(--panel); }
+
+button, input, select { font: inherit; color: inherit; }
+button, select, .chip, .button {
+  min-height: 2.5rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 1.25rem;
+  background: var(--panel); font-weight: 500; white-space: nowrap; cursor: pointer;
 }
-input:not([type="checkbox"]) {
-  padding: 0.3rem 0.5rem; border: 1px solid var(--line); border-radius: 0.3rem; background: var(--bg);
+.chip, .button { display: inline-flex; align-items: center; gap: 0.45rem; text-decoration: none; }
+button:hover, .chip:hover { border-color: var(--accent); }
+button:disabled { opacity: 0.5; cursor: default; }
+button[aria-pressed="true"], .chip:has(:checked), .button {
+  background: var(--accent); border-color: var(--accent); color: var(--on-accent);
 }
-.scroll { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-th, td { padding: 0.3rem 0.6rem; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.chip input { position: absolute; opacity: 0; pointer-events: none; }
+.chip:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+.glyph { flex: none; width: 0.85rem; height: 0.85rem; overflow: visible; }
+.chip:has(:checked) .glyph path { stroke: var(--on-accent); stroke-width: 1.5; }
+.Double { fill: var(--double); }
+.Triple { fill: var(--triple); }
+.Quad { fill: var(--quad); }
+
+/* Survey image with component markers. Images are always shown on black. */
+.picture { display: block; position: relative; aspect-ratio: 1; background: black; overflow: hidden; }
+.picture img { display: block; width: 100%; height: 100%; }
+.marks { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.marks circle, .marks path { fill: none; stroke: white; stroke-width: 0.7; }
+.marks path { stroke: lightgreen; }
+.marks text { font-size: 5px; font-weight: 600; text-anchor: middle; fill: white; stroke: black; stroke-width: 1px; paint-order: stroke; }
+
+.scroll { overflow-x: auto; background: var(--panel); border-radius: 0.5rem; padding: 0.25rem 0.5rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+th { font-weight: 600; }
 th.num, td.num { text-align: right; }
 td.wrap { white-space: normal; }

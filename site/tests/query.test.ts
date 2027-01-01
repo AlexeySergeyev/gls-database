@@ -1,5 +1,6 @@
 import { expect, it } from "vitest";
 import { defaultQuery, fromParams, matches, parsePosition, select, toParams } from "../src/lib/query";
+import { fromStops, histogram, toStops } from "../src/lib/ranges";
 import type { Summary } from "../src/lib/types";
 
 const lens = (values: Partial<Summary> = {}): Summary => ({
@@ -35,6 +36,21 @@ it("sorts missing values last in both directions", () => {
 });
 
 it("restores the query from the URL", () => {
-  const q = query({ text: "J1", radius: 5, types: ["Quad"], zs: [1, 2.5], sep: [null, 3], delays: true, sort: "z_lens", descending: true });
+  const q = query({ text: "J1", radius: 5, types: ["Quad"], zs: [1, 2.5], sep: [null, 3], delays: true, sort: "z_lens", descending: true,
+    view: "zz", box: { view: "sky", x: [-1.5, 0], y: [0.25, 1] } });
   expect(fromParams(toParams(q))).toEqual(q);
+});
+
+it("selects by an area of a plot and leaves out lenses without a point there", () => {
+  const box = { view: "zz", x: [1, 2], y: [0, 0.5] } as const;
+  expect(matches(lens(), query({ box }))).toBe(true);
+  expect(matches(lens({ z_source: 2.5 }), query({ box }))).toBe(false);
+  expect(matches(lens({ z_lens: [] }), query({ box }))).toBe(false);
+});
+
+it("counts a histogram without its own range, and treats the end stops as no limit", () => {
+  const counts = histogram([lens(), lens({ z_source: 1.45 }), lens({ type: "Quad" })], query({ types: ["Double"], zs: [3, 4] }), "zs");
+  expect(counts[5]).toBe(2); // from 1.25 to 1.5
+  expect(fromStops("zs", 0, 30)).toEqual([null, null]);
+  expect(fromStops("zs", ...toStops("zs", [1, 2.5]))).toEqual([1, 2.5]);
 });
