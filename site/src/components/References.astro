@@ -1,0 +1,58 @@
+---
+import { papers } from "../lib/data";
+import { citation } from "../lib/format";
+import { adsObject, adsPaper } from "../lib/links";
+import type { Lens } from "../lib/types";
+
+interface Props {
+  lens: Lens;
+}
+const { lens } = Astro.props;
+const ROLES = [
+  ["discovery", "Discovery"],
+  ["redshift", "Redshifts"],
+  ["delay", "Time delays"],
+] as const;
+const codes = [...new Set(lens.references.flatMap((ref) => ref.bibcode ?? []))];
+const bibtex = [...new Set(codes.flatMap((code) => papers[code]?.bibtex || []))].join("\n\n");
+---
+
+<h2 id="references">References</h2>
+<dl>
+  {
+    ROLES.map(([role, title]) => {
+      const items = lens.references.filter((ref) => ref.role === role);
+      return (
+        items.length > 0 && (
+          <>
+            <dt>{title}</dt>
+            {items.map(({ bibcode, url }) => {
+              const paper = bibcode ? papers[bibcode] : undefined;
+              return (
+                <dd>
+                  <a href={bibcode ? adsPaper(paper?.bibcode ?? bibcode) : url}>{bibcode ? citation(paper, bibcode) : url}</a>
+                  {paper && (
+                    <span class="muted">
+                      {[paper.title, paper.journal, paper.volume, paper.page].filter(Boolean).join(", ")}
+                    </span>
+                  )}
+                </dd>
+              );
+            })}
+          </>
+        )
+      );
+    })
+  }
+</dl>
+<p>
+  <a href={adsObject(lens.ra, lens.dec)}>All papers on this object in ADS</a>
+  {bibtex && <button type="button" data-copy={bibtex}>Copy BibTeX</button>}
+</p>
+
+<style>
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 0.5rem; }
+  dd { margin: 0 0 0.25rem; }
+  button { margin-left: 1rem; }
+</style>

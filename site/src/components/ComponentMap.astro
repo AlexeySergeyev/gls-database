@@ -1,0 +1,48 @@
+---
+import type { Component } from "../lib/types";
+
+interface Props {
+  components: Component[];
+}
+const { components } = Astro.props;
+// Half-width in arcsec, and a round length for the scale bar.
+const reach = Math.max(0.5, ...components.flatMap((c) => [Math.abs(c.dx), Math.abs(c.dy)])) * 1.35;
+const bar = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20].findLast((length) => length <= reach * 0.6) ?? 0.1;
+const unit = reach / 100;
+---
+
+<figure>
+  <svg viewBox="-100 -100 200 200" role="img" aria-label="Relative positions of the lens components">
+    <rect x="-100" y="-100" width="200" height="200" />
+    {
+      components.map((c) => {
+        // East is to the left, north is up.
+        const x = -c.dx / unit;
+        const y = -c.dy / unit;
+        return (
+          <g class={c.kind} transform={`translate(${x.toFixed(2)} ${y.toFixed(2)})`}>
+            {c.kind === "galaxy" ? <path d="M0 -4L4 0L0 4L-4 0Z" /> : <circle r="3.5" />}
+            <text x="6" y="-4">{c.label}</text>
+          </g>
+        );
+      })
+    }
+    <path class="axis" d={`M-90 88h${bar / unit}`} />
+    <text x="-90" y="84">{bar}″</text>
+    <path class="axis" d="M90 88v-16M90 88h-16" />
+    <text x="86" y="69">N</text>
+    <text x="66" y="91">E</text>
+  </svg>
+  <figcaption class="muted">Component positions. Circles: quasar images. Diamonds: galaxies.</figcaption>
+</figure>
+
+<style>
+  figure { margin: 0; }
+  svg { display: block; width: 100%; }
+  rect { fill: var(--panel); }
+  text { font-size: 8px; fill: var(--text); }
+  .image, .system { fill: var(--double); }
+  .galaxy { fill: var(--galaxy); }
+  .axis { fill: none; stroke: var(--text); }
+  figcaption { font-size: 0.875rem; }
+</style>

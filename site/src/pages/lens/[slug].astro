@@ -1,0 +1,142 @@
+---
+import ComponentMap from "../../components/ComponentMap.astro";
+import References from "../../components/References.astro";
+import Base from "../../layouts/Base.astro";
+import { lenses } from "../../lib/data";
+import { EMPTY, fixed, originLabel, redshift } from "../../lib/format";
+import { ned, simbad, vizier } from "../../lib/links";
+import type { Lens, Sourced } from "../../lib/types";
+
+export function getStaticPaths() {
+  return lenses.map((lens) => ({ params: { slug: lens.slug }, props: { lens } }));
+}
+const { lens } = Astro.props as { lens: Lens };
+const value = (z: Sourced) => redshift(z.value) + (z.uncertain ? " (uncertain)" : "");
+const origins = (items: Sourced[]) => [...new Set(items.map((z) => originLabel(z.source)))].join(", ") || EMPTY;
+const degrees = `${lens.ra.toFixed(6)} ${lens.dec.toFixed(6)}`;
+const parameters = [
+  ["Type", lens.type, "GraL X"],
+  ["Maximum separation", lens.separation === null ? EMPTY : `${fixed(lens.separation, 2)}″`, "GraL X"],
+  ["Source redshift", lens.z_source ? value(lens.z_source) : EMPTY, origins(lens.z_source ? [lens.z_source] : [])],
+  ["Lens redshift", lens.z_lens.map(value).join(", ") || EMPTY, origins(lens.z_lens)],
+  ["WISE W1, W2 (mag)", lens.wise ? `${fixed(lens.wise.w1, 2)}, ${fixed(lens.wise.w2, 2)}` : EMPTY, lens.wise ? originLabel(lens.wise.source) : EMPTY],
+];
+---
+
+<Base title={lens.name} description={`${lens.name}: gravitationally lensed quasar, ${lens.type.toLowerCase()}. Positions, redshifts, time delays and references.`}>
+  <h1>{lens.name}</h1>
+  {lens.aliases.length > 0 && <p class="muted">Also known as {lens.aliases.join(", ")}</p>}
+  <p>
+    {lens.ra_str} {lens.dec_str}
+    <button type="button" data-copy={`${lens.ra_str} ${lens.dec_str}`}>Copy</button>
+    <span class="degrees">{degrees}</span>
+    <button type="button" data-copy={degrees}>Copy</button>
+    <span class="muted">J2000</span>
+  </p>
+  {lens.note && <p class="note">{lens.note}</p>}
+
+  <div class="figures">
+    <figure>
+      <div
+        id="sky"
+        data-ra={lens.ra}
+        data-dec={lens.dec}
+        data-fov={lens.image?.fov ?? 12}
+        data-components={JSON.stringify(lens.components.map(({ label, ra, dec }) => ({ label, ra, dec })))}
+      >
+        {
+          lens.image ? (
+            <img src={`/images/${lens.image.file}`} width="480" height="480" alt={`${lens.image.survey} image of ${lens.name}`} />
+          ) : (
+            <p class="muted">No survey image available.</p>
+          )
+        }
+      </div>
+      <figcaption class="muted">
+        <span id="sky-caption">{lens.image && `${lens.image.survey}, ${lens.image.fov}″ wide. North is up, east is left.`}</span>
+        <button type="button" id="aladin">Open interactive sky view</button>
+        <span id="aladin-status" role="status"></span>
+      </figcaption>
+    </figure>
+    <ComponentMap components={lens.components} />
+  </div>
+
+  <h2>Parameters</h2>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Parameter</th><th>Value</th><th>Source</th></tr></thead>
+      <tbody>{parameters.map(([name, text, source]) => <tr><td>{name}</td><td>{text}</td><td>{source}</td></tr>)}</tbody>
+    </table>
+  </div>
+
+  <h2>Components</h2>
+  <div class="scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th><th class="num">RA (deg)</th><th class="num">Dec (deg)</th><th>Position from</th><th class="num">z</th>
+          <th class="num">G</th><th class="num">BP</th><th class="num">RP</th><th>Gaia DR3 source</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          lens.components.map((c) => (
+            <tr>
+              <td>{c.label}</td>
+              <td class="num">{c.ra.toFixed(6)}</td>
+              <td class="num">{fixed(c.dec, 6)}</td>
+              <td>{c.astrometry.replace("_", " ")}</td>
+              <td class="num">{redshift(c.z)}</td>
+              <td class="num">{fixed(c.g, 2)}</td>
+              <td class="num">{fixed(c.bp, 2)}</td>
+              <td class="num">{fixed(c.rp, 2)}</td>
+              <td>{c.gaia_dr3 ?? EMPTY}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  {
+    lens.delays.length > 0 && (
+      <>
+        <h2>Time delays</h2>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Images</th><th class="num">Delay (days)</th><th class="num">Error (days)</th></tr></thead>
+            <tbody>
+              {lens.delays.map((d) => (
+                <tr><td>{d.pair}</td><td class="num">{fixed(d.value, 1)}</td><td class="num">{fixed(d.error, 1)}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">Signs follow GraL X. See the time delay paper in <a href="#references">References</a>.</p>
+      </>
+    )
+  }
+
+  <References lens={lens} />
+
+  <h2>External databases</h2>
+  <p>
+    <a href={simbad(lens.ra, lens.dec)}>SIMBAD</a> ·
+    <a href={ned(lens.ra, lens.dec)}>NED</a> ·
+    <a href={vizier(lens.ra, lens.dec)}>GraL X in VizieR</a>
+  </p>
+</Base>
+
+<script>
+  import "../../scripts/lens";
+</script>
+
+<style>
+  .degrees { margin-left: 1rem; font-variant-numeric: tabular-nums; }
+  .figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.5rem; max-width: 62rem; }
+  figure { margin: 0; }
+  figcaption { font-size: 0.875rem; margin-top: 0.25rem; }
+  #sky { aspect-ratio: 1; background: var(--panel); }
+  #sky p { padding: 1rem; margin: 0; }
+  img { display: block; width: 100%; height: auto; }
+</style>
