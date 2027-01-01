@@ -1,0 +1,33 @@
+---
+import { SITE } from "../config";
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title, description = SITE.description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? `${title} · ${SITE.title}` : SITE.title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">{SITE.title}</a>
+      <nav><a href="/about/">Data &amp; About</a></nav>
+    </header>
+    <main><slot /></main>
+    <footer>
+      Data: <a href="/about/">GraL X (Ducourant et al. 2026) and additions</a>. Version {SITE.version},
+      {SITE.dataDate}.
+    </footer>
+  </body>
+</html>

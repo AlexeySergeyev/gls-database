@@ -1,0 +1,118 @@
+---
+import SkyMap from "../components/SkyMap.astro";
+import Base from "../layouts/Base.astro";
+import { systems } from "../lib/data";
+import { EMPTY, fixed, redshift } from "../lib/format";
+import { adsPaper } from "../lib/links";
+import { TYPES } from "../lib/query";
+
+const COLUMNS = [
+  ["name", "Name", ""],
+  ["ra", "RA (J2000)", "wide"],
+  ["dec", "Dec (J2000)", "wide"],
+  ["type", "Type", ""],
+  ["separation", "Sep. (″)", "num"],
+  ["z_source", "z source", "num"],
+  ["z_lens", "z lens", "num wide"],
+  ["delays", "Delays", "num wide"],
+  ["discovery", "Discovery", "wide"],
+] as const;
+const RANGES = [
+  ["zs", "z source"],
+  ["zl", "z lens"],
+  ["sep", "Separation (″)"],
+] as const;
+---
+
+<Base>
+  <h1>Gravitationally lensed quasars</h1>
+  <div class="top">
+    <form id="filters">
+      <label class="full">
+        Name or position
+        <input name="q" type="search" placeholder="Q0957+561 or 150.337 55.897" autocomplete="off" />
+      </label>
+      <label>Search radius (arcmin) <input name="r" type="number" min="0.01" step="any" value="1" /></label>
+      <fieldset>
+        <legend>Type</legend>
+        {TYPES.map((type) => <label><input type="checkbox" name="type" value={type} /> {type}</label>)}
+      </fieldset>
+      {
+        RANGES.map(([key, title]) => (
+          <fieldset>
+            <legend>{title}</legend>
+            <input name={`${key}_min`} type="number" min="0" step="any" placeholder="min" aria-label={`${title}, minimum`} />
+            <input name={`${key}_max`} type="number" min="0" step="any" placeholder="max" aria-label={`${title}, maximum`} />
+          </fieldset>
+        ))
+      }
+      <fieldset>
+        <legend>Available data</legend>
+        <label><input type="checkbox" name="delays" value="1" /> Time delays</label>
+        <label><input type="checkbox" name="gaia" value="1" /> Gaia DR3</label>
+      </fieldset>
+      <button type="reset">Reset</button>
+    </form>
+    <SkyMap systems={systems} />
+  </div>
+
+  <p class="bar">
+    <output id="count" aria-live="polite">{systems.length} of {systems.length} systems</output>
+    <button type="button" id="download">Download selection (CSV)</button>
+  </p>
+  <div class="scroll">
+    <table id="catalogue">
+      <thead>
+        <tr>
+          {
+            COLUMNS.map(([key, title, style]) => (
+              <th class={style} aria-sort={key === "ra" ? "ascending" : "none"}>
+                <button type="button" data-sort={key}>{title}</button>
+              </th>
+            ))
+          }
+        </tr>
+      </thead>
+      <tbody>
+        {
+          systems.map((lens) => (
+            <tr data-row={lens.slug}>
+              <td><a href={`/lens/${lens.slug}/`}>{lens.name}</a></td>
+              <td class="wide">{lens.ra_str}</td>
+              <td class="wide">{lens.dec_str}</td>
+              <td>{lens.type}</td>
+              <td class="num">{fixed(lens.separation, 2)}</td>
+              <td class="num">{redshift(lens.z_source)}</td>
+              <td class="num wide">{lens.z_lens.map(redshift).join(", ") || EMPTY}</td>
+              <td class="num wide">{lens.delays || EMPTY}</td>
+              <td class="wide"><a href={adsPaper(lens.bibcode)}>{lens.discovery}</a></td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <script type="application/json" id="systems" set:html={JSON.stringify(systems).replace(/</g, "\\u003c")} />
+</Base>
+
+<script>
+  import "../scripts/catalogue";
+</script>
+
+<style>
+  .top { display: grid; grid-template-columns: 22rem 1fr; gap: 1.5rem; align-items: start; }
+  form { display: grid; gap: 0.6rem; }
+  fieldset { display: flex; gap: 0.75rem; margin: 0; padding: 0; border: 0; }
+  legend, .full { font-size: 0.875rem; color: var(--muted); }
+  input[type="search"] { width: 100%; }
+  input[type="number"] { width: 6.5rem; }
+  form > button { justify-self: start; }
+  .bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+  th button { padding: 0; border: 0; background: none; font-weight: 600; }
+  th[aria-sort="ascending"] button::after { content: " ▲"; }
+  th[aria-sort="descending"] button::after { content: " ▼"; }
+  @media (max-width: 52rem) {
+    .top { grid-template-columns: 1fr; }
+    .wide { display: none; }
+  }
+</style>

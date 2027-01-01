@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(rgb(252 252 253), rgb(17 20 26));
+  --panel: light-dark(rgb(243 245 248), rgb(26 31 40));
+  --text: light-dark(rgb(24 29 38), rgb(226 230 237));
+  --muted: light-dark(rgb(88 98 114), rgb(154 164 180));
+  --line: light-dark(rgb(214 219 227), rgb(51 59 73));
+  --link: light-dark(rgb(20 92 158), rgb(122 184 240));
+  /* matplotlib tab10: blue, orange, red, green */
+  --double: rgb(31 119 180);
+  --triple: rgb(255 127 14);
+  --quad: rgb(214 39 40);
+  --galaxy: rgb(44 160 44);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; } /* also needed for SVG elements */
+body { margin: 0; background: var(--bg); color: var(--text); }
+a { color: var(--link); }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+header, main, footer { max-width: 80rem; margin: 0 auto; padding: 0.75rem 1rem; }
+header { display: flex; gap: 1.5rem; align-items: baseline; border-bottom: 1px solid var(--line); }
+header a { text-decoration: none; }
+header .brand { font-weight: 700; color: var(--text); }
+footer { margin-top: 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.875rem; }
+h1 { font-size: 1.5rem; margin: 0.5rem 0; }
+h2 { font-size: 1.125rem; margin: 1.75rem 0 0.5rem; }
+.muted { color: var(--muted); }
+.note { padding: 0.5rem 0.75rem; border-left: 3px solid var(--triple); background: var(--panel); }
+button, input { font: inherit; color: inherit; }
+button, .button {
+  padding: 0.3rem 0.7rem; border: 1px solid var(--line); border-radius: 0.3rem;
+  background: var(--panel); cursor: pointer; text-decoration: none;
+}
+input:not([type="checkbox"]) {
+  padding: 0.3rem 0.5rem; border: 1px solid var(--line); border-radius: 0.3rem; background: var(--bg);
+}
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 0.3rem 0.6rem; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+th.num, td.num { text-align: right; }
+td.wrap { white-space: normal; }

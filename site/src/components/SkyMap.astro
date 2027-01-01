@@ -1,0 +1,64 @@
+---
+import { graticule, hammer } from "../lib/skymap";
+import type { LensType, Summary } from "../lib/types";
+
+interface Props {
+  systems: Summary[];
+}
+const { systems } = Astro.props;
+const SHAPES: Record<LensType, string> = {
+  Double: "M-.022 0a.022 .022 0 1 0 .044 0a.022 .022 0 1 0 -.044 0Z",
+  Triple: "M0 -.036L.032 .022L-.032 .022Z",
+  Quad: "M0 -.038L.038 0L0 .038L-.038 0Z",
+};
+const labels = [
+  { text: "l = 120°", ...hammer(120, 0) },
+  { text: "0°", ...hammer(0, 0) },
+  { text: "240°", ...hammer(240, 0) },
+];
+---
+
+<figure>
+  <svg viewBox="-2.9 -1.5 5.8 3" role="img" aria-label="Sky map of the lenses in galactic coordinates">
+    <g class="grid">{graticule().map((d) => <path d={d} />)}</g>
+    <g class="labels">{labels.map((p) => <text x={p.x + 0.03} y={p.y - 0.03}>{p.text}</text>)}</g>
+    {
+      systems.map((lens) => {
+        const { x, y } = hammer(lens.l, lens.b);
+        return (
+          <a href={`/lens/${lens.slug}/`} tabindex="-1" data-point={lens.slug}>
+            <path class={lens.type} transform={`translate(${x.toFixed(3)} ${y.toFixed(3)})`} d={SHAPES[lens.type]}>
+              <title>{`${lens.name} (${lens.type})`}</title>
+            </path>
+          </a>
+        );
+      })
+    }
+  </svg>
+  <figcaption class="muted">
+    {
+      (Object.keys(SHAPES) as LensType[]).map((type) => (
+        <span>
+          <svg viewBox="-.045 -.045 .09 .09" width="14" height="14" aria-hidden="true"><path class={type} d={SHAPES[type]} /></svg>
+          {type}
+        </span>
+      ))
+    }
+    <span>Galactic coordinates, Hammer projection</span>
+  </figcaption>
+</figure>
+
+<style>
+  figure { margin: 0; }
+  svg { display: block; width: 100%; }
+  figcaption { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.875rem; }
+  figcaption span { display: inline-flex; align-items: center; gap: 0.3rem; }
+  figcaption svg { width: 14px; }
+  .grid path { fill: none; stroke: var(--line); stroke-width: 0.006; }
+  .labels text { font-size: 0.085px; fill: var(--muted); }
+  .Double { fill: var(--double); }
+  .Triple { fill: var(--triple); }
+  .Quad { fill: var(--quad); }
+  a path { fill-opacity: 0.8; }
+  a:hover path { stroke: var(--text); stroke-width: 0.015; }
+</style>
