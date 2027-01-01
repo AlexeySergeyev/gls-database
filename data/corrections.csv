@@ -1,0 +1,7 @@
+name,component,field,old,new,bibcode,comment
+SDSSJ1334+3315,A,zsource,0.5570,2.426,2011ApJ...738...30R,Source redshift; GraL X lists the lens redshift
+SDSSJ1334+3315,B,zsource,0.5570,2.426,2011ApJ...738...30R,Source redshift; GraL X lists the lens redshift
+SDSSJ1334+3315,A,zdef,0.4260,0.557,2011ApJ...738...30R,Lens redshift from the discovery paper
+SDSSJ1334+3315,G,zdef,0.4260,0.557,2011ApJ...738...30R,Lens redshift from the discovery paper
+Q0957+561,A,Comp,A,B,1979Natur.279..381W,Labels swapped: A is the northern image and B is next to the galaxy G1
+Q0957+561,B,Comp,B,A,1979Natur.279..381W,Labels swapped: A is the northern image and B is next to the galaxy G1
