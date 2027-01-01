@@ -1,4 +1,5 @@
 """Bibcodes: parsing and ADS metadata."""
+import html
 import json
 import re
 from pathlib import Path
@@ -26,6 +27,11 @@ def parse_references(text: str) -> list[dict[str, str]]:
     return items
 
 
+def clean_title(title: str) -> str:
+    """Remove HTML tags, entities and repeated spaces from an ADS title."""
+    return " ".join(html.unescape(re.sub(r"</?[A-Za-z][^>]*>", "", title)).split())
+
+
 def match_records(bibcodes: list[str], docs: list[dict]) -> dict[str, dict]:
     """Map each requested bibcode to its ADS record.
 
@@ -44,8 +50,8 @@ def match_records(bibcodes: list[str], docs: list[dict]) -> dict[str, dict]:
                 "bibcode": doc["bibcode"],
                 "authors": doc.get("author", []),
                 "year": int(doc["year"]),
-                "title": (doc.get("title") or [""])[0],
-                "journal": doc.get("pub", ""),
+                "title": clean_title((doc.get("title") or [""])[0]),
+                "journal": clean_title(doc.get("pub", "")),
                 "volume": doc.get("volume", ""),
                 "page": (doc.get("page") or [""])[0],
             }

@@ -1,6 +1,6 @@
 import pytest
 
-from gls_pipeline.references import match_records, parse_references, read_token, split_bibtex
+from gls_pipeline.references import clean_title, match_records, parse_references, read_token, split_bibtex
 
 
 def test_parse_references_handles_bibcodes_and_urls():
@@ -25,6 +25,10 @@ def test_match_records_follows_preprint_to_published_bibcode():
     found = match_records(["2025arXiv250516158S", "1999ApJ...000....0X"], [doc])
     assert list(found) == ["2025arXiv250516158S"]
     assert found["2025arXiv250516158S"]["bibcode"] == "2025A&A...700A...1S"
+
+
+def test_clean_title_removes_markup():
+    assert clean_title("H<SUB>0</SUB> at z &gt;2  for <ASTROBJ>HE 0512</ASTROBJ>") == "H0 at z >2 for HE 0512"
 
 
 def test_split_bibtex():
