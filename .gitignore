@@ -17,3 +17,5 @@ site/.astro/
 # macOS
 .DS_Store
 *.egg-info/
+site/test-results/
+site/playwright-report/
