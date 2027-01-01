@@ -36,9 +36,13 @@ import { RANGE_KEYS, SCALES } from "../lib/ranges";
 
 <style is:global>
   /* All-sky image in the projection of the map. It is moved into place by the script. */
-  #sky { position: absolute; background: url("/sky-day.webp") center / 100% 100%; opacity: 0.5; }
+  #sky { position: absolute; background: url("/sky-day.webp") center / 100% 100%; opacity: 0.9; }
   [data-theme="night"] #sky { background-image: url("/sky-night.webp"); opacity: 0.6; }
-  #plot:has(#sky:not([hidden])) { --faded: rgb(112 130 150); }
+  #plot:has(#sky:not([hidden])) { --faded: rgb(176 188 202); }
+  :root:not([data-theme="night"]) #plot:has(#sky:not([hidden])) text { fill: white; }
+  :root:not([data-theme="night"]) #plot:has(#sky:not([hidden])) .box { fill: white; fill-opacity: 0.18; stroke: white; stroke-width: 1.5; }
+  :root:not([data-theme="night"]) #plot:has(#sky:not([hidden])) .current { stroke: white; stroke-width: 5; }
+  :root:not([data-theme="night"]) #plot:has(#sky:not([hidden])) [data-point]:not(.faded, .current) { stroke: white; stroke-width: 1.2; opacity: 1; }
   #plot:has(#sky:not([hidden])) .axis { stroke: rgb(255 255 255 / 0.55); }
   [data-theme="night"] #plot:has(#sky:not([hidden])) { --faded: rgb(104 120 170); }
   [data-theme="night"] #plot:has(#sky:not([hidden])) .axis { stroke: rgb(160 174 210 / 0.35); }

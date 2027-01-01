@@ -11,7 +11,8 @@ from .images import URL
 HIPS = "CDS/P/DM/flux-color-Rp-G-Bp/I/350/gaiaedr3"
 GALACTIC_CENTRE = (266.40499, -28.93617)  # ICRS, degrees
 SIZE = (1600, 800)  # the ellipse touches all four edges
-BLACK_POINT = 0.36  # brightness of the empty sky in the source image
+# Theme: (brightness that becomes black, contrast). The empty sky of the source has a brightness of 0.36.
+TONES = {"sky-day": (0.2, 1.2), "sky-night": (0.36, 1.5)}
 
 
 def fetch_sky() -> Image.Image:
@@ -28,14 +29,14 @@ def fetch_sky() -> Image.Image:
     return Image.open(BytesIO(reply.content)).convert("RGBA")
 
 
-def darken(image: Image.Image) -> Image.Image:
-    """Turn the grey empty sky black, as seen at night. The transparent corners are kept."""
+def darken(image: Image.Image, black: float, contrast: float) -> Image.Image:
+    """Darken the grey empty sky. The transparent corners are kept."""
     pixels = np.asarray(image, dtype=float) / 255
-    colour = np.clip((pixels[..., :3] - BLACK_POINT) / (1 - BLACK_POINT), 0, 1) ** 1.5
+    colour = np.clip((pixels[..., :3] - black) / (1 - black), 0, 1) ** contrast
     return Image.fromarray((255 * np.dstack([colour, pixels[..., 3]])).round().astype("uint8"))
 
 
 def save_sky(folder: Path) -> None:
     sky = fetch_sky()
-    for name, image in (("sky-day", sky), ("sky-night", darken(sky))):
-        image.resize(SIZE, Image.Resampling.LANCZOS).save(folder / f"{name}.webp", quality=60)
+    for name, tone in TONES.items():
+        darken(sky, *tone).resize(SIZE, Image.Resampling.LANCZOS).save(folder / f"{name}.webp", quality=60)
