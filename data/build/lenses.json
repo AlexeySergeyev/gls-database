@@ -94,7 +94,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0011m0845.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0013p5119",
@@ -181,7 +185,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0013p5119.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "a2744mqso1",
@@ -264,7 +272,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "a2744mqso1.webp",
+   "fov": 149.8,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "he0013m2542",
@@ -341,7 +353,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "he0013m2542.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0028p0631",
@@ -430,7 +446,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0028p0631.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0029m3814",
@@ -584,7 +604,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0029m3814.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0030m1525",
@@ -721,7 +745,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0030m1525.webp",
+   "fov": 12.0,
+   "survey": "DSS2"
+  }
  },
  {
   "slug": "j0030m3358",
@@ -786,7 +814,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0030m3358.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0035-4m2015",
@@ -875,7 +907,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0035-4m2015.webp",
+   "fov": 96.3,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0045m3937",
@@ -948,7 +984,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0045m3937.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0047p2514",
@@ -1035,7 +1075,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0047p2514.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "he0047m1756",
@@ -1152,7 +1196,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "he0047m1756.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0053m2012",
@@ -1302,7 +1350,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0053m2012.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0102p2445",
@@ -1385,7 +1437,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0102p2445.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0112m1650",
@@ -1464,7 +1520,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0112m1650.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0114p0722",
@@ -1557,7 +1617,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0114p0722.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0115m5244",
@@ -1654,7 +1718,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0115m5244.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0116p4052",
@@ -1727,7 +1795,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0116p4052.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0123m0455",
@@ -1826,7 +1898,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0123m0455.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0124m0033",
@@ -1905,7 +1981,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0124m0033.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b0128p437",
@@ -2012,7 +2092,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b0128p437.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "pmnj0134m0931",
@@ -2119,7 +2203,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "pmnj0134m0931.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0140m1152",
@@ -2212,7 +2300,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0140m1152.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "psj0140p4107",
@@ -2285,7 +2377,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "psj0140p4107.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "q0142m100",
@@ -2388,7 +2484,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "q0142m100.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "wga0146m1133",
@@ -2463,7 +2563,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wga0146m1133.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "2masxj01471020p4630433",
@@ -2586,7 +2690,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "2masxj01471020p4630433.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "desj0150m4041",
@@ -2663,7 +2771,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0150m4041.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0152m2448",
@@ -2756,7 +2868,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0152m2448.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0156m2751",
@@ -2829,7 +2945,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0156m2751.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "qj0158m4325",
@@ -2918,7 +3038,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "qj0158m4325.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0200m1509",
@@ -2991,7 +3115,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0200m1509.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0203p1612",
@@ -3070,7 +3198,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0203p1612.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0209m3841",
@@ -3143,7 +3275,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0209m3841.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "wg0214m2105",
@@ -3304,7 +3440,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wg0214m2105.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "oglej021812-34m733535-8",
@@ -3379,7 +3519,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "oglej021812-34m733535-8.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b0218p357",
@@ -3482,7 +3626,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b0218p357.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "hscj022622m042522",
@@ -3547,7 +3695,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hscj022622m042522.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0228p3953",
@@ -3620,7 +3772,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0228p3953.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0232m2429",
@@ -3693,7 +3849,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0232m2429.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "he0230m2130",
@@ -3868,7 +4028,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "he0230m2130.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0235m2433",
@@ -3955,7 +4119,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0235m2433.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0245m0556",
@@ -4032,7 +4200,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0245m0556.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj0246m1845",
@@ -4111,7 +4283,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj0246m1845.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss0246m0825",
@@ -4230,7 +4406,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss0246m0825.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0247p7706",
@@ -4303,7 +4483,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0247p7706.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0247m0800",
@@ -4384,7 +4568,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0247m0800.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0247m2646",
@@ -4473,7 +4661,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0247m2646.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0247m6349",
@@ -4552,7 +4744,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0247m6349.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj024848742p191330571",
@@ -4675,7 +4871,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj024848742p191330571.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0256p0153",
@@ -4768,7 +4968,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0256p0153.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "wgd0259m2338",
@@ -4843,7 +5047,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wgd0259m2338.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "wise025942-9m163543",
@@ -5005,7 +5213,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wise025942-9m163543.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0310m5545",
@@ -5098,7 +5310,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0310m5545.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0321m4428",
@@ -5187,7 +5403,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0321m4428.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0325m2232",
@@ -5260,7 +5480,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0325m2232.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "coolj0335m1927",
@@ -5353,7 +5577,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "coolj0335m1927.webp",
+   "fov": 58.2,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0339m6121",
@@ -5426,7 +5654,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0339m6121.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0340m2545",
@@ -5519,7 +5751,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0340m2545.webp",
+   "fov": 17.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj034611-0p215444-6",
@@ -5592,7 +5828,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj034611-0p215444-6.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0346m6414",
@@ -5665,7 +5905,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0346m6414.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0347m2154",
@@ -5758,7 +6002,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0347m2154.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0348m4015",
@@ -5831,7 +6079,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0348m4015.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0350m4611",
@@ -5904,7 +6156,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0350m4611.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0355m5624",
@@ -5977,7 +6233,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0355m5624.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "whj0400m27",
@@ -6066,7 +6326,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "whj0400m27.webp",
+   "fov": 44.5,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0401m2514",
@@ -6139,7 +6403,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0401m2514.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0402m4220",
@@ -6212,7 +6480,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0402m4220.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "bb92-0401m1613",
@@ -6273,7 +6545,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "bb92-0401m1613.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0405m3730",
@@ -6352,7 +6628,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0405m3730.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj040559-80m330851-4",
@@ -6469,7 +6749,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj040559-80m330851-4.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj040710-22m500600-9",
@@ -6554,7 +6838,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj040710-22m500600-9.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0407m1931",
@@ -6633,7 +6921,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0407m1931.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0408m5354",
@@ -6776,7 +7068,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0408m5354.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "mgj0414p0534",
@@ -6899,7 +7195,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "mgj0414p0534.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0416m5606",
@@ -6972,7 +7272,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0416m5606.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0416p7428",
@@ -7065,7 +7369,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0416p7428.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0417p3325",
@@ -7154,7 +7462,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0417p3325.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0420m4037",
@@ -7308,7 +7620,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0420m4037.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "psj042913-17p142840-9",
@@ -7409,7 +7725,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "psj042913-17p142840-9.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "he0435m1223",
@@ -7565,7 +7885,11 @@
    }
   ],
   "note": "Published and Gaia positions in GraL X disagree for this system: component labels may be swapped.",
-  "image": null
+  "image": {
+   "file": "he0435m1223.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j043947-08p163415-7",
@@ -7640,7 +7964,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j043947-08p163415-7.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0440m0905",
@@ -7713,7 +8041,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0440m0905.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b0445p123",
@@ -7816,7 +8148,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b0445p123.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0457m7820",
@@ -7909,7 +8245,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0457m7820.webp",
+   "fov": 12.2,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j050129-5m073309",
@@ -8006,7 +8346,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j050129-5m073309.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0501m4118",
@@ -8089,7 +8433,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0501m4118.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0504m2446",
@@ -8162,7 +8510,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0504m2446.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "he0512m3329",
@@ -8255,7 +8607,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "he0512m3329.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0525m4153",
@@ -8310,7 +8666,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0525m4153.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0526m3933",
@@ -8383,7 +8743,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0526m3933.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0530m3730",
@@ -8500,7 +8864,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0530m3730.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "coolj0542m2125",
@@ -8589,7 +8957,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "coolj0542m2125.webp",
+   "fov": 64.9,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0544p4350",
@@ -8662,7 +9034,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0544p4350.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "psj0557m2959",
@@ -8735,7 +9111,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "psj0557m2959.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0600m4649",
@@ -8808,7 +9188,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0600m4649.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj0602m4335",
@@ -8891,7 +9275,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj0602m4335.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj060710-8m215217",
@@ -9002,7 +9390,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj060710-8m215217.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj060841-4p422937",
@@ -9103,7 +9495,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj060841-4p422937.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0628m7448",
@@ -9176,7 +9572,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0628m7448.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0630m1201",
@@ -9321,7 +9721,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0630m1201.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "b0631p519",
@@ -9437,7 +9841,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b0631p519.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0635p6452",
@@ -9512,7 +9920,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0635p6452.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0642p5617",
@@ -9581,7 +9993,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0642p5617.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0643p2725",
@@ -9656,7 +10072,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0643p2725.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "gralj065904-1p162909",
@@ -9814,7 +10234,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj065904-1p162909.webp",
+   "fov": 13.1,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "b0712p472",
@@ -9935,7 +10359,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b0712p472.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0734p1915",
@@ -10008,7 +10436,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0734p1915.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0737p4825",
@@ -10105,7 +10537,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0737p4825.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0740p0635",
@@ -10178,7 +10614,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0740p0635.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "b0739p366",
@@ -10257,7 +10697,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b0739p366.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0743p2457",
@@ -10356,7 +10800,11 @@
    }
   ],
   "note": "Published and Gaia positions in GraL X disagree for this system: component labels may be swapped.",
-  "image": null
+  "image": {
+   "file": "sdssj0743p2457.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desij0746p1344",
@@ -10429,7 +10877,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desij0746p1344.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss0746p4403",
@@ -10510,7 +10962,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss0746p4403.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "mg0751p2716",
@@ -10688,7 +11144,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "mg0751p2716.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0803p3908",
@@ -10793,7 +11253,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0803p3908.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss0806p2006",
@@ -10884,7 +11348,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss0806p2006.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hs0810p2554",
@@ -10985,7 +11453,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hs0810p2554.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj081828-3m261325",
@@ -11108,7 +11580,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj081828-3m261325.webp",
+   "fov": 15.6,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "gralj081830p060137",
@@ -11193,7 +11669,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj081830p060137.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0819p5356",
@@ -11286,7 +11766,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0819p5356.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0820p0812",
@@ -11381,7 +11865,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0820p0812.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hs0818p1227",
@@ -11484,7 +11972,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hs0818p1227.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0821p4542",
@@ -11577,7 +12069,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0821p4542.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0823p2418",
@@ -11664,7 +12160,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0823p2418.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0826p7002",
@@ -11747,7 +12247,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0826p7002.webp",
+   "fov": 14.6,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "apm08279p5255",
@@ -11844,7 +12348,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "apm08279p5255.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0832p0404",
@@ -11951,7 +12459,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0832p0404.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0833p0331",
@@ -12024,7 +12536,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0833p0331.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0833p2612",
@@ -12079,7 +12595,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0833p2612.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0834m2933",
@@ -12152,7 +12672,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0834m2933.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j0840p3550",
@@ -12247,7 +12771,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0840p3550.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b0850p054",
@@ -12330,7 +12858,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b0850p054.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj0859m3011",
@@ -12409,7 +12941,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj0859m3011.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "sdss0903p5028",
@@ -12546,7 +13082,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss0903p5028.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0904p1512",
@@ -12619,7 +13159,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0904p1512.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0904p3343",
@@ -12706,7 +13250,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0904p3343.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj090710-5p000321-7",
@@ -12787,7 +13335,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj090710-5p000321-7.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0909p4449",
@@ -12880,7 +13432,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0909p4449.webp",
+   "fov": 34.5,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0911m0948",
@@ -12941,7 +13497,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0911m0948.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "rxj0911p0551",
@@ -13097,7 +13657,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "rxj0911p0551.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hscj091148p041852",
@@ -13158,7 +13722,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hscj091148p041852.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sbs0909p532",
@@ -13261,7 +13829,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sbs0909p532.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hscj091843-27m022007-5",
@@ -13356,7 +13928,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hscj091843-27m022007-5.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0921p3020",
@@ -13431,7 +14007,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0921p3020.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0921p2854",
@@ -13524,7 +14104,11 @@
    }
   ],
   "note": "Published and Gaia positions in GraL X disagree for this system: component labels may be swapped.",
-  "image": null
+  "image": {
+   "file": "sdssj0921p2854.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0924p4235",
@@ -13617,7 +14201,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0924p4235.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss0924p0219",
@@ -13775,7 +14363,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss0924p0219.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0936m1211",
@@ -13854,7 +14446,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0936m1211.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0937p5835",
@@ -13927,7 +14523,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0937p5835.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0941p0518",
@@ -14006,7 +14606,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0941p0518.webp",
+   "fov": 13.4,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0943p3532",
@@ -14079,7 +14683,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0943p3532.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj0946p1835",
@@ -14200,7 +14808,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj0946p1835.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0949p4208",
@@ -14295,7 +14907,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0949p4208.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0950p4329",
@@ -14350,7 +14966,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0950p4329.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "fbq0951p2635",
@@ -14453,7 +15073,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "fbq0951p2635.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0954m0022",
@@ -14522,7 +15146,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0954m0022.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j0954m1421",
@@ -14605,7 +15233,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j0954m1421.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "bri0952m0115",
@@ -14698,7 +15330,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "bri0952m0115.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "cosmos5921p0638",
@@ -14819,7 +15455,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "cosmos5921p0638.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "q0957p561",
@@ -14941,7 +15581,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "q0957p561.webp",
+   "fov": 15.4,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1001p5027",
@@ -15060,7 +15704,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1001p5027.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "cxcoj100201-50p020330-0",
@@ -15139,7 +15787,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "cxcoj100201-50p020330-0.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1003p0651",
@@ -15232,7 +15884,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1003p0651.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1004p1229",
@@ -15325,7 +15981,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1004p1229.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1004p4112",
@@ -15483,7 +16143,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1004p4112.webp",
+   "fov": 36.8,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1008p0046",
@@ -15556,7 +16220,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1008p0046.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1008p0929",
@@ -15629,7 +16297,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1008p0929.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj1008m2215",
@@ -15708,7 +16380,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj1008m2215.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "lbqs1009m0252",
@@ -15787,7 +16463,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "lbqs1009m0252.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "q1017m207",
@@ -15866,7 +16546,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "q1017m207.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1021p4913",
@@ -15947,7 +16631,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1021p4913.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1025m2246",
@@ -16016,7 +16704,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1025m2246.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1029p2623",
@@ -16144,7 +16836,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1029p2623.webp",
+   "fov": 56.3,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b1030p074",
@@ -16219,7 +16915,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1030p074.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1037p0018",
@@ -16292,7 +16992,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1037p0018.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1041p1710",
@@ -16365,7 +17069,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1041p1710.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "w2mj104222-11p164115-3",
@@ -16502,7 +17210,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "w2mj104222-11p164115-3.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "kids1042p0023",
@@ -16575,7 +17287,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "kids1042p0023.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1051p0334",
@@ -16648,7 +17364,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1051p0334.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj105440-83p273306-4",
@@ -16733,7 +17453,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj105440-83p273306-4.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j105501-74p462736-7",
@@ -16832,7 +17556,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j105501-74p462736-7.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "he1104m1805",
@@ -16939,7 +17667,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "he1104m1805.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1111p3804",
@@ -17014,7 +17746,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1111p3804.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "he1113m0641",
@@ -17135,7 +17871,11 @@
    }
   ],
   "note": "Published and Gaia positions in GraL X disagree for this system: component labels may be swapped.",
-  "image": null
+  "image": {
+   "file": "he1113m0641.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "pg1115p080",
@@ -17276,7 +18016,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "pg1115p080.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj112455-35p571057-39",
@@ -17349,7 +18093,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj112455-35p571057-39.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1128p2402",
@@ -17426,7 +18174,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1128p2402.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b1127p385",
@@ -17519,7 +18271,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1127p385.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj113100013m441959935",
@@ -17656,7 +18412,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj113100013m441959935.webp",
+   "fov": 12.0,
+   "survey": "DSS2"
+  }
  },
  {
   "slug": "rxj1131m1231",
@@ -17812,7 +18572,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "rxj1131m1231.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "mg1131p0456",
@@ -17929,7 +18693,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "mg1131p0456.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1131p1915",
@@ -18012,7 +18780,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1131p1915.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "2massj11344050m2103230",
@@ -18164,7 +18936,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "2massj11344050m2103230.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1137m1245",
@@ -18233,7 +19009,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1137m1245.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1138p0314",
@@ -18356,7 +19136,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1138p0314.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1146p3254",
@@ -18449,7 +19233,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1146p3254.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hscj115252p004733",
@@ -18598,7 +19386,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hscj115252p004733.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "coolj1153p0755",
@@ -18663,7 +19455,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "coolj1153p0755.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1155p6346",
@@ -18758,7 +19554,11 @@
    }
   ],
   "note": "Published and Gaia positions in GraL X disagree for this system: component labels may be swapped.",
-  "image": null
+  "image": {
+   "file": "sdss1155p6346.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b1152p199",
@@ -18865,7 +19665,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1152p199.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1201p4013",
@@ -18944,7 +19748,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1201p4013.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1206p4332",
@@ -19077,7 +19885,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1206p4332.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1209m1929",
@@ -19146,7 +19958,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1209m1929.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j121533m005842",
@@ -19207,7 +20023,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j121533m005842.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j121646-04p352941-5",
@@ -19330,7 +20150,11 @@
    }
   ],
   "note": "Published and Gaia positions in GraL X disagree for this system: component labels may be swapped.",
-  "image": null
+  "image": {
+   "file": "j121646-04p352941-5.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j122018p011253",
@@ -19405,7 +20229,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j122018p011253.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1226m0006",
@@ -19510,7 +20338,11 @@
    }
   ],
   "note": "Published and Gaia positions in GraL X disagree for this system: component labels may be swapped.",
-  "image": null
+  "image": {
+   "file": "sdss1226m0006.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1233m0227",
@@ -19591,7 +20423,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1233m0227.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1233m3542",
@@ -19672,7 +20508,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1233m3542.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1237p3340",
@@ -19751,7 +20591,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1237p3340.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1238p2846",
@@ -19838,7 +20682,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1238p2846.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1247m3253",
@@ -19911,7 +20759,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1247m3253.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj125107-57p293540-5",
@@ -20034,7 +20886,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj125107-57p293540-5.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hst12531m2914",
@@ -20151,7 +21007,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hst12531m2914.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj12544p2235",
@@ -20264,7 +21124,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj12544p2235.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1254p1857",
@@ -20357,7 +21221,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1254p1857.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1255p0737",
@@ -20426,7 +21294,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1255p0737.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj125819-24p165717-6",
@@ -20511,7 +21383,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj125819-24p165717-6.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j125856-3m031944",
@@ -20626,7 +21502,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j125856-3m031944.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj125955-5p124152-6",
@@ -20695,7 +21575,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj125955-5p124152-6.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1303p1816",
@@ -20774,7 +21658,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1303p1816.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj130443-58p200104-2",
@@ -20859,7 +21747,11 @@
    }
   ],
   "note": "Published and Gaia positions in GraL X disagree for this system: component labels may be swapped.",
-  "image": null
+  "image": {
+   "file": "sdssj130443-58p200104-2.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1307p0642",
@@ -20934,7 +21826,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1307p0642.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "2massj13102005m1714579",
@@ -21106,7 +22002,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "2massj13102005m1714579.webp",
+   "fov": 14.3,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj131339-98p515128-4",
@@ -21201,7 +22101,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj131339-98p515128-4.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj132059-17p164402-5",
@@ -21286,7 +22190,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj132059-17p164402-5.webp",
+   "fov": 21.4,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1322p1052",
@@ -21435,7 +22343,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1322p1052.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1326p4806",
@@ -21514,7 +22426,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1326p4806.webp",
+   "fov": 52.6,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1326p3020",
@@ -21593,7 +22509,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1326p3020.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1330p3800",
@@ -21680,7 +22600,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1330p3800.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1330p1810",
@@ -21801,7 +22725,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1330p1810.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1332p0347",
@@ -21882,7 +22810,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1332p0347.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1334p3315",
@@ -21975,7 +22907,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1334p3315.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1335p0118",
@@ -22078,7 +23014,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1335p0118.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1339p1310",
@@ -22171,7 +23111,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1339p1310.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1344p6200",
@@ -22240,7 +23184,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1344p6200.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj134859-31p122653-2",
@@ -22321,7 +23269,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj134859-31p122653-2.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1353p1138",
@@ -22434,7 +23386,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1353p1138.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "q1355m2257",
@@ -22537,7 +23493,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "q1355m2257.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj135944-21p012809-8",
@@ -22616,7 +23576,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj135944-21p012809-8.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1400p3134",
@@ -22725,7 +23689,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1400p3134.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b1359p154",
@@ -22912,7 +23880,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1359p154.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1405p0959",
@@ -22993,7 +23965,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1405p0959.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1406p6126",
@@ -23092,7 +24068,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1406p6126.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1408p0422",
@@ -23161,7 +24141,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1408p0422.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hst14113p5211",
@@ -23282,7 +24266,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hst14113p5211.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hscj141136m010216",
@@ -23343,7 +24331,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hscj141136m010216.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1412p5204",
@@ -23430,7 +24422,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1412p5204.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "h1413p117",
@@ -23571,7 +24567,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "h1413p117.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hst14164p5215",
@@ -23650,7 +24650,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hst14164p5215.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hst14176p5226",
@@ -23715,7 +24719,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hst14176p5226.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b1422p231",
@@ -23856,7 +24864,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1422p231.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1433p6007",
@@ -23997,7 +25009,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1433p6007.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1442p4055",
@@ -24100,7 +25116,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1442p4055.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1452p4224",
@@ -24193,7 +25213,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1452p4224.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1455p1447",
@@ -24286,7 +25310,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1455p1447.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1458m0202",
@@ -24373,7 +25401,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1458m0202.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1508p3844",
@@ -24462,7 +25494,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1508p3844.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1515p1511",
@@ -24592,7 +25628,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1515p1511.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1515p3137",
@@ -24665,7 +25705,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1515p3137.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1518p4658",
@@ -24738,7 +25782,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1518p4658.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sbs1520p530",
@@ -24841,7 +25889,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sbs1520p530.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1524p4801",
@@ -24914,7 +25966,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1524p4801.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj152445-62p440949-5",
@@ -24995,7 +26051,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj152445-62p440949-5.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1526m1400",
@@ -25088,7 +26148,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1526m1400.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj152720-1p014139",
@@ -25173,7 +26237,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj152720-1p014139.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj152938-9p103803",
@@ -25258,7 +26326,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj152938-9p103803.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj1537m3010",
@@ -25424,7 +26496,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj1537m3010.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1537p3014",
@@ -25517,7 +26593,11 @@
    }
   ],
   "note": "Published and Gaia positions in GraL X disagree for this system: component labels may be swapped.",
-  "image": null
+  "image": {
+   "file": "sdssj1537p3014.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1548m2914",
@@ -25596,7 +26676,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1548m2914.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "mg1549p3047",
@@ -25778,7 +26862,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "mg1549p3047.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1550p0221",
@@ -25851,7 +26939,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1550p0221.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1553p3149",
@@ -25924,7 +27016,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1553p3149.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1555p3118",
@@ -25997,7 +27093,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1555p3118.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj155656-1m135210-1",
@@ -26076,7 +27176,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj155656-1m135210-1.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b1555p375",
@@ -26187,7 +27291,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1555p375.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b1600p434",
@@ -26304,7 +27412,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1600p434.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1602p4526",
@@ -26399,7 +27511,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1602p4526.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1606m2333",
@@ -26551,7 +27667,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1606m2333.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1608p2716",
@@ -26680,7 +27800,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1608p2716.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b1608p656",
@@ -26836,7 +27960,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1608p656.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1612p3920",
@@ -26909,7 +28037,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1612p3920.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1616p1415",
@@ -26982,7 +28114,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1616p1415.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1617p3827",
@@ -27090,7 +28226,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1617p3827.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj162026-14p120342-0",
@@ -27195,7 +28335,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj162026-14p120342-0.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1623p7533",
@@ -27268,7 +28412,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1623p7533.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1627m0224",
@@ -27341,7 +28489,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1627m0224.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "pmnj1632m0033",
@@ -27434,7 +28586,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "pmnj1632m0033.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "fbq1633p3134",
@@ -27531,7 +28687,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "fbq1633p3134.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1640p1045",
@@ -27620,7 +28780,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1640p1045.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj1640p1932",
@@ -27761,7 +28925,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj1640p1932.webp",
+   "fov": 12.7,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdss1650p4251",
@@ -27852,7 +29020,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdss1650p4251.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj165105-3m041725",
@@ -27981,7 +29153,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj165105-3m041725.webp",
+   "fov": 25.2,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j1653p5155",
@@ -28054,7 +29230,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1653p5155.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "mg1654p1346",
@@ -28143,7 +29323,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "mg1654p1346.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1709p3828",
@@ -28232,7 +29416,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1709p3828.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1710p4332",
@@ -28321,7 +29509,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1710p4332.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1721p8842",
@@ -28476,7 +29668,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1721p8842.webp",
+   "fov": 12.5,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j1800p5305",
@@ -28545,7 +29741,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1800p5305.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "psj1800p0146",
@@ -28618,7 +29818,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "psj1800p0146.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "gralj1817p2729",
@@ -28749,7 +29953,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj1817p2729.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1831p5447",
@@ -28838,7 +30046,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1831p5447.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "pks1830m211",
@@ -28941,7 +30153,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "pks1830m211.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "pmnj1838m3427",
@@ -29034,7 +30250,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "pmnj1838m3427.webp",
+   "fov": 12.0,
+   "survey": "DSS2"
+  }
  },
  {
   "slug": "b1933p503",
@@ -29099,7 +30319,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1933p503.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "b1938p666",
@@ -29168,7 +30392,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b1938p666.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j1945m2857",
@@ -29237,7 +30465,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1945m2857.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j1949p7732",
@@ -29310,7 +30542,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j1949p7732.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "pmnj2004m1349",
@@ -29389,7 +30625,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "pmnj2004m1349.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j2015p0707",
@@ -29462,7 +30702,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2015p0707.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "gralj201749047p620443509",
@@ -29549,7 +30793,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj201749047p620443509.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "mg2016p112",
@@ -29661,7 +30909,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "mg2016p112.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "wgd2021m4115",
@@ -29768,7 +31020,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wgd2021m4115.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "wfi2026m4536",
@@ -29909,7 +31165,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wfi2026m4536.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "wfi2033m4723",
@@ -30050,7 +31310,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wfi2033m4723.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj203802m400815",
@@ -30217,7 +31481,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj203802m400815.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b2045p265",
@@ -30352,7 +31620,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b2045p265.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "wg2100m4452",
@@ -30495,7 +31767,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wg2100m4452.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj210329-0m085049",
@@ -30582,7 +31858,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj210329-0m085049.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2106m4944",
@@ -30671,7 +31951,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2106m4944.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "psj2107m1611",
@@ -30792,7 +32076,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "psj2107m1611.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j2110m3755",
@@ -30865,7 +32153,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2110m3755.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b2108p213",
@@ -30972,7 +32264,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b2108p213.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "b2114p022",
@@ -31047,7 +32343,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b2114p022.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desij2121m0826",
@@ -31120,7 +32420,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desij2121m0826.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "psj2122m1621",
@@ -31193,7 +32497,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "psj2122m1621.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j2124p1632",
@@ -31278,7 +32586,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2124p1632.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2132p2603",
@@ -31351,7 +32663,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2132p2603.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "q2138m431",
@@ -31434,7 +32750,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "q2138m431.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2145p6345",
@@ -31549,7 +32869,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2145p6345.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "sdssj2146m0047",
@@ -31646,7 +32970,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj2146m0047.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2147m1340",
@@ -31719,7 +33047,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2147m1340.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj215028-71m465251-3",
@@ -31792,7 +33124,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj215028-71m465251-3.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "he2149m2745",
@@ -31895,7 +33231,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "he2149m2745.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "desj2158m5812",
@@ -31974,7 +33314,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj2158m5812.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj220015-6p144859-5",
@@ -32067,7 +33411,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj220015-6p144859-5.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "cy2201m3201",
@@ -32146,7 +33494,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "cy2201m3201.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2205p1019",
@@ -32225,7 +33577,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2205p1019.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2205m3727",
@@ -32371,7 +33727,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2205m3727.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "hs2209p1914",
@@ -32454,7 +33814,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "hs2209p1914.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2213m5926",
@@ -32509,7 +33873,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2213m5926.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "a2213m2652",
@@ -32582,7 +33950,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "a2213m2652.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j221849-86m332243-6",
@@ -32655,7 +34027,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j221849-86m332243-6.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "sdssj2222p2745",
@@ -32852,7 +34228,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "sdssj2222p2745.webp",
+   "fov": 37.9,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "g2237p0305",
@@ -32975,7 +34355,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "g2237p0305.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2250p2117",
@@ -33048,7 +34432,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2250p2117.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2257p2349",
@@ -33121,7 +34509,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2257p2349.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "wise2304m2214",
@@ -33200,7 +34592,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wise2304m2214.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "j2305p3714",
@@ -33285,7 +34681,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2305p3714.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "kids2307m3039",
@@ -33364,7 +34764,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "kids2307m3039.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2308p3201",
@@ -33433,7 +34837,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2308p3201.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2316p0610",
@@ -33502,7 +34910,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2316p0610.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "b2319p052",
@@ -33610,7 +35022,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "b2319p052.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "pss2322p1944",
@@ -33707,7 +35123,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "pss2322p1944.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "vdesj2325m5229",
@@ -33796,7 +35216,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "vdesj2325m5229.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "wise2329m1258",
@@ -33879,7 +35303,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "wise2329m1258.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2332m1852",
@@ -33954,7 +35382,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2332m1852.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  },
  {
   "slug": "ulasj234311-93m005034-0",
@@ -34039,7 +35471,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "ulasj234311-93m005034-0.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "gralj234330-6p043557-9",
@@ -34118,7 +35554,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "gralj234330-6p043557-9.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "atlasj2344m3056",
@@ -34241,7 +35681,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "atlasj2344m3056.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "desj2349m4518",
@@ -34314,7 +35758,11 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "desj2349m4518.webp",
+   "fov": 12.0,
+   "survey": "DESI Legacy Surveys DR10"
+  }
  },
  {
   "slug": "j2350p3654",
@@ -34415,6 +35863,10 @@
    }
   ],
   "note": null,
-  "image": null
+  "image": {
+   "file": "j2350p3654.webp",
+   "fov": 12.0,
+   "survey": "Pan-STARRS DR1"
+  }
  }
 ]

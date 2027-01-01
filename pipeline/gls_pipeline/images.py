@@ -25,8 +25,17 @@ def is_blank(image: Image.Image) -> bool:
     return max(ImageStat.Stat(image.convert("RGB")).stddev) < 2
 
 
+def has_all_bands(image: Image.Image) -> bool:
+    """False if a colour channel is almost black because the survey lacks a filter."""
+    return min(ImageStat.Stat(image.convert("RGB")).mean) >= 8
+
+
 def fetch_cutout(ra: float, dec: float, fov: float, session: requests.Session) -> tuple[str, Image.Image] | None:
-    """Return (survey name, image) from the first survey that has data."""
+    """Return (survey name, image) from the first survey with data in all filters.
+
+    If no survey has all filters, the first image with any data is used.
+    """
+    incomplete = None
     for survey, hips in SURVEYS:
         reply = session.get(
             URL,
@@ -38,9 +47,12 @@ def fetch_cutout(ra: float, dec: float, fov: float, session: requests.Session) -
         )
         reply.raise_for_status()
         image = Image.open(BytesIO(reply.content)).convert("RGB")
-        if not is_blank(image):
+        if is_blank(image):
+            continue
+        if has_all_bands(image):
             return survey, image
-    return None
+        incomplete = incomplete or (survey, image)
+    return incomplete
 
 
 def save_cutout(lens: dict, folder: Path, session: requests.Session) -> dict | None:
