@@ -24,6 +24,7 @@ def test_q0957(catalogue):
     assert offset["A"][1] - offset["B"][1] == pytest.approx(6.05, abs=0.01)  # A is the northern image
     assert offset["G1"][1] - offset["B"][1] == pytest.approx(1.03, abs=0.01)  # G1 is next to B
     assert lens["note"] is None
+    assert [(w["component"], w["w1"]) for w in lens["wise"]] == [("A", 13.507), ("B", 13.261)]
 
 
 def test_notes(catalogue):

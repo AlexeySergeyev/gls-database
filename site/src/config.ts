@@ -1,7 +1,7 @@
 /** External services. Change an address here to switch to a mirror. */
 export const SERVICES = {
   ads: "https://ui.adsabs.harvard.edu",
-  simbad: "https://simbad.cfa.harvard.edu/simbad",
+  simbad: "https://simbad.idia.ac.za/simbad",
   vizier: "https://vizier.idia.ac.za/viz-bin",
   ned: "https://ned.ipac.caltech.edu",
 };

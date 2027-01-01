@@ -12,6 +12,9 @@ export function getStaticPaths() {
 }
 const { lens } = Astro.props as { lens: Lens };
 const value = (z: Sourced) => redshift(z.value) + (z.uncertain ? " (uncertain)" : "");
+// The component is shown only if the system has several WISE sources.
+const wise = (w: Lens["wise"][number]) =>
+  `${lens.wise.length > 1 ? `${w.component}: ` : ""}${fixed(w.w1, 2)}, ${fixed(w.w2, 2)}`;
 const origins = (items: Sourced[]) => [...new Set(items.map((z) => originLabel(z.source)))].join(", ") || EMPTY;
 const degrees = `${lens.ra.toFixed(6)} ${lens.dec.toFixed(6)}`;
 const parameters = [
@@ -19,7 +22,7 @@ const parameters = [
   ["Maximum separation", lens.separation === null ? EMPTY : `${fixed(lens.separation, 2)}″`, "GraL X"],
   ["Source redshift", lens.z_source ? value(lens.z_source) : EMPTY, origins(lens.z_source ? [lens.z_source] : [])],
   ["Lens redshift", lens.z_lens.map(value).join(", ") || EMPTY, origins(lens.z_lens)],
-  ["WISE W1, W2 (mag)", lens.wise ? `${fixed(lens.wise.w1, 2)}, ${fixed(lens.wise.w2, 2)}` : EMPTY, lens.wise ? originLabel(lens.wise.source) : EMPTY],
+  ["WISE W1, W2 (mag)", lens.wise.map(wise).join("; ") || EMPTY, lens.wise[0] ? originLabel(lens.wise[0].source) : EMPTY],
 ];
 ---
 

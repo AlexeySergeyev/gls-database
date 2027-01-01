@@ -1,10 +1,12 @@
 import { expect, it } from "vitest";
-import { adsObject, adsPaper } from "../src/lib/links";
+import { adsMentions, adsPaper } from "../src/lib/links";
 import { hammer } from "../src/lib/skymap";
 
 it("encodes ADS links", () => {
   expect(adsPaper("2012A&A...538A..99S")).toBe("https://ui.adsabs.harvard.edu/abs/2012A%26A...538A..99S/abstract");
-  expect(decodeURIComponent(adsObject(10, -0.5))).toContain('object:"10.00000 -0.50000:0.0028"');
+  expect(decodeURIComponent(adsMentions(["HE0435-1223", "J0435-1223", "SDSSJ0248+1913"]))).toContain(
+    'full:("HE0435-1223" OR "J0435-1223" OR "SDSSJ0248+1913" OR "HE 0435-1223" OR "SDSS J0248+1913")',
+  );
 });
 
 it("projects the sky with longitude growing to the left", () => {

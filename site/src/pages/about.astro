@@ -26,7 +26,7 @@ const COLUMNS = [
   ["*_origin", "Where the value comes from: gral-x, cambridge, or correction:<bibcode>"],
   ["astrometry", "Origin of the component position: Gaia DR3, Gaia FPR, HST or the publication"],
   ["g_mag, bp_mag, rp_mag", "Gaia DR3 mean magnitudes"],
-  ["w1_mag, w2_mag", "AllWISE magnitudes of the blended system"],
+  ["w1_mag, w2_mag", "AllWISE magnitudes. WISE usually blends the components. Several sources are separated by “;”"],
   ["delay_days, error_days", "Time delay between two images and its error. Signs follow GraL X"],
 ];
 const delays = lenses.reduce((total, lens) => total + lens.delays.length, 0);

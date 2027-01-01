@@ -62,7 +62,7 @@ def test_catalogue_merges_duplicates_and_fills_gaps(component):
     assert [r["bibcode"] for r in lens["references"]] == ["2018MNRAS.479.5060L", "2025arXiv250903858H"]
     assert lens["z_source"] == {"value": 1.59, "source": "cambridge", "uncertain": False}
     assert lens["z_lens"] == [{"value": 0.55, "source": "cambridge", "uncertain": True}]
-    assert lens["wise"] == {"w1": 15.19, "w2": 14.45, "source": "cambridge"}
+    assert lens["wise"] == [{"component": None, "w1": 15.19, "w2": 14.45, "source": "cambridge"}]
     assert lens["note"] == "Check labels"
     assert report["unmatched"] == ["FAR"]
     assert len(report["filled"]) == 3

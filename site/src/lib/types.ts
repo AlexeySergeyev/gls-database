@@ -41,7 +41,7 @@ export interface Lens {
   separation: number | null;
   z_source: Sourced | null;
   z_lens: Sourced[];
-  wise: { w1: number; w2: number | null; source: string } | null;
+  wise: { component: string | null; w1: number; w2: number | null; source: string }[];
   discovery: { author: string; year: number }[];
   components: Component[];
   delays: { pair: string; value: number; error: number | null }[];

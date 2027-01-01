@@ -84,6 +84,20 @@ def _lens_redshifts(rows: list[Row], applied: dict, z_source: dict | None) -> li
     return [z for z in found if z_source is None or z["value"] < z_source["value"]]
 
 
+def _wise(rows: list[Row]) -> list[dict]:
+    """AllWISE sources. Wide systems can have more than one."""
+    found: dict[str, dict] = {}
+    for row in rows:
+        if row["AllWISE"] and row["AllWISE"] not in found:
+            found[row["AllWISE"]] = {
+                "component": row["Comp"],
+                "w1": number(row["W1mag"]),
+                "w2": number(row["W2mag"]),
+                "source": GRAL,
+            }
+    return list(found.values())
+
+
 def _component(row: Row, ra0: float, dec0: float) -> dict:
     ra, dec = parse_sexagesimal(row["RAJ2000"], row["DEJ2000"])
     dx, dy = offsets(ra, dec, ra0, dec0)
@@ -108,7 +122,6 @@ def build_lens(name: str, rows: list[Row], delay: Row | None, applied: dict) -> 
     rows = sorted(rows, key=lambda r: (component_kind(r["Comp"]) == "galaxy", r["Comp"]))
     first = rows[0]
     ra, dec = float(first["RAcdeg"]), float(first["DEcdeg"])
-    wise = next((r for r in rows if r["W1mag"]), None)
     source = _redshifts(rows, "zsource", applied)
     if len(source) > 1:
         raise ValueError(f"{name} has several source redshifts")
@@ -129,7 +142,7 @@ def build_lens(name: str, rows: list[Row], delay: Row | None, applied: dict) -> 
         "separation": number(first["MaxSep"]) or None,
         "z_source": source[0] if source else None,
         "z_lens": _lens_redshifts(rows, applied, source[0] if source else None),
-        "wise": {"w1": number(wise["W1mag"]), "w2": number(wise["W2mag"]), "source": GRAL} if wise else None,
+        "wise": _wise(rows),
         "discovery": [{"author": first["Author"], "year": int(first["Date"])}],
         "components": [_component(r, ra, dec) for r in rows],
         "delays": delays,
@@ -187,12 +200,14 @@ def fill_gaps(lenses: list[dict], cambridge: list[Row], working: list[Row]) -> d
                 report["conflicts"].append(
                     [lens["name"], field, [item["value"] for item in known], row[column]]
                 )
-        if lens["wise"] is None and number(row["W1"]) is not None:
-            lens["wise"] = {
+        if not lens["wise"] and number(row["W1"]) is not None:
+            w2 = number(row["W2"])
+            lens["wise"] = [{
+                "component": None,
                 "w1": round(number(row["W1"]), 3),
-                "w2": None if number(row["W2"]) is None else round(number(row["W2"]), 3),
+                "w2": None if w2 is None else round(w2, 3),
                 "source": CAMBRIDGE,
-            }
+            }]
             report["filled"].append([lens["name"], "wise", row["W1"]])
     return report
 

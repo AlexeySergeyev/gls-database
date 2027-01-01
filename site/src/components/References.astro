@@ -1,7 +1,7 @@
 ---
 import { papers } from "../lib/data";
 import { citation } from "../lib/format";
-import { adsObject, adsPaper } from "../lib/links";
+import { adsMentions, adsPaper } from "../lib/links";
 import type { Lens } from "../lib/types";
 
 interface Props {
@@ -46,7 +46,7 @@ const bibtex = [...new Set(codes.flatMap((code) => papers[code]?.bibtex || []))]
   }
 </dl>
 <p>
-  <a href={adsObject(lens.ra, lens.dec)}>All papers on this object in ADS</a>
+  <a href={adsMentions([lens.name, ...lens.aliases])}>All papers that mention this object in ADS</a>
   {bibtex && <button type="button" data-copy={bibtex}>Copy BibTeX</button>}
 </p>
 

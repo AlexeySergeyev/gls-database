@@ -58,7 +58,9 @@ def write_csv(lenses: list[dict], folder: Path) -> None:
             lens["z_source"]["source"] if lens["z_source"] else None,
             join([item["value"] for item in lens["z_lens"]]),
             join([item["source"] for item in lens["z_lens"]]),
-            *((lens["wise"]["w1"], lens["wise"]["w2"], lens["wise"]["source"]) if lens["wise"] else (None,) * 3),
+            join([w["w1"] for w in lens["wise"]]),
+            join(["" if w["w2"] is None else w["w2"] for w in lens["wise"]]),
+            join([w["source"] for w in lens["wise"]]),
             join([r["bibcode"] for r in lens["references"] if r["role"] == "discovery" and "bibcode" in r]),
         )
         for lens in lenses

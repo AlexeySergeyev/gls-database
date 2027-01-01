@@ -2,7 +2,7 @@ import pytest
 
 COLUMNS = (
     "Name Comp RAJ2000 DEJ2000 Type MaxSep rpos Author Date BibCode BibCode2 RAcdeg DEcdeg "
-    "zsource zdef r_zsource GaiaDR3 Gmag BPmag RPmag W1mag W2mag"
+    "zsource zdef r_zsource GaiaDR3 Gmag BPmag RPmag AllWISE W1mag W2mag"
 ).split()
 
 

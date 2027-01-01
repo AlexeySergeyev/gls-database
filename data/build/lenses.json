@@ -23,11 +23,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.19,
-   "w2": 14.455,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.19,
+    "w2": 14.455,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -118,11 +121,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.677,
-   "w2": 13.92,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.677,
+    "w2": 13.92,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -209,7 +215,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Furtak",
@@ -296,11 +302,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 12.191,
-   "w2": 10.895,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 12.191,
+    "w2": 10.895,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Shajib",
@@ -379,11 +388,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.16,
-   "w2": 13.363,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.16,
+    "w2": 13.363,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -478,7 +490,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Schmidt",
@@ -630,11 +642,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.312,
-   "w2": 13.761,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.312,
+    "w2": 13.761,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -775,11 +790,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.946,
-   "w2": 14.34,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "S",
+    "w1": 14.946,
+    "w2": 14.34,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -844,7 +862,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Furtak",
@@ -931,11 +949,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.401,
-   "w2": 14.509,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.401,
+    "w2": 14.509,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -1008,11 +1029,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.942,
-   "w2": 14.269,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.942,
+    "w2": 14.269,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -1105,11 +1129,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.911,
-   "w2": 11.586,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 12.911,
+    "w2": 11.586,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Wisotzki",
@@ -1220,11 +1247,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.562,
-   "w2": 14.012,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.562,
+    "w2": 14.012,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -1380,11 +1410,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.188,
-   "w2": 13.566,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.188,
+    "w2": 13.566,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -1467,11 +1500,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.356,
-   "w2": 13.692,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.356,
+    "w2": 13.692,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -1550,11 +1586,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.052,
-   "w2": 14.443,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.052,
+    "w2": 14.443,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -1647,11 +1686,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.487,
-   "w2": 13.358,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.487,
+    "w2": 13.358,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Agnello",
@@ -1742,11 +1784,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.186,
-   "w2": 14.201,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.186,
+    "w2": 14.201,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -1827,11 +1872,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.584,
-   "w2": 13.736,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.584,
+    "w2": 13.736,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -1928,11 +1976,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.193,
-   "w2": 14.79,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.193,
+    "w2": 14.79,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -2011,11 +2062,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.709,
-   "w2": 14.322,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "D",
+    "w1": 15.709,
+    "w2": 14.322,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Phillips",
@@ -2122,11 +2176,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.607,
-   "w2": 11.501,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 12.607,
+    "w2": 11.501,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Winn",
@@ -2233,11 +2290,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.37,
-   "w2": 13.54,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.37,
+    "w2": 13.54,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -2324,11 +2384,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.118,
-   "w2": 13.206,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.118,
+    "w2": 13.206,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -2407,11 +2470,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.486,
-   "w2": 12.635,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.486,
+    "w2": 12.635,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Surdej",
@@ -2510,11 +2576,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.174,
-   "w2": 13.078,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.174,
+    "w2": 13.078,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Agnello",
@@ -2595,11 +2664,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 11.524,
-   "w2": 10.434,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 11.524,
+    "w2": 10.434,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Berghea",
@@ -2714,11 +2786,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.593,
-   "w2": 13.974,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.593,
+    "w2": 13.974,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Agnello",
@@ -2801,7 +2876,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Spiniello",
@@ -2892,11 +2967,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.465,
-   "w2": 14.68,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.465,
+    "w2": 14.68,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -2975,11 +3053,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.795,
-   "w2": 12.612,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.795,
+    "w2": 12.612,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Morgan",
@@ -3062,11 +3143,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.035,
-   "w2": 14.158,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.035,
+    "w2": 14.158,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -3145,11 +3229,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.876,
-   "w2": 14.228,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.876,
+    "w2": 14.228,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -3222,11 +3309,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.629,
-   "w2": 14.81,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.629,
+    "w2": 14.81,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -3310,11 +3400,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.107,
-   "w2": 14.682,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 15.107,
+    "w2": 14.682,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Spiniello",
@@ -3466,11 +3559,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.409,
-   "w2": 14.701,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.409,
+    "w2": 14.701,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kostrzewa-Rutkowska",
@@ -3549,11 +3645,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.654,
-   "w2": 11.517,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 12.654,
+    "w2": 11.517,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Browne",
@@ -3656,11 +3755,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.517,
-   "w2": 15.109,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "S",
+    "w1": 15.517,
+    "w2": 15.109,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Chan",
@@ -3719,11 +3821,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.003,
-   "w2": 14.009,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.003,
+    "w2": 14.009,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -3796,11 +3901,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.441,
-   "w2": 13.323,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.441,
+    "w2": 13.323,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -3884,11 +3992,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.018,
-   "w2": 12.985,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "D",
+    "w1": 14.018,
+    "w2": 12.985,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Wisotzki",
@@ -4052,11 +4163,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.002,
-   "w2": 13.024,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.002,
+    "w2": 13.024,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -4143,11 +4257,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.556,
-   "w2": 13.553,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.556,
+    "w2": 13.553,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Agnello",
@@ -4226,11 +4343,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.07,
-   "w2": 14.032,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.07,
+    "w2": 14.032,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Krone-Martins",
@@ -4315,11 +4435,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.803,
-   "w2": 12.709,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.803,
+    "w2": 12.709,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -4430,11 +4553,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.48,
-   "w2": 13.669,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.48,
+    "w2": 13.669,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -4515,11 +4641,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.147,
-   "w2": 14.433,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.147,
+    "w2": 14.433,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -4594,11 +4723,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.784,
-   "w2": 14.317,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.784,
+    "w2": 14.317,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -4691,11 +4823,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.101,
-   "w2": 14.36,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.101,
+    "w2": 14.36,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Spiniello",
@@ -4776,11 +4911,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.328,
-   "w2": 13.014,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.328,
+    "w2": 13.014,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Delchambre",
@@ -4901,11 +5039,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.252,
-   "w2": 14.821,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.252,
+    "w2": 14.821,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -4994,11 +5135,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.205,
-   "w2": 13.436,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.205,
+    "w2": 13.436,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Agnello",
@@ -5079,11 +5223,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.859,
-   "w2": 13.127,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.859,
+    "w2": 13.127,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Schechter",
@@ -5243,11 +5390,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.11,
-   "w2": 13.645,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.11,
+    "w2": 13.645,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -5340,7 +5490,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Spiniello",
@@ -5427,11 +5577,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.243,
-   "w2": 12.959,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.243,
+    "w2": 12.959,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -5510,11 +5663,20 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.652,
-   "w2": 14.706,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.652,
+    "w2": 14.706,
+    "source": "gral-x"
+   },
+   {
+    "component": "C",
+    "w1": 15.233,
+    "w2": 14.321,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Napier",
@@ -5601,11 +5763,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.607,
-   "w2": 13.435,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.607,
+    "w2": 13.435,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -5684,11 +5849,20 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.277,
-   "w2": 13.269,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.277,
+    "w2": 13.269,
+    "source": "gral-x"
+   },
+   {
+    "component": "B",
+    "w1": 14.526,
+    "w2": 14.117,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -5775,11 +5949,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.48,
-   "w2": 13.271,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.48,
+    "w2": 13.271,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Krone-Martins",
@@ -5852,11 +6029,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.221,
-   "w2": 14.635,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.221,
+    "w2": 14.635,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -5935,11 +6115,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.9,
-   "w2": 13.424,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.9,
+    "w2": 13.424,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -6026,11 +6209,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.636,
-   "w2": 14.713,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.636,
+    "w2": 14.713,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Gross",
@@ -6103,11 +6289,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.873,
-   "w2": 13.635,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.873,
+    "w2": 13.635,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -6180,11 +6369,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.559,
-   "w2": 14.578,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.559,
+    "w2": 14.578,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -6263,7 +6455,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Bazzanini",
@@ -6350,11 +6542,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.171,
-   "w2": 13.122,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.171,
+    "w2": 13.122,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -6427,11 +6622,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.487,
-   "w2": 14.818,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.487,
+    "w2": 14.818,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -6500,7 +6698,7 @@
   "separation": 0.526,
   "z_source": null,
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Beauchemin",
@@ -6575,11 +6773,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.799,
-   "w2": 14.209,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.799,
+    "w2": 14.209,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -6654,11 +6855,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.853,
-   "w2": 12.705,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.853,
+    "w2": 12.705,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Anguita",
@@ -6775,11 +6979,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.031,
-   "w2": 12.858,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.031,
+    "w2": 12.858,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Anguita",
@@ -6868,11 +7075,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.033,
-   "w2": 14.432,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.033,
+    "w2": 14.432,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -6953,11 +7163,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.083,
-   "w2": 13.169,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 14.083,
+    "w2": 13.169,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lin",
@@ -7100,11 +7313,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.222,
-   "w2": 11.14,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 12.222,
+    "w2": 11.14,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Hewitt",
@@ -7219,11 +7435,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.7,
-   "w2": 13.815,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.7,
+    "w2": 13.815,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -7302,11 +7521,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.013,
-   "w2": 11.118,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 12.013,
+    "w2": 11.118,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -7395,11 +7617,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.173,
-   "w2": 13.191,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.173,
+    "w2": 13.191,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -7494,7 +7719,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Shajib",
@@ -7644,11 +7869,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.522,
-   "w2": 13.041,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 13.522,
+    "w2": 13.041,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Desira",
@@ -7755,11 +7983,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.673,
-   "w2": 12.495,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.673,
+    "w2": 12.495,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Wisotzki",
@@ -7911,11 +8142,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.979,
-   "w2": 13.244,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.979,
+    "w2": 13.244,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Fan",
@@ -7988,11 +8222,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.961,
-   "w2": 13.912,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.961,
+    "w2": 13.912,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -8067,11 +8304,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.951,
-   "w2": 14.104,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.951,
+    "w2": 14.104,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Argo",
@@ -8178,11 +8418,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.709,
-   "w2": 12.757,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.709,
+    "w2": 12.757,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -8269,11 +8512,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.231,
-   "w2": 12.657,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.231,
+    "w2": 12.657,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Tubin-Arenas",
@@ -8370,11 +8616,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.912,
-   "w2": 13.084,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.912,
+    "w2": 13.084,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -8457,11 +8706,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.296,
-   "w2": 12.843,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.296,
+    "w2": 12.843,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -8540,11 +8792,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.29,
-   "w2": 11.713,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.29,
+    "w2": 11.713,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Wucknitz",
@@ -8631,7 +8886,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Scialpi",
@@ -8690,11 +8945,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.474,
-   "w2": 14.743,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.474,
+    "w2": 14.743,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -8769,11 +9027,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.448,
-   "w2": 12.424,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.448,
+    "w2": 12.424,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Schmidt",
@@ -8894,7 +9155,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Martinez",
@@ -8981,11 +9242,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.168,
-   "w2": 14.408,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.168,
+    "w2": 14.408,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -9058,11 +9322,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.397,
-   "w2": 14.258,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.397,
+    "w2": 14.258,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Dux",
@@ -9135,11 +9402,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.609,
-   "w2": 13.92,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.609,
+    "w2": 13.92,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -9212,11 +9482,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.889,
-   "w2": 14.222,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.889,
+    "w2": 14.222,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Dawes",
@@ -9299,11 +9572,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.89,
-   "w2": 12.982,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.89,
+    "w2": 12.982,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Stern",
@@ -9414,11 +9690,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.634,
-   "w2": 12.325,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.634,
+    "w2": 12.325,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Stern",
@@ -9519,11 +9798,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.279,
-   "w2": 13.451,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.279,
+    "w2": 13.451,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -9598,11 +9880,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.187,
-   "w2": 13.304,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.187,
+    "w2": 13.304,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -9752,11 +10037,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.761,
-   "w2": 14.013,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.761,
+    "w2": 14.013,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "McKean",
@@ -9871,7 +10159,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -9944,7 +10232,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "He",
@@ -10023,7 +10311,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -10104,7 +10392,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Stern",
@@ -10264,11 +10552,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.686,
-   "w2": 14.041,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.686,
+    "w2": 14.041,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Fassnacht",
@@ -10383,11 +10674,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.75,
-   "w2": 12.827,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.75,
+    "w2": 12.827,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -10466,11 +10760,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.933,
-   "w2": 13.847,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.933,
+    "w2": 13.847,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -10561,11 +10858,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.742,
-   "w2": 12.907,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.742,
+    "w2": 12.907,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -10634,11 +10934,14 @@
   "separation": 0.534,
   "z_source": null,
   "z_lens": [],
-  "wise": {
-   "w1": 14.567,
-   "w2": 12.896,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.567,
+    "w2": 12.896,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Marlow",
@@ -10729,11 +11032,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.609,
-   "w2": 14.685,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.609,
+    "w2": 14.685,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -10824,11 +11130,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.755,
-   "w2": 14.079,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.755,
+    "w2": 14.079,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "He",
@@ -10909,11 +11218,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.11,
-   "w2": 14.141,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.11,
+    "w2": 14.141,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -10997,7 +11309,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lehar",
@@ -11168,11 +11480,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.556,
-   "w2": 12.642,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.556,
+    "w2": 12.642,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -11285,11 +11600,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.621,
-   "w2": 13.586,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.621,
+    "w2": 13.586,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -11372,11 +11690,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 11.781,
-   "w2": 10.406,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 11.781,
+    "w2": 10.406,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Reimers",
@@ -11485,7 +11806,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Stern",
@@ -11612,11 +11933,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.667,
-   "w2": 13.647,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.667,
+    "w2": 13.647,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Krone-Martins",
@@ -11699,11 +12023,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.832,
-   "w2": 13.32,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.832,
+    "w2": 13.32,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -11798,11 +12125,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.664,
-   "w2": 13.965,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.664,
+    "w2": 13.965,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -11895,11 +12225,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.251,
-   "w2": 13.788,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.251,
+    "w2": 13.788,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Hagen",
@@ -12002,11 +12335,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.167,
-   "w2": 14.554,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.167,
+    "w2": 14.554,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -12093,11 +12429,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.804,
-   "w2": 12.535,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.804,
+    "w2": 12.535,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Gross",
@@ -12184,7 +12523,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -12271,11 +12610,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 11.097,
-   "w2": 10.471,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 11.097,
+    "w2": 10.471,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Irwin",
@@ -12378,11 +12720,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.425,
-   "w2": 13.608,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.425,
+    "w2": 13.608,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -12483,11 +12828,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.481,
-   "w2": 14.749,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.481,
+    "w2": 14.749,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -12560,7 +12908,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -12619,11 +12967,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.017,
-   "w2": 14.427,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.017,
+    "w2": 14.427,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -12704,11 +13055,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.506,
-   "w2": 13.986,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.506,
+    "w2": 13.986,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -12801,11 +13155,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 16.598,
-   "w2": 15.574,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 16.598,
+    "w2": 15.574,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Biggs",
@@ -12878,11 +13235,14 @@
   "separation": 1.093,
   "z_source": null,
   "z_lens": [],
-  "wise": {
-   "w1": 15.568,
-   "w2": 14.571,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.568,
+    "w2": 14.571,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jalan",
@@ -12973,11 +13333,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.026,
-   "w2": 13.425,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G2",
+    "w1": 14.026,
+    "w2": 13.425,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Johnston",
@@ -13106,11 +13469,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.271,
-   "w2": 13.127,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.271,
+    "w2": 13.127,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kayo",
@@ -13183,11 +13549,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.657,
-   "w2": 13.888,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.657,
+    "w2": 13.888,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -13282,11 +13651,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.253,
-   "w2": 14.426,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.253,
+    "w2": 14.426,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Krone-Martins",
@@ -13365,11 +13737,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 17.343,
-   "w2": 16.64,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 17.343,
+    "w2": 16.64,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Shu",
@@ -13462,7 +13837,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -13527,11 +13902,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.649,
-   "w2": 13.798,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.649,
+    "w2": 13.798,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Bade",
@@ -13687,7 +14065,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Chan",
@@ -13752,11 +14130,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.627,
-   "w2": 11.459,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 12.627,
+    "w2": 11.459,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kochanek",
@@ -13861,11 +14242,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.927,
-   "w2": 14.517,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 14.927,
+    "w2": 14.517,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jaelani",
@@ -13958,7 +14342,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -14037,11 +14421,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.788,
-   "w2": 12.759,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.788,
+    "w2": 12.759,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -14134,11 +14521,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.212,
-   "w2": 13.895,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.212,
+    "w2": 13.895,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -14233,11 +14623,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.299,
-   "w2": 13.298,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 14.299,
+    "w2": 13.298,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -14393,11 +14786,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.347,
-   "w2": 13.376,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.347,
+    "w2": 13.376,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -14470,11 +14866,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.294,
-   "w2": 14.535,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.294,
+    "w2": 14.535,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -14553,11 +14952,20 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.547,
-   "w2": 13.586,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.547,
+    "w2": 13.586,
+    "source": "gral-x"
+   },
+   {
+    "component": "B",
+    "w1": 13.984,
+    "w2": 13.393,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Williams",
@@ -14630,11 +15038,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.48,
-   "w2": 13.451,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.48,
+    "w2": 13.451,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Chan",
@@ -14713,11 +15124,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.546,
-   "w2": 14.198,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 14.546,
+    "w2": 14.198,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -14840,11 +15254,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.022,
-   "w2": 13.241,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.022,
+    "w2": 13.241,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -14931,7 +15348,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Mannucci",
@@ -14996,11 +15413,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.026,
-   "w2": 12.892,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.026,
+    "w2": 12.892,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Schechter",
@@ -15097,7 +15517,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Yue",
@@ -15176,11 +15596,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.984,
-   "w2": 13.178,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.984,
+    "w2": 13.178,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -15263,11 +15686,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.216,
-   "w2": 14.805,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.216,
+    "w2": 14.805,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "McMahon",
@@ -15360,11 +15786,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 16.206,
-   "w2": 16.22,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 16.206,
+    "w2": 16.22,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Anguita",
@@ -15490,11 +15919,20 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.507,
-   "w2": 12.22,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.507,
+    "w2": 12.22,
+    "source": "gral-x"
+   },
+   {
+    "component": "B",
+    "w1": 13.261,
+    "w2": 12.277,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Walsh",
@@ -15613,11 +16051,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.681,
-   "w2": 12.458,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.681,
+    "w2": 12.458,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Oguri",
@@ -15734,11 +16175,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.315,
-   "w2": 14.511,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.315,
+    "w2": 14.511,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jaelani",
@@ -15817,11 +16261,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.97,
-   "w2": 13.541,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.97,
+    "w2": 13.541,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -15914,11 +16361,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.674,
-   "w2": 12.833,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.674,
+    "w2": 12.833,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lacy",
@@ -16013,11 +16463,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.214,
-   "w2": 13.338,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.214,
+    "w2": 13.338,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -16167,11 +16620,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.293,
-   "w2": 14.499,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.293,
+    "w2": 14.499,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -16244,11 +16700,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.895,
-   "w2": 14.4,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.895,
+    "w2": 14.4,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -16317,11 +16776,14 @@
   "separation": 1.346,
   "z_source": null,
   "z_lens": [],
-  "wise": {
-   "w1": 14.521,
-   "w2": 13.521,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.521,
+    "w2": 13.521,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jalan",
@@ -16410,11 +16872,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.672,
-   "w2": 13.778,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.672,
+    "w2": 13.778,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Surdej",
@@ -16493,11 +16958,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.827,
-   "w2": 12.933,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.827,
+    "w2": 12.933,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Claeskens",
@@ -16578,11 +17046,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.825,
-   "w2": 13.708,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.825,
+    "w2": 13.708,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Pindor",
@@ -16655,7 +17126,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -16741,11 +17212,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.392,
-   "w2": 13.409,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.392,
+    "w2": 13.409,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -16866,11 +17340,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.475,
-   "w2": 13.508,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "S",
+    "w1": 14.475,
+    "w2": 13.508,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Fassnacht",
@@ -16939,11 +17416,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.908,
-   "w2": 13.844,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.908,
+    "w2": 13.844,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -17016,11 +17496,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.032,
-   "w2": 13.757,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.032,
+    "w2": 13.757,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -17101,11 +17584,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.825,
-   "w2": 11.63,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 12.825,
+    "w2": 11.63,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Glikman",
@@ -17234,11 +17720,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.471,
-   "w2": 14.614,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.471,
+    "w2": 14.614,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Spiniello",
@@ -17311,11 +17800,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.575,
-   "w2": 14.638,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.575,
+    "w2": 14.638,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Yue",
@@ -17396,11 +17888,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.947,
-   "w2": 12.816,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.947,
+    "w2": 12.816,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kayo",
@@ -17485,11 +17980,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.98,
-   "w2": 14.139,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.98,
+    "w2": 14.139,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kayo",
@@ -17586,11 +18084,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.598,
-   "w2": 12.696,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.598,
+    "w2": 12.696,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Wisotzki",
@@ -17697,7 +18198,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Chan",
@@ -17776,11 +18277,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.669,
-   "w2": 12.135,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.669,
+    "w2": 12.135,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Blackburne",
@@ -17901,11 +18405,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.771,
-   "w2": 11.401,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 12.771,
+    "w2": 11.401,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Weymann",
@@ -18040,11 +18547,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.238,
-   "w2": 14.319,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.238,
+    "w2": 14.319,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jalan",
@@ -18117,11 +18627,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.471,
-   "w2": 13.348,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.471,
+    "w2": 13.348,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -18194,11 +18707,14 @@
   "separation": 0.707,
   "z_source": null,
   "z_lens": [],
-  "wise": {
-   "w1": 15.818,
-   "w2": 14.7,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.818,
+    "w2": 14.7,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Koopmans",
@@ -18297,11 +18813,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.577,
-   "w2": 12.499,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.577,
+    "w2": 12.499,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Delchambre",
@@ -18442,11 +18961,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 11.584,
-   "w2": 10.691,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 11.584,
+    "w2": 10.691,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Sluse",
@@ -18602,7 +19124,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Hewitt",
@@ -18723,11 +19245,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.544,
-   "w2": 13.765,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.544,
+    "w2": 13.765,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kayo",
@@ -18806,11 +19331,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.115,
-   "w2": 12.031,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.115,
+    "w2": 12.031,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lucey",
@@ -18960,7 +19488,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -19041,11 +19569,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.075,
-   "w2": 14.207,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 15.075,
+    "w2": 14.207,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Eigenbrod",
@@ -19166,11 +19697,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.58,
-   "w2": 14.905,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.58,
+    "w2": 14.905,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Chan",
@@ -19263,11 +19797,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.179,
-   "w2": 15.041,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 15.179,
+    "w2": 15.041,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -19416,11 +19953,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.341,
-   "w2": 14.19,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "S",
+    "w1": 14.341,
+    "w2": 14.19,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kisare",
@@ -19487,11 +20027,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.831,
-   "w2": 13.359,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.831,
+    "w2": 13.359,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Pindor",
@@ -19584,11 +20127,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.877,
-   "w2": 11.581,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G2",
+    "w1": 12.877,
+    "w2": 11.581,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Myers",
@@ -19695,11 +20241,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.216,
-   "w2": 14.1,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.216,
+    "w2": 14.1,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Chan",
@@ -19780,11 +20329,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.905,
-   "w2": 13.016,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 13.905,
+    "w2": 13.016,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Oguri",
@@ -19909,7 +20461,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -19988,7 +20540,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Shu",
@@ -20055,11 +20607,20 @@
     "uncertain": true
    }
   ],
-  "wise": {
-   "w1": 15.126,
-   "w2": 14.18,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.126,
+    "w2": 14.18,
+    "source": "gral-x"
+   },
+   {
+    "component": "G2",
+    "w1": 15.856,
+    "w2": 15.992,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -20182,7 +20743,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Shu",
@@ -20261,11 +20822,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.307,
-   "w2": 13.267,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.307,
+    "w2": 13.267,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Eigenbrod",
@@ -20370,11 +20934,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.546,
-   "w2": 13.865,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.546,
+    "w2": 13.865,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -20455,11 +21022,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.933,
-   "w2": 14.063,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.933,
+    "w2": 14.063,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -20538,11 +21108,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.429,
-   "w2": 14.956,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.429,
+    "w2": 14.956,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -20615,11 +21188,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.233,
-   "w2": 14.348,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.233,
+    "w2": 14.348,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -20706,11 +21282,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.18,
-   "w2": 12.928,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.18,
+    "w2": 12.928,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -20791,11 +21370,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.104,
-   "w2": 13.414,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.104,
+    "w2": 13.414,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -20912,11 +21494,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 17.503,
-   "w2": 17.265,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 17.503,
+    "w2": 17.265,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Ratnatunga",
@@ -21039,11 +21624,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.042,
-   "w2": 14.638,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.042,
+    "w2": 14.638,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -21154,11 +21742,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.035,
-   "w2": 14.623,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.035,
+    "w2": 14.623,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -21245,7 +21836,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -21326,11 +21917,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.887,
-   "w2": 13.91,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.887,
+    "w2": 13.91,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -21407,11 +22001,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.662,
-   "w2": 13.759,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 14.662,
+    "w2": 13.759,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Schechter",
@@ -21526,7 +22123,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Krone-Martins",
@@ -21605,11 +22202,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.922,
-   "w2": 14.359,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.922,
+    "w2": 14.359,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -21690,11 +22290,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.352,
-   "w2": 13.707,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.352,
+    "w2": 13.707,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kayo",
@@ -21773,11 +22376,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.873,
-   "w2": 13.471,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.873,
+    "w2": 13.471,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -21858,11 +22464,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.418,
-   "w2": 12.86,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G2",
+    "w1": 13.418,
+    "w2": 12.86,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lucey",
@@ -22034,11 +22643,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.942,
-   "w2": 11.758,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 12.942,
+    "w2": 11.758,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -22133,11 +22745,20 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.227,
-   "w2": 13.972,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.227,
+    "w2": 13.972,
+    "source": "gral-x"
+   },
+   {
+    "component": "B",
+    "w1": 15.326,
+    "w2": 14.073,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -22220,11 +22841,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.014,
-   "w2": 12.89,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 14.014,
+    "w2": 12.89,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -22373,11 +22997,20 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.189,
-   "w2": 14.233,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.189,
+    "w2": 14.233,
+    "source": "gral-x"
+   },
+   {
+    "component": "B",
+    "w1": 14.55,
+    "w2": 13.702,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Shu",
@@ -22456,11 +23089,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.75,
-   "w2": 14.148,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.75,
+    "w2": 14.148,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -22533,11 +23169,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.474,
-   "w2": 14.604,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.474,
+    "w2": 14.604,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -22630,11 +23269,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.962,
-   "w2": 12.87,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.962,
+    "w2": 12.87,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -22757,11 +23399,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.904,
-   "w2": 13.972,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.904,
+    "w2": 13.972,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Morokuma",
@@ -22840,11 +23485,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.427,
-   "w2": 14.63,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.427,
+    "w2": 14.63,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -22937,11 +23585,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.088,
-   "w2": 12.81,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.088,
+    "w2": 12.81,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Oguri",
@@ -23044,11 +23695,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.673,
-   "w2": 13.893,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.673,
+    "w2": 13.893,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Goicoechea",
@@ -23135,7 +23789,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -23216,11 +23870,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.776,
-   "w2": 12.534,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.776,
+    "w2": 12.534,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Kayo",
@@ -23301,11 +23958,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.342,
-   "w2": 12.187,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.342,
+    "w2": 12.187,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -23416,11 +24076,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.707,
-   "w2": 12.444,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.707,
+    "w2": 12.444,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Morgan",
@@ -23523,11 +24186,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.766,
-   "w2": 13.531,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.766,
+    "w2": 13.531,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jaelani",
@@ -23608,11 +24274,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.072,
-   "w2": 14.296,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 15.072,
+    "w2": 14.296,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -23729,11 +24398,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.705,
-   "w2": 14.754,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 15.705,
+    "w2": 14.754,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Myers",
@@ -23912,11 +24584,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.435,
-   "w2": 13.51,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.435,
+    "w2": 13.51,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -23997,11 +24672,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.031,
-   "w2": 14.384,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.031,
+    "w2": 14.384,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -24092,7 +24770,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -24171,11 +24849,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 16.392,
-   "w2": 16.924,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "D",
+    "w1": 16.392,
+    "w2": 16.924,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Fischer",
@@ -24296,7 +24977,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Chan",
@@ -24355,11 +25036,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": -99.0,
-   "w2": -99.0,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": -99.0,
+    "w2": -99.0,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -24452,11 +25136,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.001,
-   "w2": 11.663,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 13.001,
+    "w2": 11.663,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Magain",
@@ -24587,11 +25274,14 @@
   "separation": 2.228,
   "z_source": null,
   "z_lens": [],
-  "wise": {
-   "w1": 17.782,
-   "w2": 17.742,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 17.782,
+    "w2": 17.742,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Ratnatunga",
@@ -24680,11 +25370,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.528,
-   "w2": 15.314,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "S",
+    "w1": 15.528,
+    "w2": 15.314,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Crampton",
@@ -24749,11 +25442,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 11.628,
-   "w2": 11.117,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 11.628,
+    "w2": 11.117,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Patnaik",
@@ -24894,11 +25590,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.711,
-   "w2": 13.974,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.711,
+    "w2": 13.974,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Agnello",
@@ -25039,11 +25738,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.818,
-   "w2": 12.811,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.818,
+    "w2": 12.811,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -25146,11 +25848,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.595,
-   "w2": 15.293,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.595,
+    "w2": 15.293,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -25243,11 +25948,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.183,
-   "w2": 12.997,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.183,
+    "w2": 12.997,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kayo",
@@ -25334,11 +26042,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.824,
-   "w2": 14.487,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.824,
+    "w2": 14.487,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -25427,11 +26138,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.582,
-   "w2": 13.836,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.582,
+    "w2": 13.836,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -25529,11 +26243,20 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.423,
-   "w2": 13.53,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 14.423,
+    "w2": 13.53,
+    "source": "gral-x"
+   },
+   {
+    "component": "G2",
+    "w1": 16.627,
+    "w2": 16.687,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Rusu",
@@ -25652,11 +26375,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.449,
-   "w2": 14.49,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.449,
+    "w2": 14.49,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -25729,11 +26455,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.443,
-   "w2": 14.585,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.443,
+    "w2": 14.585,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -25812,11 +26541,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.014,
-   "w2": 13.145,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.014,
+    "w2": 13.145,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Chavushyan",
@@ -25913,11 +26645,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.814,
-   "w2": 13.905,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.814,
+    "w2": 13.905,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -25998,11 +26733,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.549,
-   "w2": 13.9,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.549,
+    "w2": 13.9,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Inada",
@@ -26081,11 +26819,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.392,
-   "w2": 12.045,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 12.392,
+    "w2": 12.045,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -26180,11 +26921,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.463,
-   "w2": 13.226,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.463,
+    "w2": 13.226,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jackson",
@@ -26269,11 +27013,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.371,
-   "w2": 13.164,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.371,
+    "w2": 13.164,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jackson",
@@ -26358,11 +27105,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.599,
-   "w2": 13.901,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.599,
+    "w2": 13.901,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Delchambre",
@@ -26526,11 +27276,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.931,
-   "w2": 14.336,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.931,
+    "w2": 14.336,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "More",
@@ -26623,11 +27376,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.923,
-   "w2": 12.635,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.923,
+    "w2": 12.635,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -26711,7 +27467,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lehar",
@@ -26886,11 +27642,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.815,
-   "w2": 14.012,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.815,
+    "w2": 14.012,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -26963,11 +27722,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.488,
-   "w2": 13.719,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.488,
+    "w2": 13.719,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -27040,11 +27802,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.992,
-   "w2": 14.324,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.992,
+    "w2": 14.324,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Chan",
@@ -27123,11 +27888,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.681,
-   "w2": 13.426,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.681,
+    "w2": 13.426,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Krone-Martins",
@@ -27200,11 +27968,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 16.216,
-   "w2": 15.094,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 16.216,
+    "w2": 15.094,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Marlow",
@@ -27321,11 +28092,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.149,
-   "w2": 14.438,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.149,
+    "w2": 14.438,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jackson",
@@ -27444,11 +28218,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.796,
-   "w2": 14.388,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.796,
+    "w2": 14.388,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -27537,11 +28314,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.723,
-   "w2": 12.441,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.723,
+    "w2": 12.441,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -27691,11 +28471,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.634,
-   "w2": 14.55,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.634,
+    "w2": 14.55,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Li",
@@ -27830,11 +28613,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.928,
-   "w2": 13.256,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.928,
+    "w2": 13.256,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Myers",
@@ -27984,11 +28770,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.507,
-   "w2": 13.794,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.507,
+    "w2": 13.794,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -28061,11 +28850,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.462,
-   "w2": 14.783,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.462,
+    "w2": 14.783,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -28149,7 +28941,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Shalyapin",
@@ -28258,11 +29050,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.384,
-   "w2": 13.718,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.384,
+    "w2": 13.718,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Kayo",
@@ -28359,11 +29154,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.16,
-   "w2": 14.582,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.16,
+    "w2": 14.582,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -28436,11 +29234,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.489,
-   "w2": 13.88,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.489,
+    "w2": 13.88,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -28519,11 +29320,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 16.088,
-   "w2": 15.057,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 16.088,
+    "w2": 15.057,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Winn",
@@ -28616,11 +29420,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.7,
-   "w2": 12.206,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.7,
+    "w2": 12.206,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Morgan",
@@ -28713,11 +29520,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.318,
-   "w2": 13.552,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.318,
+    "w2": 13.552,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -28810,11 +29620,20 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.649,
-   "w2": 14.461,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.649,
+    "w2": 14.461,
+    "source": "gral-x"
+   },
+   {
+    "component": "G",
+    "w1": 13.027,
+    "w2": 12.642,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Wang",
@@ -28957,11 +29776,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.231,
-   "w2": 13.082,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.231,
+    "w2": 13.082,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Morgan",
@@ -29052,11 +29874,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.864,
-   "w2": 13.095,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.864,
+    "w2": 13.095,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Stern",
@@ -29177,11 +30002,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.952,
-   "w2": 14.295,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.952,
+    "w2": 14.295,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -29260,7 +30088,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Langston",
@@ -29349,11 +30177,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.605,
-   "w2": 13.973,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.605,
+    "w2": 13.973,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -29442,11 +30273,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.573,
-   "w2": 15.435,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.573,
+    "w2": 15.435,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -29541,11 +30375,20 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.719,
-   "w2": 13.933,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "E",
+    "w1": 14.719,
+    "w2": 13.933,
+    "source": "gral-x"
+   },
+   {
+    "component": "G",
+    "w1": 12.953,
+    "w2": 12.038,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -29692,7 +30535,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "He",
@@ -29765,11 +30608,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.339,
-   "w2": 12.176,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.339,
+    "w2": 12.176,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Dux",
@@ -29850,11 +30696,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.127,
-   "w2": 13.293,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.127,
+    "w2": 13.293,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Delchambre",
@@ -29979,11 +30828,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.534,
-   "w2": 12.799,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.534,
+    "w2": 12.799,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -30076,11 +30928,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 12.223,
-   "w2": 11.246,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 12.223,
+    "w2": 11.246,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Pramesh",
@@ -30183,11 +31038,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.606,
-   "w2": 15.076,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.606,
+    "w2": 15.076,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Winn",
@@ -30280,11 +31138,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.036,
-   "w2": 13.994,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "S",
+    "w1": 15.036,
+    "w2": 13.994,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Sykes",
@@ -30349,11 +31210,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.318,
-   "w2": 14.302,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 15.318,
+    "w2": 14.302,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Patnaik",
@@ -30416,7 +31280,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -30489,11 +31353,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.451,
-   "w2": 13.358,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.451,
+    "w2": 13.358,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -30562,11 +31429,14 @@
   "separation": 1.128,
   "z_source": null,
   "z_lens": [],
-  "wise": {
-   "w1": 15.453,
-   "w2": 14.857,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.453,
+    "w2": 14.857,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Winn",
@@ -30649,11 +31519,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.001,
-   "w2": 14.053,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.001,
+    "w2": 14.053,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -30726,11 +31599,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.862,
-   "w2": 12.843,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 13.862,
+    "w2": 12.843,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Delchambre",
@@ -30828,11 +31704,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.298,
-   "w2": 14.402,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G2",
+    "w1": 15.298,
+    "w2": 14.402,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Narasimha",
@@ -30939,11 +31818,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.17,
-   "w2": 13.174,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.17,
+    "w2": 13.174,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Agnello",
@@ -31050,11 +31932,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.046,
-   "w2": 11.635,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 13.046,
+    "w2": 11.635,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Morgan",
@@ -31195,11 +32080,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.491,
-   "w2": 12.34,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A1",
+    "w1": 13.491,
+    "w2": 12.34,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Morgan",
@@ -31347,11 +32235,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 11.432,
-   "w2": 10.246,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 11.432,
+    "w2": 10.246,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Krone-Martins",
@@ -31511,11 +32402,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.173,
-   "w2": 14.253,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "C",
+    "w1": 15.173,
+    "w2": 14.253,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Fassnacht",
@@ -31652,11 +32546,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.142,
-   "w2": 13.416,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.142,
+    "w2": 13.416,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Spiniello",
@@ -31791,11 +32688,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.3,
-   "w2": 13.199,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.3,
+    "w2": 13.199,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Stern",
@@ -31888,7 +32788,7 @@
     "uncertain": false
    }
   ],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -31981,11 +32881,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.497,
-   "w2": 12.21,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 13.497,
+    "w2": 12.21,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Dux",
@@ -32100,11 +33003,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.104,
-   "w2": 14.104,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.104,
+    "w2": 14.104,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -32183,11 +33089,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.766,
-   "w2": 13.299,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G2",
+    "w1": 13.766,
+    "w2": 13.299,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "McKean",
@@ -32290,11 +33199,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.37,
-   "w2": 13.335,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.37,
+    "w2": 13.335,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Augusto",
@@ -32367,11 +33279,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.561,
-   "w2": 14.822,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.561,
+    "w2": 14.822,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "He",
@@ -32444,11 +33359,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.625,
-   "w2": 13.468,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.625,
+    "w2": 13.468,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Dux",
@@ -32523,11 +33441,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.776,
-   "w2": 12.741,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 13.776,
+    "w2": 12.741,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -32610,11 +33531,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.124,
-   "w2": 14.554,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.124,
+    "w2": 14.554,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -32687,11 +33611,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.818,
-   "w2": 14.639,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.818,
+    "w2": 14.639,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Hawkins",
@@ -32774,11 +33701,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 12.076,
-   "w2": 10.743,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 12.076,
+    "w2": 10.743,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -32899,11 +33829,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.654,
-   "w2": 14.704,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 15.654,
+    "w2": 14.704,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Agnello",
@@ -32994,11 +33927,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.732,
-   "w2": 13.949,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.732,
+    "w2": 13.949,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -33071,11 +34007,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 15.92,
-   "w2": 15.626,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 15.92,
+    "w2": 15.626,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Desira",
@@ -33154,11 +34093,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.884,
-   "w2": 12.708,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.884,
+    "w2": 12.708,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Wisotzki",
@@ -33261,11 +34203,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.698,
-   "w2": 13.869,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.698,
+    "w2": 13.869,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Spiniello",
@@ -33344,11 +34289,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.883,
-   "w2": 14.171,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.883,
+    "w2": 14.171,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Krone-Martins",
@@ -33441,11 +34389,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 16.169,
-   "w2": 15.963,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 16.169,
+    "w2": 15.963,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Castander",
@@ -33524,11 +34475,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.006,
-   "w2": 12.262,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 13.006,
+    "w2": 12.262,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -33601,7 +34555,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -33751,11 +34705,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 11.21,
-   "w2": 9.743,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 11.21,
+    "w2": 9.743,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Chantry",
@@ -33838,7 +34795,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -33897,11 +34854,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.097,
-   "w2": 12.804,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.097,
+    "w2": 12.804,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Agnello",
@@ -33974,11 +34934,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.512,
-   "w2": 13.46,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.512,
+    "w2": 13.46,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Chen",
@@ -34062,11 +35025,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.5,
-   "w2": 14.321,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G3",
+    "w1": 14.5,
+    "w2": 14.321,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Dahle",
@@ -34260,11 +35226,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 11.376,
-   "w2": 10.665,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "D",
+    "w1": 11.376,
+    "w2": 10.665,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Huchra",
@@ -34379,11 +35348,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.29,
-   "w2": 13.544,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.29,
+    "w2": 13.544,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -34456,11 +35428,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.365,
-   "w2": 13.729,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.365,
+    "w2": 13.729,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Williams",
@@ -34539,11 +35514,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.013,
-   "w2": 14.121,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.013,
+    "w2": 14.121,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Schechter",
@@ -34618,11 +35596,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 13.651,
-   "w2": 12.757,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.651,
+    "w2": 12.757,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -34711,11 +35692,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.876,
-   "w2": 14.005,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.876,
+    "w2": 14.005,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Spiniello",
@@ -34788,7 +35772,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -34861,7 +35845,7 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": null,
+  "wise": [],
   "discovery": [
    {
     "author": "Lemon",
@@ -34941,11 +35925,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.875,
-   "w2": 15.845,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G1",
+    "w1": 15.875,
+    "w2": 15.845,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lubin",
@@ -35052,11 +36039,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 15.197,
-   "w2": 14.595,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 15.197,
+    "w2": 14.595,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Cox",
@@ -35153,11 +36143,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.777,
-   "w2": 14.204,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.777,
+    "w2": 14.204,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Ostrovski",
@@ -35246,11 +36239,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 13.436,
-   "w2": 12.221,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 13.436,
+    "w2": 12.221,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Schechter",
@@ -35329,11 +36325,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.744,
-   "w2": 13.787,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "A",
+    "w1": 14.744,
+    "w2": 13.787,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -35414,11 +36413,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.647,
-   "w2": 13.686,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.647,
+    "w2": 13.686,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Jackson",
@@ -35501,11 +36503,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.003,
-   "w2": 12.756,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "B",
+    "w1": 14.003,
+    "w2": 12.756,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Krone-Martins",
@@ -35586,11 +36591,14 @@
     "uncertain": false
    }
   ],
-  "wise": {
-   "w1": 14.758,
-   "w2": 13.889,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.758,
+    "w2": 13.889,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Schechter",
@@ -35705,11 +36713,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.939,
-   "w2": 14.322,
-   "source": "cambridge"
-  },
+  "wise": [
+   {
+    "component": null,
+    "w1": 14.939,
+    "w2": 14.322,
+    "source": "cambridge"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
@@ -35782,11 +36793,14 @@
    "uncertain": false
   },
   "z_lens": [],
-  "wise": {
-   "w1": 14.403,
-   "w2": 13.869,
-   "source": "gral-x"
-  },
+  "wise": [
+   {
+    "component": "G",
+    "w1": 14.403,
+    "w2": 13.869,
+    "source": "gral-x"
+   }
+  ],
   "discovery": [
    {
     "author": "Lemon",
