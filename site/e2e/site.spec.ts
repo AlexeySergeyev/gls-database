@@ -38,3 +38,16 @@ test("lens page shows data and references", async ({ page }) => {
   await expect(page.getByText("−417.0")).toBeVisible();
   await expect(page.getByRole("link", { name: "Walsh et al. 1979" })).toBeVisible();
 });
+
+test("time delay page filters single delays and opens a lens", async ({ page }) => {
+  await page.goto("/delays/");
+  await expect(page.locator("#count")).toHaveText("73 lenses, 195 delays");
+  await page.getByText("Error below 5%", { exact: true }).click();
+  await expect(page.locator("#count")).toHaveText(/, 40 delays$/);
+  await page.getByPlaceholder("Lens name").fill("q0957");
+  await page.locator("[data-item]:visible").click();
+  await expect(page.getByRole("row", { name: "A and B 417.0 2.0" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Open full record" })).toHaveAttribute("href", "/lens/q0957p561/");
+  await page.getByRole("link", { name: "Open full record" }).click();
+  await expect(page.getByRole("link", { name: "Back to time delays" })).toHaveAttribute("href", /precise=1/);
+});

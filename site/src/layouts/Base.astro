@@ -9,6 +9,10 @@ interface Props {
   full?: boolean;
 }
 const { title, description = SITE.description, full = false } = Astro.props;
+const PAGES = [
+  ["/delays/", "Time delays"],
+  ["/about/", "Data & About"],
+];
 ---
 
 <!doctype html>
@@ -31,7 +35,9 @@ const { title, description = SITE.description, full = false } = Astro.props;
     <div class:list={{ full }}>
       <header>
         <a class="brand" href="/">{SITE.title}</a>
-        <nav><a href="/about/">Data &amp; About</a></nav>
+        <nav>
+          {PAGES.map(([path, name]) => <a href={path} aria-current={Astro.url.pathname === path ? "page" : undefined}>{name}</a>)}
+        </nav>
         <button type="button" class="theme" id="theme" aria-pressed="false">Night light</button>
       </header>
       <main><slot /></main>

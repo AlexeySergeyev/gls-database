@@ -1,5 +1,6 @@
 ---
 import Explorer from "../components/Explorer.astro";
+import "../styles/explorer.css";
 import Base from "../layouts/Base.astro";
 import { lenses, systems } from "../lib/data";
 import { fixed, redshift } from "../lib/format";
@@ -24,7 +25,7 @@ const SORTS = [
 ---
 
 <Base full>
-  <form id="filters">
+  <form id="filters" class="filters">
     <h1>Gravitationally lensed quasars</h1>
     <input name="q" type="search" placeholder="Name or position" aria-label="Name or position, for example Q0957+561 or 150.337 55.897" autocomplete="off" />
     <label id="radius" hidden>within <input name="r" type="number" min="0.01" step="any" value="1" /> arcmin</label>
@@ -96,7 +97,7 @@ const SORTS = [
       </article>
     </section>
   </div>
-  <script type="application/json" id="systems" set:html={JSON.stringify(items).replace(/</g, "\\u003c")} />
+  <script is:inline type="application/json" id="systems" set:html={JSON.stringify(items).replace(/</g, "\\u003c")} />
 </Base>
 
 <script>
@@ -104,17 +105,7 @@ const SORTS = [
 </script>
 
 <style>
-  form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--line); }
-  h1 { font-size: 1.125rem; margin: 0 0.75rem 0 0; letter-spacing: 0; }
-  input[type="search"] { flex: 1 1 13rem; max-width: 24rem; min-width: 0; height: 2.5rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 1.25rem; background: var(--panel); }
   input[type="number"] { width: 4.5rem; height: 2.5rem; padding: 0 0.5rem; border: 1px solid var(--line); border-radius: 0.5rem; background: var(--panel); }
-
-  .side { background: var(--panel); border-left: 1px solid var(--line); }
-  .head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding: 0.9rem 1rem 0.6rem; }
-  .head h2 { flex: 1 1 50%; margin: 0; white-space: nowrap; }
-  .head select { flex: 1 1 10rem; min-width: 0; }
-  .head p { flex-basis: 100%; margin: 0; font-size: 0.8125rem; }
-  .whole { white-space: nowrap; }
   .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr)); gap: 2px; }
   .tiles a { color: white; text-decoration: none; }
   .tiles a:focus-visible { outline-offset: -3px; }
@@ -123,22 +114,5 @@ const SORTS = [
   .tiles .glyph path { stroke: white; stroke-width: 1; }
   .tiles span { position: absolute; inset: auto 0 0; padding: 1.5rem 0.5rem 0.35rem; overflow: hidden; background: linear-gradient(transparent, rgb(0 0 0 / 0.85)); font-size: 0.8125rem; line-height: 1.25; white-space: nowrap; text-overflow: ellipsis; }
   .tiles small { display: block; font-size: inherit; color: lightgray; }
-  #empty { padding: 1rem; margin: 0; }
   #more { display: block; margin: 1rem auto; }
-
-  #detail { padding: 0.9rem 1rem 1.5rem; }
-  #detail h2 { margin: 0.75rem 0 0; font-size: 1.75rem; line-height: 1.15; letter-spacing: -0.02em; overflow-wrap: anywhere; outline: none; }
-  #detail p { margin: 0.25rem 0 0.75rem; }
-  #detail .credit { font-size: 0.8125rem; margin: 0.35rem 0 0; }
-  .steps { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
-  #close { margin-left: auto; }
-  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 1rem; margin: 1rem 0; }
-  .facts dt { color: var(--muted); font-size: 0.875rem; }
-  .facts dd { margin: 0; font-size: 1.25rem; font-weight: 600; line-height: 1.25; }
-
-  @media (min-width: 60rem) {
-    .explorer { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 25.5rem; }
-    .side { overflow-y: auto; }
-  }
-  @media (max-width: 59.99rem) { .side { border: 0; border-top: 1px solid var(--line); } }
 </style>

@@ -1,0 +1,50 @@
+/* Shared by the pages with a plot on the left and lenses on the right. */
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--line); }
+.filters h1 { font-size: 1.125rem; margin: 0 0.75rem 0 0; letter-spacing: 0; }
+.filters input[type="search"] { flex: 1 1 13rem; max-width: 24rem; min-width: 0; height: 2.5rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 1.25rem; background: var(--panel); }
+
+.side { background: var(--panel); border-left: 1px solid var(--line); }
+.head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding: 0.9rem 1rem 0.6rem; }
+.head h2 { flex: 1 1 50%; margin: 0; white-space: nowrap; }
+.head select { flex: 1 1 10rem; min-width: 0; }
+.head p { flex-basis: 100%; margin: 0; font-size: 0.8125rem; }
+#empty { padding: 1rem; margin: 0; }
+
+#detail { padding: 0.9rem 1rem 1.5rem; }
+#detail h2 { margin: 0.75rem 0 0; font-size: 1.75rem; line-height: 1.15; letter-spacing: -0.02em; overflow-wrap: anywhere; outline: none; }
+#detail p { margin: 0.25rem 0 0.75rem; }
+#detail .credit { font-size: 0.8125rem; margin: 0.35rem 0 0; }
+.steps { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
+#close { margin-left: auto; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 1rem; margin: 1rem 0; }
+.facts dt { color: var(--muted); font-size: 0.875rem; }
+.facts dd { margin: 0; font-size: 1.25rem; font-weight: 600; line-height: 1.25; }
+
+@media (min-width: 60rem) {
+  .explorer { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 25.5rem; }
+  .side { overflow-y: auto; }
+}
+@media (max-width: 59.99rem) { .side { border: 0; border-top: 1px solid var(--line); } }
+
+.whole { white-space: nowrap; }
+.plots { display: flex; flex-direction: column; min-width: 0; padding: 0.9rem 1.25rem; }
+.tabs { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+#hint { margin-left: auto; font-size: 0.9375rem; }
+/* Vertical swipes still scroll the page on a phone. */
+#plot { position: relative; flex: 1; min-height: 20rem; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+#plot svg { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; }
+#plot .axis { fill: none; stroke: var(--line); }
+#plot text { font-size: 13px; fill: var(--muted); }
+#plot [data-point] { opacity: 0.88; cursor: pointer; }
+#plot .faded { fill: var(--faded); opacity: 0.55; }
+#plot .current { opacity: 1; stroke: var(--text); stroke-width: 3; paint-order: stroke; }
+#plot .limit { fill: none; stroke: var(--text); stroke-dasharray: 5 4; }
+#plot text.limit { fill: var(--text); stroke: none; }
+#plot .box { fill: var(--accent); fill-opacity: 0.12; stroke: var(--accent); pointer-events: none; }
+.tip { position: absolute; z-index: 1; width: 8.25rem; overflow: hidden; border-radius: 0.4rem; background: black; color: white; font-size: 0.8125rem; pointer-events: none; }
+.tip b { display: block; padding: 0.3rem 0.5rem; font-weight: 500; overflow-wrap: anywhere; }
+.tip small { display: block; padding: 0 0.5rem; font-size: inherit; }
+.tip small:not(:empty) { padding-bottom: 0.4rem; }
+#plot .join { fill: none; stroke: var(--text); stroke-width: 1.5; }
+
+@media (max-width: 59.99rem) { #plot { flex: none; height: clamp(15rem, 55vw, 28rem); min-height: 0; } }

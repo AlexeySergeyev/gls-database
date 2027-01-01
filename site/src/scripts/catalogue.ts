@@ -6,6 +6,7 @@ import { defaultQuery, fromParams, matches, parsePosition, select, toCsv, toPara
 import { fromStops, histogram, RANGE_KEYS, rangeText, SCALES, toStops } from "../lib/ranges";
 import { graticule, hammer, type Point } from "../lib/skymap";
 import type { Lens, Summary } from "../lib/types";
+import { axesFrame, drawBox, picture, saveCsv, showCredit, showTip, toRanges, trackPointer } from "./plot";
 
 export interface Item extends Summary {
   image: Lens["image"];
@@ -78,27 +79,7 @@ function renderPlot(): void {
   const height = plot.clientHeight;
   let grid: string;
   if (axes) {
-    const edge = { left: 52, right: width - 12, top: 14, bottom: height - 42 };
-    const { x, y } = axes;
-    const kx = (edge.right - edge.left) / (x.range[1] - x.range[0]);
-    const ky = (edge.bottom - edge.top) / (y.range[1] - y.range[0]);
-    toPixels = (p) => ({ x: edge.left + (p.x - x.range[0]) * kx, y: edge.bottom - (p.y - y.range[0]) * ky });
-    toUnits = (p) => ({ x: x.range[0] + (p.x - edge.left) / kx, y: y.range[0] + (edge.bottom - p.y) / ky });
-    grid =
-      x.ticks
-        .map(({ at, text }) => {
-          const px = toPixels({ x: at, y: 0 }).x;
-          return `<path class="axis" d="M${px} ${edge.top}V${edge.bottom}"/><text x="${px}" y="${edge.bottom + 18}" text-anchor="middle">${text}</text>`;
-        })
-        .join("") +
-      y.ticks
-        .map(({ at, text }) => {
-          const py = toPixels({ x: 0, y: at }).y;
-          return `<path class="axis" d="M${edge.left} ${py}H${edge.right}"/><text x="${edge.left - 8}" y="${py + 4}" text-anchor="end">${text}</text>`;
-        })
-        .join("") +
-      `<text x="${(edge.left + edge.right) / 2}" y="${height - 5}" text-anchor="middle">${x.title}</text>` +
-      `<text transform="translate(13 ${(edge.top + edge.bottom) / 2}) rotate(-90)" text-anchor="middle">${y.title}</text>`;
+    ({ grid, toPixels, toUnits } = axesFrame(width, height, axes));
   } else {
     const scale = Math.min((width - 16) / 5.7, (height - 16) / 2.87);
     toPixels = (p) => ({ x: width / 2 + p.x * scale, y: height / 2 + p.y * scale });
@@ -129,25 +110,11 @@ function renderPlot(): void {
   plot.innerHTML = `<svg role="img" aria-label="${PLOTS[query.view].title}: ${selection.length} lenses match">${grid}${points.join("")}<rect class="box" hidden/></svg>`;
   if (query.box?.view === query.view) {
     const { x, y } = query.box;
-    drawBox(toPixels({ x: x[0], y: y[0] }), toPixels({ x: x[1], y: y[1] }));
+    drawBox(plot, toPixels({ x: x[0], y: y[0] }), toPixels({ x: x[1], y: y[1] }));
   }
   const absent = systems.length - placed.length;
   element("#hint").textContent = absent ? `Drag to select. Not shown: ${absent} ${missing}` : "Drag to select an area";
 }
-
-function drawBox(a: Point, b: Point): void {
-  const box = element("#plot .box");
-  box.removeAttribute("hidden");
-  box.setAttribute("x", String(Math.min(a.x, b.x)));
-  box.setAttribute("y", String(Math.min(a.y, b.y)));
-  box.setAttribute("width", String(Math.abs(a.x - b.x)));
-  box.setAttribute("height", String(Math.abs(a.y - b.y)));
-}
-
-const pointer = (event: PointerEvent): Point => {
-  const { left, top } = plot.getBoundingClientRect();
-  return { x: event.clientX - left, y: event.clientY - top };
-};
 
 /** The closest lens within reach of the pointer. Matching lenses win over faded ones. */
 function nearest(at: Point, reach: number): Item | null {
@@ -166,74 +133,21 @@ function nearest(at: Point, reach: number): Item | null {
   return close(selection) ?? close(systems);
 }
 
-let start: Point | null = null;
-let tip: HTMLElement | null = null;
-
-function showTip(lens: Item | null, at: Point): void {
-  tip?.remove();
-  tip = null;
-  plot.style.cursor = lens ? "pointer" : "";
-  if (!lens) return;
-  tip = document.createElement("div");
-  tip.className = "tip";
-  const name = document.createElement("b");
-  name.textContent = lens.name;
-  tip.append(picture(lens), name);
-  tip.style.left = `${Math.min(at.x + 14, plot.clientWidth - 136)}px`;
-  tip.style.top = `${Math.max(0, Math.min(at.y - 60, plot.clientHeight - 165))}px`;
-  plot.append(tip);
-}
-
-plot.addEventListener("pointerdown", (event) => {
-  if (event.button !== 0) return;
-  start = pointer(event);
-  plot.setPointerCapture(event.pointerId);
-});
-plot.addEventListener("pointermove", (event) => {
-  const at = pointer(event);
-  if (start) {
-    showTip(null, at);
-    drawBox(start, at);
-  } else if (event.pointerType === "mouse") {
-    showTip(nearest(at, 9), at);
-  }
-});
-plot.addEventListener("pointerleave", (event) => showTip(null, pointer(event)));
-plot.addEventListener("pointercancel", () => {
-  start = null;
-  renderPlot();
-});
-plot.addEventListener("pointerup", (event) => {
-  if (!start) return;
-  const from = start;
-  const at = pointer(event);
-  start = null;
-  showTip(null, at);
-  if (Math.hypot(at.x - from.x, at.y - from.y) < 6) {
-    const lens = nearest(at, event.pointerType === "mouse" ? 9 : 18);
+trackPointer(plot, {
+  hover: (at) => {
+    const lens = at && nearest(at, 9);
+    showTip(plot, lens ? at : null, lens?.image, lens?.name);
+  },
+  tap: (at, touch) => {
+    const lens = nearest(at, touch ? 18 : 9);
     if (lens) open(lens);
     else renderPlot();
-    return;
-  }
-  const a = toUnits(from);
-  const b = toUnits(at);
-  const ordered = (p: number, q: number): [number, number] => (p < q ? [p, q] : [q, p]);
-  update({ box: { view: query.view, x: ordered(a.x, b.x), y: ordered(a.y, b.y) } });
+  },
+  select: (from, to) => update({ box: { view: query.view, ...toRanges(toUnits(from), toUnits(to)) } }),
+  cancel: renderPlot,
 });
 
 // Gallery and the selected lens
-
-function picture(lens: Item): HTMLElement {
-  const node = document.createElement("span");
-  node.className = "picture";
-  if (lens.image) {
-    const image = new Image(480, 480);
-    image.src = `/images/${lens.image.file}`;
-    image.alt = "";
-    node.append(image);
-  }
-  return node;
-}
 
 function renderGallery(): void {
   const visible = new Set(selection.slice(0, shown).map((lens) => lens.slug));
@@ -256,17 +170,10 @@ function renderDetail(): void {
   if (!current) return;
   const lens = current;
   const field = (name: string) => element<HTMLElement>(`[data-field="${name}"]`);
-  const view = picture(lens);
+  const view = picture(lens.image);
   if (lens.image) view.insertAdjacentHTML("beforeend", marks(lens.components, lens.image.fov));
   field("picture").replaceChildren(...view.childNodes);
-  const credit = field("credit");
-  credit.textContent = lens.image ? `${lens.image.survey}, ${lens.image.fov}″ wide. ` : "No survey image available.";
-  if (lens.image?.survey.startsWith("DESI")) {
-    const link = document.createElement("a");
-    link.href = "https://www.legacysurvey.org/acknowledgment/";
-    link.textContent = "Legacy Surveys / D. Lang (Perimeter Institute)";
-    credit.append("Image: ", link);
-  }
+  showCredit(field("credit"), lens.image);
   field("name").textContent = lens.name;
   field("position").textContent = `${lens.ra_str} ${lens.dec_str}`;
   field("type").textContent = lens.type;
@@ -392,13 +299,7 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "ArrowLeft") step(-1);
   if (event.key === "ArrowRight") step(1);
 });
-element("#download").addEventListener("click", () => {
-  const link = document.createElement("a");
-  link.href = URL.createObjectURL(new Blob([toCsv(selection)], { type: "text/csv" }));
-  link.download = "gls_selection.csv";
-  link.click();
-  URL.revokeObjectURL(link.href);
-});
+element("#download").addEventListener("click", () => saveCsv(toCsv(selection), "gls_selection.csv"));
 new ResizeObserver(() => renderPlot()).observe(plot);
 
 fillForm();

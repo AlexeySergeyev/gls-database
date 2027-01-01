@@ -4,16 +4,18 @@ import type { LensType, Summary } from "./types";
 export type View = "sky" | "zz" | "sz";
 
 /** A selected area, in the units of its plot. */
-export interface Box {
-  view: View;
+export interface Box<V extends string = View> {
+  view: V;
   x: [number, number];
   y: [number, number];
 }
 
-interface Axis {
+export interface Axis {
   title: string;
   range: [number, number];
-  ticks: { at: number; text: string }[];
+  ticks: { at: number; text: string; wideOnly?: boolean }[];
+  /** Dashed reference lines. */
+  limits?: { at: number; text: string }[];
 }
 interface Plot {
   title: string;
@@ -58,13 +60,13 @@ export function inBox(lens: Summary, { view, x, y }: Box): boolean {
   return p !== null && p.x >= x[0] && p.x <= x[1] && p.y >= y[0] && p.y <= y[1];
 }
 
-export const boxToText = ({ view, x, y }: Box) => [view, ...[...x, ...y].map((n) => +n.toFixed(3))].join(",");
+export const boxToText = ({ view, x, y }: Box<string>) => [view, ...[...x, ...y].map((n) => +n.toFixed(3))].join(",");
 
-export function boxFromText(text: string | null): Box | null {
+export function boxFromText<V extends string>(text: string | null, views: V[]): Box<V> | null {
   const [view, ...rest] = (text ?? "").split(",");
   const n = rest.map(Number);
-  if (!VIEWS.includes(view as View) || n.length !== 4 || !n.every(Number.isFinite)) return null;
-  return { view: view as View, x: [n[0], n[1]], y: [n[2], n[3]] };
+  if (!views.includes(view as V) || n.length !== 4 || !n.every(Number.isFinite)) return null;
+  return { view: view as V, x: [n[0], n[1]], y: [n[2], n[3]] };
 }
 
 /** Marker outlines, about 10 units wide. */

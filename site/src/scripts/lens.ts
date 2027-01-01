@@ -1,10 +1,12 @@
 export {}; // makes this file a module
 
-// Return to the map with the filters that led here.
+// Return to the map or the time delays with the filters that led here.
 if (document.referrer) {
   const from = new URL(document.referrer);
-  if (from.origin === location.origin && from.pathname === "/") {
-    document.querySelector<HTMLAnchorElement>("#back")!.href = from.href;
+  const back = document.querySelector<HTMLAnchorElement>("#back")!;
+  if (from.origin === location.origin && ["/", "/delays/"].includes(from.pathname)) {
+    back.href = from.href;
+    if (from.pathname === "/delays/") back.textContent = "Back to time delays";
   }
 }
 

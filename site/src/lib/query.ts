@@ -64,7 +64,7 @@ export function distance(a: { ra: number; dec: number }, b: { ra: number; dec: n
   return (2 * Math.asin(Math.min(1, Math.sqrt(h))) * 60) / rad;
 }
 
-const plain = (text: string) => text.toLowerCase().replace(/−/g, "-").replace(/\s+/g, "");
+export const plain = (text: string) => text.toLowerCase().replace(/−/g, "-").replace(/\s+/g, "");
 const isSet = ([low, high]: Range) => low !== null || high !== null;
 const inside = (value: number, [low, high]: Range) =>
   (low === null || value >= low) && (high === null || value <= high);
@@ -150,7 +150,7 @@ export function fromParams(params: URLSearchParams): Query {
     query.descending = sort.startsWith("-");
   }
   query.view = VIEWS.find((view) => view === params.get("view")) ?? query.view;
-  query.box = boxFromText(params.get("box"));
+  query.box = boxFromText(params.get("box"), VIEWS);
   return query;
 }
 
