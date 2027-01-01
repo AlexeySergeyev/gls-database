@@ -50,8 +50,9 @@ Each provenance tag identifies the exact source of a value: `gral-x`, `cambridge
 
 ## Web Archive
 
-- **Catalogue Explorer (`/`):** interactive Galactic sky map (Hammer projection, over the *Gaia* EDR3 flux map), $z_l$–$z_s$ diagram, and $\Delta\theta$–$z_s$ diagram with region selection; cone search by J2000 coordinates or name; filtering by multiplicity, redshift, separation, *Gaia* DR3 match, and time-delay availability; CSV export of any selected subsample.
+- **Catalogue Explorer (`/`):** interactive Galactic sky map (Hammer projection, over the *Gaia* EDR3 flux map), $z_l$–$z_s$ diagram, and $\Delta\theta$–$z_s$ diagram with region selection; cone search by J2000 coordinates or name; filtering by multiplicity, redshift, separation, discovery year, *Gaia* $G$ magnitude of the brightest image, *Gaia* DR3 match, and time-delay availability; CSV export of any selected subsample.
 - **Time Delays (`/delays/`):** all published delays without sign, $|\Delta t|$, against relative error $\sigma_{\Delta t}/|\Delta t|$ or the separation of the two images, with region selection; filtering by multiplicity, 5% precision, and known $z_l$; CSV export of the selection.
+- **Statistics (`/statistics/`):** linked histograms of discovery year, $z_s$, $z_l$, $\Delta\theta$, and $G$, the number of known lenses by year, the completeness of the data, and the largest discovery papers; a range selected on one chart updates all others and can be opened on the map.
 - **System Pages (`/lens/<slug>/`):** optical survey cutouts with component overlays, relative astrometric maps (North up, East left), interactive Aladin Lite sky views, component photometry, time delays, ADS bibliography with BibTeX export, and direct links to SIMBAD, NED, and VizieR.
 
 ## Reproducibility

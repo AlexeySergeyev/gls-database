@@ -1,20 +1,32 @@
+import { SITE } from "../config";
 import { matches, type Query, type Range } from "./query";
 import type { Summary } from "./types";
 
-export type RangeKey = "zs" | "zl" | "sep";
+export type RangeKey = "zs" | "zl" | "sep" | "year" | "g";
 
-const even = (step: number, count: number) => Array.from({ length: count + 1 }, (_, i) => +(i * step).toFixed(2));
+const even = (start: number, step: number, count: number) =>
+  Array.from({ length: count + 1 }, (_, i) => +(start + i * step).toFixed(2));
+/** Ten steps per factor of ten, from 0.1 to 63. */
+const logarithmic = Array.from({ length: 29 }, (_, i) => +(10 ** (i / 10 - 1)).toPrecision(2));
+const FIRST_YEAR = 1979;
 
 /** Slider stops. The first and the last stop mean "no limit". */
 export const SCALES: Record<RangeKey, { title: string; unit: string; stops: number[]; values: (lens: Summary) => number[] }> = {
-  zs: { title: "Source redshift", unit: "", stops: even(0.25, 30), values: (lens) => (lens.z_source === null ? [] : [lens.z_source]) },
-  zl: { title: "Lens redshift", unit: "", stops: even(0.05, 40), values: (lens) => lens.z_lens },
+  zs: { title: "Source redshift", unit: "", stops: even(0, 0.25, 30), values: (lens) => (lens.z_source === null ? [] : [lens.z_source]) },
+  zl: { title: "Lens redshift", unit: "", stops: even(0, 0.05, 40), values: (lens) => lens.z_lens },
   sep: {
     title: "Separation",
     unit: "″",
-    stops: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.2, 1.4, 1.6, 1.8, 2, 2.5, 3, 3.5, 4, 5, 6, 8, 10, 15, 20, 30, 60],
+    stops: logarithmic,
     values: (lens) => (lens.separation === null ? [] : [lens.separation]),
   },
+  year: {
+    title: "Discovery year",
+    unit: "",
+    stops: even(FIRST_YEAR, 1, Number(SITE.dataDate.slice(0, 4)) - FIRST_YEAR),
+    values: (lens) => [lens.year],
+  },
+  g: { title: "Brightest image, G", unit: " mag", stops: even(15.5, 0.5, 13), values: (lens) => (lens.g === null ? [] : [lens.g]) },
 };
 export const RANGE_KEYS = Object.keys(SCALES) as RangeKey[];
 
@@ -47,6 +59,8 @@ export function histogram(lenses: Summary[], query: Query, key: RangeKey): numbe
 }
 
 export function rangeText(key: RangeKey, [low, high]: Range): string {
+  // The end of a range of years is the first year after it.
+  if (key === "year" && high !== null) return rangeText("zs", [low, high - 1]);
   const { unit } = SCALES[key];
   if (low === null && high === null) return "any";
   if (low === null) return `up to ${high}${unit}`;

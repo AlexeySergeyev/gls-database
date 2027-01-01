@@ -51,3 +51,19 @@ test("time delay page filters single delays and opens a lens", async ({ page }) 
   await page.getByRole("link", { name: "Open full record" }).click();
   await expect(page.getByRole("link", { name: "Back to time delays" })).toHaveAttribute("href", /precise=1/);
 });
+
+test("a range selected on the statistics page gives the same lenses on the map", async ({ page }) => {
+  await page.goto("/statistics/");
+  await page.getByText("Quad", { exact: true }).click();
+  await expect(page.locator("#count")).toHaveText("80 of 363 lenses");
+  const chart = (await page.locator('[data-chart="zs"] .chart').boundingBox())!;
+  await page.mouse.move(chart.x + chart.width * 0.3, chart.y + 50);
+  await page.mouse.down();
+  await page.mouse.move(chart.x + chart.width * 0.5, chart.y + 50, { steps: 4 });
+  await page.mouse.up();
+  await expect(page).toHaveURL(/zs_min=/);
+  const count = (await page.locator("#count").textContent())!.split(" ")[0];
+  expect(Number(count)).toBeLessThan(80);
+  await page.getByRole("link", { name: "Show on the map" }).click();
+  await expect(page.locator("#count")).toHaveText(`${count} lenses`);
+});

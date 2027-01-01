@@ -47,8 +47,8 @@ import { RANGE_KEYS, SCALES } from "../lib/ranges";
   [data-theme="night"] #plot:has(#sky:not([hidden])) { --faded: rgb(104 120 170); }
   [data-theme="night"] #plot:has(#sky:not([hidden])) .axis { stroke: rgb(160 174 210 / 0.35); }
   #sky-credit { margin: 0.25rem 0 0; font-size: 0.8125rem; text-align: right; }
-  .ranges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 1.75rem; padding-top: 0.6rem; }
-  .ranges p { display: flex; justify-content: space-between; margin: 0; font-size: 0.9375rem; }
+  .ranges { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem 1.25rem; padding-top: 0.6rem; }
+  .ranges p { display: flex; flex-direction: column; margin: 0; font-size: 0.875rem; line-height: 1.35; white-space: nowrap; }
   .ranges b { font-weight: 600; }
   .bins { display: flex; align-items: flex-end; gap: 1px; height: 2.6rem; margin: 0.25rem 9px 0; }
   .bins i { flex: 1; background: var(--line); }
@@ -64,5 +64,5 @@ import { RANGE_KEYS, SCALES } from "../lib/ranges";
     width: 12px; height: 12px; border: 3px solid var(--bg); border-radius: 50%;
     background: var(--accent); box-shadow: 0 0 0 1px var(--accent); pointer-events: auto; cursor: grab;
   }
-  @media (max-width: 40rem) { .ranges { grid-template-columns: 1fr; } }
+  @media (max-width: 40rem) { .ranges { grid-template-columns: 1fr 1fr; } }
 </style>

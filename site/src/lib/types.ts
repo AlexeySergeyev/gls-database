@@ -69,6 +69,8 @@ export interface Summary {
   gaia: boolean;
   discovery: string;
   bibcode: string;
+  year: number; // of the discovery
+  g: number | null; // Gaia magnitude of the brightest image
 }
 
 export interface Paper {

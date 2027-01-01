@@ -1,6 +1,7 @@
 import { boxFromText, boxToText, inBox, VIEWS, type Box, type View } from "./plots";
 import type { LensType, Summary } from "./types";
 
+/** From the first value up to, but not including, the second. */
 export type Range = [number | null, number | null];
 export type SortKey = "name" | "ra" | "dec" | "type" | "separation" | "z_source" | "z_lens" | "delays" | "discovery";
 
@@ -11,6 +12,8 @@ export interface Query {
   zs: Range;
   zl: Range;
   sep: Range;
+  year: Range;
+  g: Range;
   delays: boolean;
   gaia: boolean;
   sort: SortKey;
@@ -29,6 +32,8 @@ export const defaultQuery = (): Query => ({
   zs: [null, null],
   zl: [null, null],
   sep: [null, null],
+  year: [null, null],
+  g: [null, null],
   delays: false,
   gaia: false,
   sort: "ra",
@@ -67,7 +72,7 @@ export function distance(a: { ra: number; dec: number }, b: { ra: number; dec: n
 export const plain = (text: string) => text.toLowerCase().replace(/−/g, "-").replace(/\s+/g, "");
 const isSet = ([low, high]: Range) => low !== null || high !== null;
 const inside = (value: number, [low, high]: Range) =>
-  (low === null || value >= low) && (high === null || value <= high);
+  (low === null || value >= low) && (high === null || value < high);
 
 export function matches(lens: Summary, query: Query): boolean {
   const text = query.text.trim();
@@ -82,6 +87,8 @@ export function matches(lens: Summary, query: Query): boolean {
   if (isSet(query.zs) && (lens.z_source === null || !inside(lens.z_source, query.zs))) return false;
   if (isSet(query.zl) && !lens.z_lens.some((z) => inside(z, query.zl))) return false;
   if (isSet(query.sep) && (lens.separation === null || !inside(lens.separation, query.sep))) return false;
+  if (!inside(lens.year, query.year)) return false;
+  if (isSet(query.g) && (lens.g === null || !inside(lens.g, query.g))) return false;
   if (query.delays && lens.delays === 0) return false;
   if (query.gaia && !lens.gaia) return false;
   return !query.box || inBox(lens, query.box);
@@ -104,7 +111,7 @@ export function select(lenses: Summary[], query: Query): Summary[] {
     });
 }
 
-const RANGES = ["zs", "zl", "sep"] as const;
+const RANGES = ["zs", "zl", "sep", "year", "g"] as const;
 
 /** URL parameters for the settings that differ from the defaults. */
 export function toParams(query: Query): URLSearchParams {

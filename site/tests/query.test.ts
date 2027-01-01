@@ -1,12 +1,13 @@
 import { expect, it } from "vitest";
 import { defaultQuery, fromParams, matches, parsePosition, select, toParams } from "../src/lib/query";
-import { fromStops, histogram, toStops } from "../src/lib/ranges";
+import { fromStops, histogram, rangeText, toStops } from "../src/lib/ranges";
 import type { Summary } from "../src/lib/types";
 
 const lens = (values: Partial<Summary> = {}): Summary => ({
   slug: "q0957p561", name: "Q0957+561", aliases: ["SBS0957"], ra: 150.33652, dec: 55.89711, l: 0, b: 0,
   ra_str: "", dec_str: "", type: "Double", separation: 6.17, z_source: 1.41, z_lens: [0.36, 0.5],
-  delays: 1, gaia: true, discovery: "Walsh 1979", bibcode: "1979Natur.279..381W", ...values,
+  delays: 1, gaia: true, discovery: "Walsh 1979", bibcode: "1979Natur.279..381W",
+  year: 1979, g: 16.87, ...values,
 });
 const query = (values = {}) => ({ ...defaultQuery(), ...values });
 
@@ -26,6 +27,13 @@ it("finds lenses by name, alias and position", () => {
 it("filters by range: any lens redshift may match, unknown values never do", () => {
   expect(matches(lens(), query({ zl: [0.45, 0.6] }))).toBe(true);
   expect(matches(lens({ z_source: null }), query({ zs: [0, null] }))).toBe(false);
+  expect(matches(lens({ g: null }), query({ g: [null, 20] }))).toBe(false);
+});
+
+it("leaves out the end of a range, so that neighbouring bins do not overlap", () => {
+  expect(matches(lens({ z_source: 1.5 }), query({ zs: [1.25, 1.5] }))).toBe(false);
+  expect(matches(lens({ z_source: 1.5 }), query({ zs: [1.5, 1.75] }))).toBe(true);
+  expect(rangeText("year", [2016, 2025])).toBe("2016 to 2024");
 });
 
 it("sorts missing values last in both directions", () => {
@@ -36,7 +44,7 @@ it("sorts missing values last in both directions", () => {
 });
 
 it("restores the query from the URL", () => {
-  const q = query({ text: "J1", radius: 5, types: ["Quad"], zs: [1, 2.5], sep: [null, 3], delays: true, sort: "z_lens", descending: true,
+  const q = query({ text: "J1", radius: 5, types: ["Quad"], zs: [1, 2.5], sep: [null, 3], year: [2016, 2025], g: [null, 19], delays: true, sort: "z_lens", descending: true,
     view: "zz", box: { view: "sky", x: [-1.5, 0], y: [0.25, 1] } });
   expect(fromParams(toParams(q))).toEqual(q);
 });

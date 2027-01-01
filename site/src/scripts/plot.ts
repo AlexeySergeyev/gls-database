@@ -52,13 +52,15 @@ export function toRanges(a: Point, b: Point): { x: [number, number]; y: [number,
 
 interface Handlers {
   hover: (at: Point | null) => void; // mouse only
+  /** While dragging. By default a box is drawn. */
+  drag?: (from: Point, to: Point) => void;
   tap: (at: Point, touch: boolean) => void;
   select: (from: Point, to: Point) => void;
   cancel: () => void;
 }
 
 /** Tell hovering, tapping and dragging apart. */
-export function trackPointer(plot: HTMLElement, { hover, tap, select, cancel }: Handlers): void {
+export function trackPointer(plot: HTMLElement, { hover, tap, select, cancel, drag = (a, b) => drawBox(plot, a, b) }: Handlers): void {
   let start: Point | null = null;
   const position = (event: PointerEvent): Point => {
     const { left, top } = plot.getBoundingClientRect();
@@ -73,7 +75,7 @@ export function trackPointer(plot: HTMLElement, { hover, tap, select, cancel }: 
     const at = position(event);
     if (start) {
       hover(null);
-      drawBox(plot, start, at);
+      drag(start, at);
     } else if (event.pointerType === "mouse") {
       hover(at);
     }
