@@ -41,6 +41,13 @@ const delays = lenses.reduce((total, lens) => total + lens.delays.length, 0);
 
   <h2>Download</h2>
   <ul>{FILES.map(([file, text]) => <li><a href={`/data/${file}`} download>{file}</a>: {text}</li>)}</ul>
+  <p>BibTeX for all papers or for a selection is on the <a href="/references/">References</a> page.</p>
+
+  <h2>Source code</h2>
+  <p>
+    The code of this site and the scripts that build the data are on
+    <a href={SITE.repository}>GitHub</a>. Please report errors in the data <a href={`${SITE.repository}/issues`}>there</a> too.
+  </p>
 
   <h2>Columns</h2>
   <div class="scroll">

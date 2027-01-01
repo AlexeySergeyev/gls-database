@@ -127,6 +127,24 @@ export function showTip(plot: HTMLElement, at: Point | null, image: Lens["image"
   tip.style.top = `${Math.max(0, Math.min(at.y - 60, plot.clientHeight - offsetHeight))}px`;
 }
 
+let note: HTMLElement | null = null;
+
+/** Show a short text next to the pointer, in window coordinates, or hide it. */
+export function showNote(at: Point | null, title = "", text = ""): void {
+  note?.remove();
+  note = null;
+  if (!at) return;
+  note = document.createElement("div");
+  note.className = "note-tip";
+  const head = document.createElement("b");
+  head.textContent = title;
+  note.append(head, text);
+  document.body.append(note);
+  const fits = at.x + note.offsetWidth + 22 < innerWidth;
+  note.style.left = `${Math.max(8, fits ? at.x + 14 : at.x - note.offsetWidth - 14)}px`;
+  note.style.top = `${Math.max(4, at.y - note.offsetHeight - 10)}px`;
+}
+
 /** Image credit. The Legacy Surveys require this exact wording and link. */
 export function showCredit(node: HTMLElement, image: Lens["image"]): void {
   node.textContent = image ? `${image.survey}, ${image.fov}″ wide. ` : "No survey image available.";
@@ -137,9 +155,9 @@ export function showCredit(node: HTMLElement, image: Lens["image"]): void {
   node.append("Image: ", link);
 }
 
-export function saveCsv(text: string, file: string): void {
+export function saveFile(text: string, file: string, type: string): void {
   const link = document.createElement("a");
-  link.href = URL.createObjectURL(new Blob([text], { type: "text/csv" }));
+  link.href = URL.createObjectURL(new Blob([text], { type }));
   link.download = file;
   link.click();
   URL.revokeObjectURL(link.href);

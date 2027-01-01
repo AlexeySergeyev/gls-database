@@ -7,7 +7,7 @@ import { adsPaper } from "../lib/links";
 import { marks } from "../lib/marks";
 import { SHAPES } from "../lib/plots";
 import type { Point } from "../lib/skymap";
-import { axesFrame, drawBox, picture, saveCsv, showCredit, showTip, toRanges, trackPointer, type Frame } from "./plot";
+import { axesFrame, drawBox, picture, saveFile, showCredit, showTip, toRanges, trackPointer, type Frame } from "./plot";
 
 const element = <T extends Element>(selector: string) => document.querySelector<T>(selector)!;
 const lenses: DelayLens[] = JSON.parse(element("#lenses").textContent!);
@@ -263,7 +263,7 @@ document.addEventListener("keydown", (event) => {
 });
 element("#download").addEventListener("click", () => {
   const selected = [...selection].flatMap(([lens, delays]) => delays.map((delay) => ({ lens, delay })));
-  saveCsv(delaysCsv(selected), "gls_time_delays_selection.csv");
+  saveFile(delaysCsv(selected), "gls_time_delays_selection.csv", "text/csv");
 });
 new ResizeObserver(() => renderPlot()).observe(plot);
 

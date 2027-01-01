@@ -11,4 +11,5 @@ export const SITE = {
   description: "Gravitationally lensed quasars: positions, redshifts, time delays and references.",
   dataDate: "2027-01-01",
   version: "1.0",
+  repository: "https://github.com/AlexeySergeyev/gls-database",
 };

@@ -1,0 +1,129 @@
+---
+import "../styles/explorer.css";
+import Base from "../layouts/Base.astro";
+import { lenses, papers } from "../lib/data";
+import { citation } from "../lib/format";
+import { adsPaper } from "../lib/links";
+import { plural, ROLES, type PaperItem } from "../lib/papers";
+
+const items: PaperItem[] = Object.entries(papers)
+  .map(([code, { bibcode, authors, year, title, journal, volume, page, bibtex }]) => ({
+    bibcode, authors, year, title, bibtex,
+    short: citation(papers[code], code),
+    journal: [journal, volume, page].filter(Boolean).join(" "),
+    lenses: lenses.flatMap(({ slug, references }) => {
+      const roles = references.filter((ref) => ref.bibcode === code).map((ref) => ref.role);
+      return roles.length ? [{ slug, roles: [...new Set(roles)] }] : [];
+    }),
+  }))
+  .sort((a, b) => b.year - a.year || b.lenses.length - a.lenses.length || a.short.localeCompare(b.short));
+const names = Object.fromEntries(
+  lenses.map(({ slug, name, aliases, image }) => [slug, { name, aliases, image }]),
+);
+// A few values come from a data set that is not in ADS.
+const others = new Map<string, number>();
+for (const { url } of lenses.flatMap((lens) => lens.references)) if (url) others.set(url, (others.get(url) ?? 0) + 1);
+---
+
+<Base title="References" description={`${items.length} papers on the discovery, redshifts and time delays of gravitationally lensed quasars, with BibTeX.`} full>
+  <form id="filters" class="filters">
+    <h1>References</h1>
+    <input name="q" type="search" placeholder="Author, title or lens" aria-label="Author, title or lens" autocomplete="off" />
+    {ROLES.map(([role, title]) => <label class="chip"><input type="checkbox" name="role" value={role} />{title}</label>)}
+    <button type="reset" id="reset" disabled>Reset</button>
+  </form>
+
+  <div class="explorer">
+    <section class="plots" aria-label="Chart">
+      <div class="tabs">
+        <h2>Papers by year</h2>
+        <span class="muted" id="hint">Drag to select years</span>
+      </div>
+      <div id="plot"></div>
+      <p class="key muted">
+        {[["few", "1 lens"], ["some", "2 to 9 lenses"], ["many", "10 lenses or more"]].map(([level, text]) => (
+          <span><svg viewBox="0 0 10 10" aria-hidden="true"><rect class={level} width="10" height="10" rx="2" /></svg>{text}</span>
+        ))}
+      </p>
+      <h2>Papers with data for most lenses</h2>
+      <div id="top"></div>
+      {[...others].map(([url, count]) => (
+        <p class="muted other">Not in this list: {plural(count, "redshift")} from <a href={url}>a data set on Zenodo</a>.</p>
+      ))}
+    </section>
+    <section class="side" aria-label="Papers">
+      <div id="gallery">
+        <div class="head">
+          <h2><output id="count" aria-live="polite">{items.length} papers</output></h2>
+          <button type="button" id="clear" hidden>Clear years</button>
+          <button type="button" id="download">Download .bib</button>
+        </div>
+        <div id="items">
+          {
+            items.map(({ bibcode, short, title, lenses }) => (
+              <a class="paper" href={adsPaper(bibcode)} data-item={bibcode}>
+                <span class="title"><b>{short}</b><span class="muted" data-number>{plural(lenses.length, "lens", "lenses")}</span></span>
+                {title}
+              </a>
+            ))
+          }
+        </div>
+        <p id="empty" hidden>No paper fits these filters. Press Reset to see all.</p>
+      </div>
+      <article id="detail" hidden>
+        <div class="steps">
+          <button type="button" data-step="-1" aria-label="Previous paper">‹</button>
+          <button type="button" data-step="1" aria-label="Next paper">›</button>
+          <button type="button" id="close">Close</button>
+        </div>
+        <h2 data-field="title" tabindex="-1"></h2>
+        <p data-field="authors"></p>
+        <p class="muted" data-field="journal"></p>
+        <p class="actions"><a class="button" data-field="ads">Open in ADS</a><button type="button" id="copy">Copy BibTeX</button></p>
+        <h3 data-field="number"></h3>
+        <div class="tiles" data-field="lenses"></div>
+        {/* The survey requires this credit next to its images. */}
+        <p class="credit muted">
+          Images: <a href="https://www.legacysurvey.org/acknowledgment/">Legacy Surveys / D. Lang (Perimeter Institute)</a>, Pan-STARRS1, DSS2
+        </p>
+      </article>
+    </section>
+  </div>
+  <script is:inline type="application/json" id="papers" set:html={JSON.stringify({ items, names }).replace(/</g, "\\u003c")} />
+</Base>
+
+<script>
+  import "../scripts/references";
+</script>
+
+<style is:global>
+  .plots { overflow-y: auto; }
+  .plots h2 { margin: 0; font-size: 1rem; }
+  .few { fill: color-mix(in srgb, var(--accent) 40%, var(--bg)); }
+  .some { fill: color-mix(in srgb, var(--accent) 70%, var(--bg)); }
+  .many { fill: var(--accent); }
+  #plot { min-height: 15rem; }
+  #plot .out { fill: var(--line); opacity: 0.45; }
+  .key { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; margin: 0.4rem 0 1.25rem; font-size: 0.875rem; }
+  .key svg { width: 0.8rem; height: 0.8rem; margin-right: 0.35rem; vertical-align: -1px; }
+  #top { margin-top: 0.35rem; }
+  #top button { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 2rem; gap: 0.75rem; align-items: center; width: 100%; min-height: 1.9rem; padding: 0; border: 0; border-radius: 0.3rem; background: none; font-weight: 400; text-align: left; }
+  #top button:hover span { text-decoration: underline; }
+  #top span { overflow: hidden; text-overflow: ellipsis; }
+  #top i { height: 0.9rem; border-radius: 3px; background: var(--accent); }
+  #top b { font-weight: 400; text-align: right; }
+  .other { margin: 1rem 0 0; font-size: 0.875rem; }
+  .paper { display: block; padding: 0.7rem 1rem; border-top: 1px solid var(--line); color: inherit; line-height: 1.4; text-decoration: none; }
+  .paper:hover { background: var(--bg); }
+  .paper:focus-visible { outline-offset: -3px; }
+  .title { display: flex; justify-content: space-between; gap: 1rem; white-space: nowrap; }
+  .title b { overflow: hidden; font-weight: 600; text-overflow: ellipsis; }
+  #detail h2 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.01em; text-wrap: balance; }
+  #detail h3 { margin: 1.25rem 0 0.5rem; font-size: 1rem; }
+  #detail .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+  .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; }
+  .tiles a { color: white; text-decoration: none; }
+  .tiles a:focus-visible { outline-offset: -3px; }
+  .tiles a > span { position: absolute; inset: auto 0 0; padding: 1.2rem 0.4rem 0.25rem; overflow: hidden; background: linear-gradient(transparent, rgb(0 0 0 / 0.85)); font-size: 0.75rem; line-height: 1.3; white-space: nowrap; text-overflow: ellipsis; }
+  .tiles small { display: block; font-size: inherit; opacity: 0.85; }
+</style>

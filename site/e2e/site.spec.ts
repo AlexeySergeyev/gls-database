@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 
 test("filters update the gallery, the map and the URL", async ({ page }) => {
@@ -66,4 +67,19 @@ test("a range selected on the statistics page gives the same lenses on the map",
   expect(Number(count)).toBeLessThan(80);
   await page.getByRole("link", { name: "Show on the map" }).click();
   await expect(page.locator("#count")).toHaveText(`${count} lenses`);
+});
+
+test("references page finds a co-author and saves BibTeX", async ({ page }) => {
+  await page.goto("/references/");
+  await expect(page.locator("#count")).toHaveText("218 papers");
+  await page.getByPlaceholder("Author, title or lens").fill("sergeyev");
+  await expect(page.locator("#count")).toHaveText("5 papers");
+  const saving = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Download .bib" }).click();
+  const text = readFileSync(await (await saving).path(), "utf8");
+  expect(text.match(/^@/gm)).toHaveLength(5);
+  await page.locator("[data-item]:visible", { hasText: "J2305+3714" }).click();
+  await page.getByRole("link", { name: "J2305+3714 time delay" }).click();
+  await page.getByRole("link", { name: "Back to references" }).click();
+  await expect(page.getByRole("heading", { name: /PS J2305\+3714/ })).toBeVisible();
 });

@@ -1,10 +1,10 @@
-export {}; // makes this file a module
+import { copyText } from "./copy";
 
 // Return to the page with the filters that led here.
 if (document.referrer) {
   const from = new URL(document.referrer);
   const back = document.querySelector<HTMLAnchorElement>("#back")!;
-  const names: Record<string, string> = { "/": "the map", "/delays/": "time delays", "/statistics/": "statistics" };
+  const names: Record<string, string> = { "/": "the map", "/delays/": "time delays", "/statistics/": "statistics", "/references/": "references" };
   if (from.origin === location.origin && from.pathname in names) {
     back.href = from.href;
     back.textContent = `Back to ${names[from.pathname]}`;
@@ -12,16 +12,7 @@ if (document.referrer) {
 }
 
 for (const button of document.querySelectorAll<HTMLButtonElement>("[data-copy]")) {
-  button.addEventListener("click", async () => {
-    const label = button.textContent;
-    try {
-      await navigator.clipboard.writeText(button.dataset.copy!);
-      button.textContent = "Copied";
-    } catch {
-      button.textContent = "Copy failed";
-    }
-    setTimeout(() => (button.textContent = label), 1500);
-  });
+  button.addEventListener("click", () => copyText(button, button.dataset.copy!));
 }
 
 const opener = document.querySelector<HTMLButtonElement>("#aladin")!;

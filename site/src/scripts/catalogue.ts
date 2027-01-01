@@ -6,7 +6,7 @@ import { defaultQuery, fromParams, matches, parsePosition, select, toCsv, toPara
 import { fromStops, histogram, RANGE_KEYS, rangeText, SCALES, toStops } from "../lib/ranges";
 import { graticule, hammer, type Point } from "../lib/skymap";
 import type { Lens, Summary } from "../lib/types";
-import { axesFrame, drawBox, picture, saveCsv, showCredit, showTip, toRanges, trackPointer } from "./plot";
+import { axesFrame, drawBox, picture, saveFile, showCredit, showTip, toRanges, trackPointer } from "./plot";
 
 export interface Item extends Summary {
   image: Lens["image"];
@@ -308,7 +308,7 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "ArrowLeft") step(-1);
   if (event.key === "ArrowRight") step(1);
 });
-element("#download").addEventListener("click", () => saveCsv(toCsv(selection), "gls_selection.csv"));
+element("#download").addEventListener("click", () => saveFile(toCsv(selection), "gls_selection.csv", "text/csv"));
 new ResizeObserver(() => renderPlot()).observe(plot);
 
 fillForm();

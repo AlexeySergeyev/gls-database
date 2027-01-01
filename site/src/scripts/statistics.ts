@@ -2,7 +2,7 @@ import { defaultQuery, fromParams, matches, toParams, TYPES } from "../lib/query
 import { fromStops, histogram, RANGE_KEYS, rangeText, SCALES, toStops, type RangeKey } from "../lib/ranges";
 import type { Point } from "../lib/skymap";
 import { axisMaximum, cumulative, KNOWN, percent, TICKS, topPapers, type StatLens } from "../lib/stats";
-import { picture, trackPointer } from "./plot";
+import { picture, showNote, trackPointer } from "./plot";
 
 const element = <T extends Element>(selector: string) => document.querySelector<T>(selector)!;
 const { items, sources }: { items: StatLens[]; sources: Record<string, { url: string; text: string; title: string }> } = JSON.parse(
@@ -152,25 +152,6 @@ connect("year", growth, (bin) => {
   const year = SCALES.year.stops[bin];
   return [`By the end of ${year}: ${sum(known)}`, [...typeLines(known), `Found in ${year}: ${sum(counts.map((type) => type[bin]))}`].join("\n")];
 });
-
-// Note next to the pointer
-
-let note: HTMLElement | null = null;
-
-function showNote(at: Point | null, title = "", text = ""): void {
-  note?.remove();
-  note = null;
-  if (!at) return;
-  note = document.createElement("div");
-  note.className = "note-tip";
-  const head = document.createElement("b");
-  head.textContent = title;
-  note.append(head, text);
-  document.body.append(note);
-  const fits = at.x + note.offsetWidth + 22 < innerWidth;
-  note.style.left = `${Math.max(8, fits ? at.x + 14 : at.x - note.offsetWidth - 14)}px`;
-  note.style.top = `${Math.max(4, at.y - note.offsetHeight - 10)}px`;
-}
 
 // Bars
 
