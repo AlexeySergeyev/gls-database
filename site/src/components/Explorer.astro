@@ -8,7 +8,10 @@ import { RANGE_KEYS, SCALES } from "../lib/ranges";
     {VIEWS.map((view) => <button type="button" data-view={view} aria-pressed={view === "sky"}>{PLOTS[view].title}</button>)}
     <span class="muted" id="hint">Drag to select an area</span>
   </div>
-  <div id="plot"></div>
+  <div id="plot"><div id="sky"></div></div>
+  <p class="muted" id="sky-credit">
+    Background: <a href="https://www.cosmos.esa.int/gaia">ESA/Gaia/DPAC</a>, EDR3 flux map by CDS
+  </p>
   <div class="ranges">
     {
       RANGE_KEYS.map((key) => (
@@ -32,6 +35,14 @@ import { RANGE_KEYS, SCALES } from "../lib/ranges";
 </section>
 
 <style is:global>
+  /* All-sky image in the projection of the map. It is moved into place by the script. */
+  #sky { position: absolute; background: url("/sky-day.webp") center / 100% 100%; opacity: 0.5; }
+  [data-theme="night"] #sky { background-image: url("/sky-night.webp"); opacity: 0.6; }
+  #plot:has(#sky:not([hidden])) { --faded: rgb(112 130 150); }
+  #plot:has(#sky:not([hidden])) .axis { stroke: rgb(255 255 255 / 0.55); }
+  [data-theme="night"] #plot:has(#sky:not([hidden])) { --faded: rgb(104 120 170); }
+  [data-theme="night"] #plot:has(#sky:not([hidden])) .axis { stroke: rgb(160 174 210 / 0.35); }
+  #sky-credit { margin: 0.25rem 0 0; font-size: 0.8125rem; text-align: right; }
   .ranges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 1.75rem; padding-top: 0.6rem; }
   .ranges p { display: flex; justify-content: space-between; margin: 0; font-size: 0.9375rem; }
   .ranges b { font-weight: 600; }

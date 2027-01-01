@@ -19,6 +19,7 @@ const systems: Item[] = JSON.parse(element("#systems").textContent!);
 const bySlug = new Map(systems.map((lens) => [lens.slug, lens]));
 const form = element<HTMLFormElement>("#filters");
 const plot = element<HTMLDivElement>("#plot");
+const sky = element<HTMLElement>("#sky"); // the Milky Way behind the map
 const side = element<HTMLElement>(".side");
 const tiles = new Map([...document.querySelectorAll<HTMLElement>("[data-tile]")].map((tile) => [tile.dataset.tile!, tile]));
 const sort = element<HTMLSelectElement>("#sort");
@@ -82,6 +83,8 @@ function renderPlot(): void {
     ({ grid, toPixels, toUnits } = axesFrame(width, height, axes));
   } else {
     const scale = Math.min((width - 16) / 5.7, (height - 16) / 2.87);
+    const radius = Math.SQRT2 * scale; // the map is 4 by 2 radii
+    sky.style.cssText = `left:${width / 2 - 2 * radius}px;top:${height / 2 - radius}px;width:${4 * radius}px;height:${2 * radius}px`;
     toPixels = (p) => ({ x: width / 2 + p.x * scale, y: height / 2 + p.y * scale });
     toUnits = (p) => ({ x: (p.x - width / 2) / scale, y: (p.y - height / 2) / scale });
     grid =
@@ -107,7 +110,13 @@ function renderPlot(): void {
     const state = `${visible.has(lens) ? "" : " faded"}${lens === current ? " current" : ""}`;
     return `<path class="${lens.type}${state}" data-point="${lens.slug}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${size})" d="${SHAPES[lens.type]}"/>`;
   });
-  plot.innerHTML = `<svg role="img" aria-label="${PLOTS[query.view].title}: ${selection.length} lenses match">${grid}${points.join("")}<rect class="box" hidden/></svg>`;
+  sky.hidden = query.view !== "sky";
+  element("#sky-credit").toggleAttribute("hidden", sky.hidden);
+  plot.querySelector("svg")?.remove();
+  plot.insertAdjacentHTML(
+    "beforeend",
+    `<svg role="img" aria-label="${PLOTS[query.view].title}: ${selection.length} lenses match">${grid}${points.join("")}<rect class="box" hidden/></svg>`,
+  );
   if (query.box?.view === query.view) {
     const { x, y } = query.box;
     drawBox(plot, toPixels({ x: x[0], y: y[0] }), toPixels({ x: x[1], y: y[1] }));

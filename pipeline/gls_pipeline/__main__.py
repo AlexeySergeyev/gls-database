@@ -1,4 +1,4 @@
-"""Command line: python -m gls_pipeline {build,references,images}."""
+"""Command line: python -m gls_pipeline {build,references,images,sky}."""
 import argparse
 import json
 import time
@@ -10,6 +10,7 @@ from . import export, images, references
 from .merge import build_catalogue
 from .paths import BUILD, CORRECTIONS, MERGES, NOTES, PUBLIC, RAW, ROOT
 from .sources import read_csv, read_vizier_tsv
+from .sky import save_sky
 from .validate import EXPECTED, count, find_problems
 
 IMAGE_INDEX = BUILD / "images.json"
@@ -85,7 +86,7 @@ def fetch_images() -> None:
 
 
 def main() -> None:
-    commands = {"build": build, "references": fetch_references, "images": fetch_images}
+    commands = {"build": build, "references": fetch_references, "images": fetch_images, "sky": lambda: save_sky(PUBLIC)}
     parser = argparse.ArgumentParser(prog="gls_pipeline")
     parser.add_argument("command", choices=commands)
     commands[parser.parse_args().command]()
